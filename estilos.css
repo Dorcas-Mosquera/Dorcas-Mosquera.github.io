@@ -543,3 +543,4 @@ header.plancha .nav ul { gap: 0 1.9rem; }
   html { scroll-padding-top: 5.5rem; }
 }
 @media (max-width: 760px) { .visor-cerrar { right: 0.5rem; top: -1.1rem; } }
+.canales li:first-child { grid-column: 1 / -1; }
