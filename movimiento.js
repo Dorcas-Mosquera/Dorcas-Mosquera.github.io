@@ -26,6 +26,34 @@
     cab.querySelectorAll(".nav a").forEach(function (a) { a.addEventListener("click", cerrar); });
   }
 
+  // Fotos de la galeria: al tocarlas se abren ampliadas como tarjeta, sin mover la pagina.
+  var fotos = document.querySelectorAll(".galeria img");
+  if (fotos.length && typeof HTMLDialogElement === "function") {
+    var visor = document.createElement("dialog");
+    visor.className = "visor";
+    visor.setAttribute("aria-label", "Foto ampliada");
+    visor.innerHTML = '<figure class="visor-tarjeta"><img alt=""><figcaption></figcaption></figure><button type="button" class="visor-cerrar" aria-label="Cerrar foto">Cerrar</button>';
+    document.body.appendChild(visor);
+    var vImg = visor.querySelector("img"), vCap = visor.querySelector("figcaption");
+    var cerrarVisor = function () { visor.classList.remove("visible"); setTimeout(function () { visor.close(); }, 180); };
+    fotos.forEach(function (f) {
+      f.setAttribute("tabindex", "0");
+      f.setAttribute("role", "button");
+      var abrir = function () {
+        vImg.src = f.currentSrc || f.src;
+        vImg.alt = f.alt;
+        vCap.textContent = f.alt;
+        visor.showModal();
+        requestAnimationFrame(function () { visor.classList.add("visible"); });
+      };
+      f.addEventListener("click", abrir);
+      f.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); abrir(); } });
+    });
+    visor.querySelector(".visor-cerrar").addEventListener("click", cerrarVisor);
+    visor.addEventListener("click", function (e) { if (e.target === visor) cerrarVisor(); });
+    visor.addEventListener("cancel", function (e) { e.preventDefault(); cerrarVisor(); });
+  }
+
   var botones = document.querySelectorAll(".filtros button");
   botones.forEach(function (b) {
     b.addEventListener("click", function () {

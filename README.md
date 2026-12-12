@@ -40,3 +40,9 @@ sitio automaticamente (ver `.github/workflows/publicar.yml`).
 - No presentar un trabajo enviado como publicado ni inventar revistas o DOI.
 - Antes de abrir el sitio a buscadores, quitar la linea
   `<meta name="robots" content="noindex">` de `_quarto.yml`.
+
+## Cache del navegador
+
+GitHub Pages guarda estilos.css y movimiento.js en cache unos 10 minutos. Cuando cambies
+cualquiera de los dos, sube el numero de version en _quarto.yml (por ejemplo ?v=20261212b a
+?v=20261213a) para que los visitantes vean el cambio de inmediato.

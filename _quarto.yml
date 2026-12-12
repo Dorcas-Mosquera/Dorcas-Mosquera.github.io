@@ -5,6 +5,7 @@ project:
     - img/
     - fonts/
     - movimiento.js
+    - estilos.css
     - .nojekyll
 
 website:
@@ -17,7 +18,6 @@ format:
   html:
     minimal: true
     theme: none
-    css: estilos.css
     anchor-sections: false
     title-block-style: none
     link-external-newwindow: false
@@ -26,6 +26,7 @@ format:
         <meta name="robots" content="noindex">
         <link rel="preload" href="fonts/spectral-500-latin.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-        <script src="movimiento.js" defer></script>
+        <link rel="stylesheet" href="estilos.css?v=20261212b">
+        <script src="movimiento.js?v=20261212b" defer></script>
     include-before-body: _header.html
     include-after-body: _footer.html

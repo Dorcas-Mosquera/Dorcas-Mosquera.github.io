@@ -509,3 +509,15 @@ header.plancha .nav ul { gap: 0 1.9rem; }
   .con-menu .nav .solo-movil { display: block; }
 }
 @media (prefers-reduced-motion: reduce) { .menu-icono span { transition: none; } }
+
+/* Visor de fotos: la foto tocada se abre ampliada como tarjeta */
+.galeria img { cursor: zoom-in; }
+.visor { border: 0; padding: 0; background: transparent; max-width: min(92vw, 34rem); max-height: 92vh; overflow: visible; color: var(--blanco); }
+.visor::backdrop { background: rgba(0, 20, 32, 0.82); opacity: 0; transition: opacity 180ms var(--ease); }
+.visor.visible::backdrop { opacity: 1; }
+.visor-tarjeta { margin: 0; background: var(--superficie, #003a57); border: 1px solid var(--linea); border-radius: 14px; padding: 0.6rem; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); transform: scale(0.92); opacity: 0; transition: transform 220ms var(--ease), opacity 180ms var(--ease); }
+.visor.visible .visor-tarjeta { transform: scale(1); opacity: 1; }
+.visor-tarjeta img { display: block; width: 100%; height: auto; max-height: 78vh; object-fit: contain; border-radius: 9px; }
+.visor-tarjeta figcaption { padding: 0.6rem 0.3rem 0.2rem; font-size: 0.85rem; color: var(--menta); }
+.visor-cerrar { position: absolute; top: -0.9rem; right: -0.6rem; min-height: 40px; padding: 0 0.9rem; border-radius: 999px; border: 1px solid var(--linea); background: var(--coral); color: #00304a; font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+@media (prefers-reduced-motion: reduce) { .visor-tarjeta, .visor::backdrop { transition: none; } }
