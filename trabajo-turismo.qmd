@@ -1,0 +1,47 @@
+---
+title: "Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia"
+description: "Ficha del trabajo Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia, de Dorcas Caicedo."
+pagetitle: "Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Recursos naturales y sustentabilidad</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Recursos naturales y sustentabilidad</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho" aria-current="step">Manuscrito en preparación</li>
+        <li>Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia</h1>
+      <p class="traduccion" lang="en"><span lang="es">Traducción</span>Tourism, territorial transformation and sustainability in conflict-affected rural territories: a critical review of the literature in Colombia</p>
+      <div class="autoria">
+        <ul>
+          <li><strong>Adriana Patricia Gaitán Mosquera</strong>, <span class="afil">Universidad Nacional Abierta y a Distancia</span></li>
+          <li>Dorcas Saray Caicedo Mosquera, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>Desde el Acuerdo Final de Paz de 2016 el turismo se promueve en Colombia como alternativa económica y vehículo de reconciliación en territorios rurales que vivieron el conflicto armado, mientras esos territorios atraviesan transformaciones socioecológicas que la política turística rara vez considera. La evidencia sobre esa relación está dispersa, en ella predominan los estudios de caso y regiones como el Meta apenas aparecen.</p>
+        <p>Con el fin de analizar los enfoques conceptuales, metodológicos y epistemológicos con que se ha estudiado la relación entre turismo, transformación territorial y sustentabilidad en estos territorios, se realizó una revisión crítica sistematizada de 56 documentos publicados entre 2008 y 2026, organizados en cinco líneas de análisis y codificados según su enfoque, su diseño, su noción de sustentabilidad y el lugar que otorgan a las comunidades.</p>
+        <p>Los resultados indican que la literatura pasó de preguntar si el turismo construye paz a preguntar bajo qué condiciones lo hace, y que esas condiciones, entre ellas el capital social, la gobernanza con poder de decisión, la seguridad cotidiana y el control comunitario de la tierra, coinciden con las que la implementación del Acuerdo no logró garantizar.</p>
+        <p>A partir de esa coincidencia se propone que el turismo tiende a amplificar la distribución de poder territorial que encuentra, que la paz territorial opera como su condición antes que como su resultado y que la deforestación posterior al Acuerdo impide presumir que el turismo de naturaleza conserve, por lo cual se plantean para el Meta diseños longitudinales, participativos y multiescalares.</p>
+        <p class="autores">Resumen de un manuscrito en preparación: los resultados pueden cambiar en la versión final.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo de revisión</dd></div>
+        <div><dt>Palabras clave</dt><dd>Capital social; construcción de paz; ecoturismo; gobernanza territorial; justicia ambiental; posacuerdo</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

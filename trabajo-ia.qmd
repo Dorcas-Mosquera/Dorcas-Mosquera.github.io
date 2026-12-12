@@ -1,0 +1,40 @@
+---
+title: "¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática"
+description: "Ficha del trabajo ¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática, de Dorcas Caicedo."
+pagetitle: "¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Métodos cuantitativos</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Métodos cuantitativos</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho" aria-current="step">Manuscrito en preparación</li>
+        <li>Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática</h1>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Saray Caicedo Mosquera</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>El resumen se publicará cuando el manuscrito esté completo. Por ahora el trabajo está en desarrollo y sus resultados son preliminares, por lo que no se presentan en el sitio.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Revisión sistemática</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

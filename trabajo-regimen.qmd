@@ -1,0 +1,42 @@
+---
+title: "Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023"
+description: "Ficha del trabajo Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023, de Dorcas Caicedo."
+pagetitle: "Del régimen al territorio. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Conflicto, construcción de paz y desarrollo territorial</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Conflicto, construcción de paz y desarrollo territorial</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho" aria-current="step">Manuscrito en preparación</li>
+        <li>Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</h1>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Saray Caicedo Mosquera</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>Entre 2012 y 2023 el área de coca en Colombia pasó de 47,8 a 252,6 mil hectáreas, mientras el número de municipios con cultivo disminuía. Este artículo pregunta qué regímenes siguen las trayectorias municipales, si esas trayectorias se mueven juntas más allá del ciclo nacional y qué estructura territorial emerge de esos vínculos. Se usan 318 municipios con coca entre 2001 y 2023, y 216 con cultivo en al menos diez años para el análisis relacional. Sobre ellos se encadenan cuatro niveles: un modelo de Markov oculto para los regímenes; recurrencia cruzada y correlación de rangos para la sincronización; una red multicapa con detección de comunidades y homología persistente para la estructura; y la codificación documental de seis casos. Los municipios transitan entre tres regímenes que se distinguen por la volatilidad del cambio anual más que por su dirección, y la asimetría entre expansión y contracción no resulta concluyente. Una vez descontado el ciclo nacional, la sincronización es escasa y no hay precedencias de uno a tres años. La red de co-movimiento forma un archipiélago modular: sus comunidades superan al azar y tienen anclaje local, pero algunas unen regiones distantes, como Nariño y el Catatumbo. No aparece estructura topológica adicional. Los documentos respaldan las comunidades donde coinciden con subregiones compactas y muestran que los vínculos a distancia son de actores armados y rutas, no de traslado de cultivos. La estructura emergente es una regularidad estadística con contenido territorial desigual, no una red de contagio.</p>
+        <p class="autores">Resumen de un manuscrito en preparación: los resultados pueden cambiar en la versión final.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo, documento de trabajo</dd></div>
+        <div><dt>Palabras clave</dt><dd>Cultivos de coca; dependencia de trayectoria; sincronización; redes multicapa; Colombia</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

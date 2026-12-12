@@ -1,0 +1,39 @@
+---
+title: "Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos, 2005-2024"
+description: "Ficha del trabajo Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos, 2005-2024, de Dorcas Caicedo."
+pagetitle: "Dependencia extractiva y resiliencia territorial. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Recursos naturales y sustentabilidad</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Recursos naturales y sustentabilidad</p>
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg>Investigación finalizada</p>
+      <h1>Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos, 2005-2024</h1>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Caicedo</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+          <li>Eddison Nieves, <span class="afil">Universidad de los Llanos</span></li>
+          <li>Diego Rosero, <span class="afil">Universidad de los Llanos</span></li>
+        </ul>
+      </div>
+      <p class="autores">Trabajo académico finalizado en la Universidad de los Llanos. Existe además una versión como artículo, en preparación, con Adriana Patricia Gaitán Mosquera.</p>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>Este documento analiza el proceso de diversificación de la producción en los departamentos de Colombia tras el fin del superciclo de los commodities en 2014. Para esto se construye un panel balanceado de 33 unidades territoriales entre 2005 y 2022, y se emplea un diseño de estudio de eventos con efectos fijos bidimensionales, que permite evaluar si el grado de dependencia minera inicial condicionó la capacidad de ajuste económico frente al choque internacional.</p>
+        <p>Los resultados validan el supuesto de tendencias paralelas y revelan un efecto negativo acumulativo sobre la concentración económica medida por el índice de Herfindahl-Hirschman. Para 2022 el coeficiente estimado equivale a una disminución de 0,76 desviaciones estándar, lo que refleja un proceso de desconcentración progresiva.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo, documento de trabajo</dd></div>
+        <div><dt>JEL</dt><dd>J64, J68, R23</dd></div>
+        <div><dt>Palabras clave</dt><dd>Dependencia extractiva; resiliencia económica; diversificación económica; minería</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

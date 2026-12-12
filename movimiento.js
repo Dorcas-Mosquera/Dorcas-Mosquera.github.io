@@ -1,7 +1,7 @@
 // Revela los bloques al entrar en pantalla. Sin JavaScript todo queda visible.
 (function () {
   var actual = location.pathname.split("/").pop() || "index.html";
-  if (actual === "ficha.html") actual = "investigacion.html";
+  if (actual === "ficha.html" || actual.indexOf("trabajo-") === 0) actual = "investigacion.html";
   document.querySelectorAll(".nav a").forEach(function (a) {
     if (a.getAttribute("href") === actual) a.setAttribute("aria-current", "page");
   });

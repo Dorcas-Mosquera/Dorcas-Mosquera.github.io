@@ -74,12 +74,12 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3><a href="investigacion.html">Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</a></h3>
+      <h3><a href="trabajo-regimen.html">Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3><a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</a></h3>
+      <h3><a href="trabajo-aspersion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera, Adriana Patricia Gaitán Mosquera y Andrea Danitza Alfonso</p>
     </li>
   </ul>

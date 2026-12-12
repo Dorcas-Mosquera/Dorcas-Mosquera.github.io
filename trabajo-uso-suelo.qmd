@@ -1,0 +1,40 @@
+---
+title: "Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional)"
+description: "Ficha del trabajo Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional), de Dorcas Caicedo."
+pagetitle: "Uso de suelo. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Conflicto, construcción de paz y desarrollo territorial</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Conflicto, construcción de paz y desarrollo territorial</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho" aria-current="step">Manuscrito en preparación</li>
+        <li>Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional)</h1>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Saray Caicedo Mosquera</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>El resumen se publicará cuando el manuscrito esté completo. Por ahora el trabajo está en desarrollo y sus resultados son preliminares, por lo que no se presentan en el sitio.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo, documento de trabajo</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

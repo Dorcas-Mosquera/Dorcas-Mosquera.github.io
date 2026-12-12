@@ -1,0 +1,43 @@
+---
+title: "Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia"
+description: "Ficha del trabajo Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia, de Dorcas Caicedo."
+pagetitle: "Designación sin ejecución. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Conflicto, construcción de paz y desarrollo territorial</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Conflicto, construcción de paz y desarrollo territorial</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho" aria-current="step">Manuscrito en preparación</li>
+        <li>Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia</h1>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Saray Caicedo Mosquera</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>Este artículo evalúa si la designación de los Programas de Desarrollo con Enfoque Territorial (PDET) en 2017 modificó la actividad económica de los municipios priorizados, comparándolos con los municipios no designados de las Zonas Más Afectadas por el Conflicto Armado en un panel de 344 municipios entre 2011 y 2023. La estimación combina un estudio de eventos y un estimador doblemente robusto de diferencias en diferencias con recorte por soporte común y sensibilidad a violaciones de las tendencias paralelas. La designación no cambió el valor agregado per cápita ni su composición sectorial, con un efecto de -8,2 % no significativo que descarta aumentos superiores al 22,5 %, y tampoco elevó los ingresos, las regalías ni el gasto de capital municipales, lo que indica que no se tradujo en ejecución presupuestal verificable y que evaluar el programa exige publicar su inversión por municipio y fuente.</p>
+        <p class="autores">Resumen de un manuscrito en preparación: los resultados pueden cambiar en la versión final.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo, documento de trabajo</dd></div>
+        <div><dt>JEL</dt><dd>O18, R58, H77, D74, C23</dd></div>
+        <div><dt>Palabras clave</dt><dd>Políticas regionales; consolidación de la paz; evaluación de impacto; gasto público; conflicto armado</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

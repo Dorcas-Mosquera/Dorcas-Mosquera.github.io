@@ -1,0 +1,43 @@
+---
+title: "Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano"
+description: "Ficha del trabajo Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano, de Dorcas Caicedo."
+pagetitle: "Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Conflicto, construcción de paz y desarrollo territorial</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Conflicto, construcción de paz y desarrollo territorial</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho" aria-current="step">Manuscrito en preparación</li>
+        <li>Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</h1>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Saray Caicedo Mosquera</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+          <li>Adriana Patricia Gaitán Mosquera, <span class="afil">Universidad Nacional Abierta y a Distancia</span></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>Este artículo examina si los municipios colombianos donde el conflicto armado ejerció más violencia sexual registran, una década después del Acuerdo de Paz, más embarazos en niñas y menos denuncias de violencia sexual contra la niñez, para lo cual se construye un corte transversal de 1.100 municipios que vincula el legado de violencia sexual armada entre 1985 y 2016, medido con el Observatorio de Memoria y Conflicto del Centro Nacional de Memoria Histórica y con el Registro Único de Víctimas, con los nacimientos de madres de 10 a 14 años, las niñas gestantes atendidas por violencia y las denuncias de delitos sexuales contra niñas, niños y adolescentes entre 2017 y 2025. Mediante modelos de Poisson por pseudo máxima verosimilitud con exposición poblacional, efectos fijos por departamento y controles socioeconómicos, institucionales, de violencia y de composición étnica, complementados con análisis espacial y pruebas de sensibilidad, se encuentra que una desviación estándar adicional de legado se asocia con entre 4 % y 14 % más embarazos en niñas según la especificación y que el cuartil de mayor legado supera al de menor legado entre 30 % y 43 %, una asociación que se replica con ambos registros, no aparece en la fecundidad adulta y se suma a la intensidad actual del conflicto. Alrededor de los municipios con presencia armada, además, las denuncias son 28 % menores sin que se observe una impunidad judicial específica, de modo que, aunque los resultados constituyen asociaciones exploratorias y no efectos causales, sugieren que la violencia sexual de la guerra deja territorios donde la protección de las niñas continúa debilitada y donde el silencio adquiere una geografía propia.</p>
+        <p class="autores">Resumen de un manuscrito en preparación: los resultados pueden cambiar en la versión final.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo, documento de trabajo</dd></div>
+        <div><dt>Palabras clave</dt><dd>Violencia sexual relacionada con el conflicto; embarazo en niñas; legados de la guerra; análisis espacial; Colombia</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

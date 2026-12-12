@@ -1,0 +1,44 @@
+---
+title: "Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023"
+description: "Ficha del trabajo Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023, de Dorcas Caicedo."
+pagetitle: "Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Conflicto, construcción de paz y desarrollo territorial</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Conflicto, construcción de paz y desarrollo territorial</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho" aria-current="step">Manuscrito en preparación</li>
+        <li>Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</h1>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Saray Caicedo Mosquera</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+          <li>Adriana Patricia Gaitán Mosquera, <span class="afil">Universidad Nacional Abierta y a Distancia</span></li>
+          <li>Andrea Danitza Alfonso, <span class="afil">Universidad Pedagógica y Tecnológica de Colombia</span></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>En agosto de 2026 el Gobierno colombiano derogó la suspensión de la aspersión aérea de 2015. Detrás de la decisión está una idea: que el fin de la aspersión produjo el auge de la coca. Este artículo evalúa esa idea con un diseño preregistrado. Usa el área asperjada en 2008-2012 como exposición, el retiro de la aspersión entre 2013 y 2015 como choque, y como variable de resultado la dinámica municipal de la coca: la probabilidad de no tener coca y la de estar en regímenes de baja o alta volatilidad, estimados con un modelo de Markov oculto. La aspersión se concentró en los núcleos cocaleros, y ningún municipio nunca asperjado se les parece. Por eso el estimando principal compara núcleos muy asperjados con núcleos poco asperjados, y uno complementario compara la periferia asperjada con municipios sin aspersión en soporte común. No se detecta un efecto del retiro sobre la probabilidad de no tener coca en los núcleos (0,027; intervalo de -0,166 a 0,219). En la periferia el signo es negativo pero no significativo (-0,146). El diseño solo detectaría efectos de unos 28 puntos porcentuales. La hipótesis de estabilización no pasa la prueba de pretendencias: los núcleos ganaban estabilidad desde 2003-2009, mientras la aspersión relativa en ellos subía hasta 4,7 hectáreas asperjadas por hectárea de coca en 2012. La evidencia no permite atribuir la consolidación de los núcleos al retiro de la aspersión, ni afirmar que la aspersión intensa la haya impedido.</p>
+        <p class="autores">Resumen de un manuscrito en preparación: los resultados pueden cambiar en la versión final.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo, documento de trabajo</dd></div>
+        <div><dt>Palabras clave</dt><dd>Aspersión aérea; cultivos de coca; diferencias en diferencias; preregistro; Colombia</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado o publicado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

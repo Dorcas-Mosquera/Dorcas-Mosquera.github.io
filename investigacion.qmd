@@ -22,27 +22,27 @@ pagetitle: "Investigación. Dorcas Caicedo"
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia</h3>
+      <h3><a href="trabajo-pdet.html">Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</h3>
+      <h3><a href="trabajo-aspersion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera, Adriana Patricia Gaitán Mosquera y Andrea Danitza Alfonso</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</h3>
+      <h3><a href="trabajo-regimen.html">Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</h3>
+      <h3><a href="trabajo-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional)</h3>
+      <h3><a href="trabajo-uso-suelo.html">Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional)</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
   </ul>
@@ -50,14 +50,14 @@ pagetitle: "Investigación. Dorcas Caicedo"
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg>Investigación finalizada</p>
-      <h3>Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos, 2005-2024</h3>
+      <h3><a href="trabajo-dependencia.html">Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos, 2005-2024</a></h3>
       <p class="autores">Dorcas Caicedo, Eddison Nieves y Diego Rosero. Trabajo académico, Universidad de los Llanos.</p>
       <p>Analiza si los departamentos con mayor dependencia minera lograron diversificar su producción tras el fin del superciclo de los commodities en 2014, con un panel de 33 unidades territoriales y un estudio de eventos con efectos fijos bidimensionales. La concentración productiva, medida con el índice de Herfindahl-Hirschman, cae de forma acumulativa, y para 2022 el efecto equivale a 0,76 desviaciones estándar.</p>
       <p class="autores">Existe además una versión como artículo, en preparación, con Adriana Patricia Gaitán Mosquera.</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia</h3>
+      <h3><a href="trabajo-turismo.html">Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia</a></h3>
       <p class="autores">Adriana Patricia Gaitán Mosquera y Dorcas Saray Caicedo Mosquera</p>
     </li>
   </ul>
@@ -65,7 +65,7 @@ pagetitle: "Investigación. Dorcas Caicedo"
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática</h3>
+      <h3><a href="trabajo-ia.html">¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
   </ul>
