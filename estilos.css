@@ -569,3 +569,21 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 }
 @media print { .visor-informe { display: none; } }
 .ficha .estado { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.8rem; font-weight: 600; background: rgba(151, 235, 219, 0.12); color: var(--aqua); border-radius: 999px; padding: 0.2rem 0.65rem 0.2rem 0.5rem; margin: 0 0 1rem; }
+
+/* Biblioteca: tarjetas por documento */
+.biblio { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 30rem), 1fr)); gap: 1.25rem; }
+.biblio-tarjeta { position: relative; display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 1.25rem; padding: 1.1rem; border: 1px solid var(--linea); border-radius: var(--radio); background: rgba(151, 235, 219, 0.04); transition: border-color 0.2s ease, background-color 0.2s ease; }
+.biblio-tarjeta:hover { border-color: var(--turquesa); background: rgba(151, 235, 219, 0.08); }
+.biblio-portada img { display: block; width: 100%; height: auto; border-radius: 3px; background: #fff; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.35); }
+.biblio-cuerpo { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.biblio-tipo { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--aqua); margin: 0 0 0.5rem; }
+.biblio-cuerpo h2 { font-size: 1.25rem; line-height: 1.25; margin: 0 0 0.35rem; }
+.biblio-cuerpo h2 a { color: var(--blanco); text-decoration: none; }
+.biblio-cuerpo h2 a:hover { text-decoration: underline; }
+.biblio-sub { margin: 0 0 0.6rem; color: var(--menta); font-style: italic; }
+.biblio-cuerpo .autores { margin: 0 0 0.3rem; font-size: 0.9rem; }
+.biblio-doi { margin: 0 0 1rem; font-size: 0.85rem; }
+.biblio-leer { margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border-radius: 999px; background: var(--turquesa); color: #00304a; font-weight: 600; text-decoration: none; }
+.biblio-leer:hover, .biblio-leer:focus-visible { color: #00304a; filter: brightness(1.08); }
+@media (max-width: 520px) { .biblio-tarjeta { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.9rem; } .biblio-cuerpo h2 { font-size: 1.1rem; } }
+@media (prefers-reduced-motion: reduce) { .biblio-tarjeta { transition: none; } }
