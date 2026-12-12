@@ -6,6 +6,26 @@
     if (a.getAttribute("href") === actual) a.setAttribute("aria-current", "page");
   });
 
+  // Menu desplegable en pantallas pequenas. Sin JavaScript el menu queda siempre visible.
+  var cab = document.querySelector("header.plancha");
+  var boton = document.querySelector(".menu-boton");
+  if (cab && boton) {
+    cab.classList.add("con-menu");
+    boton.hidden = false;
+    var cerrar = function () {
+      cab.classList.remove("menu-abierto");
+      boton.setAttribute("aria-expanded", "false");
+    };
+    boton.addEventListener("click", function () {
+      var abierto = cab.classList.toggle("menu-abierto");
+      boton.setAttribute("aria-expanded", abierto ? "true" : "false");
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && cab.classList.contains("menu-abierto")) { cerrar(); boton.focus(); }
+    });
+    cab.querySelectorAll(".nav a").forEach(function (a) { a.addEventListener("click", cerrar); });
+  }
+
   var botones = document.querySelectorAll(".filtros button");
   botones.forEach(function (b) {
     b.addEventListener("click", function () {
