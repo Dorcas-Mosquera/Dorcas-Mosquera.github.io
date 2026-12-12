@@ -2,6 +2,7 @@
 (function () {
   var actual = location.pathname.split("/").pop() || "index.html";
   if (actual === "ficha.html" || actual.indexOf("trabajo-") === 0) actual = "investigacion.html";
+  if (actual === "informe-meta.html" || actual.indexOf("lectura-") === 0) actual = "biblioteca.html";
   document.querySelectorAll(".nav a").forEach(function (a) {
     if (a.getAttribute("href") === actual) a.setAttribute("aria-current", "page");
   });

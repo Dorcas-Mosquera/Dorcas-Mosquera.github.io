@@ -6,6 +6,7 @@ pagetitle: "Informe de coyuntura económica del Meta 2023-2026. Dorcas Caicedo"
 
 ```{=html}
 <main id="contenido" class="plancha">
+  <p class="migas"><a href="biblioteca.html">Biblioteca</a> / Informe técnico</p>
   <div class="cabeza-pagina">
     <p class="antetitulo">Informe técnico publicado</p>
     <h1>Informe de coyuntura económica del Meta 2023-2026</h1>

@@ -568,3 +568,4 @@ header.plancha .nav ul { gap: 0 1.9rem; }
   .visor-paginas li { scroll-margin-top: 10rem; }
 }
 @media print { .visor-informe { display: none; } }
+.ficha .estado { display: inline-flex; align-items: center; gap: 0.45rem; font-size: 0.8rem; font-weight: 600; background: rgba(151, 235, 219, 0.12); color: var(--aqua); border-radius: 999px; padding: 0.2rem 0.65rem 0.2rem 0.5rem; margin: 0 0 1rem; }

@@ -1,0 +1,65 @@
+---
+title: "Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz"
+description: "Documento de trabajo de Dorcas Caicedo y Adriana Gaitán sobre el legado de la violencia sexual del conflicto armado, el embarazo en niñas y las denuncias en los municipios de Colombia. Lectura completa en línea, DOI 10.5281/zenodo.25137853."
+pagetitle: "Herencia de violencia sexual y silencio. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="biblioteca.html">Biblioteca</a> / Documento de trabajo</p>
+  <div class="cabeza-pagina">
+    <p class="antetitulo">Documento de trabajo con DOI</p>
+    <h1>Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</h1>
+    <p class="columna">Lo que los datos muestran una década después del Acuerdo de Paz. Examina si los municipios donde el conflicto armado ejerció más violencia sexual registran hoy más embarazos en niñas y menos denuncias de violencia sexual contra la niñez. Los resultados son asociaciones exploratorias, no efectos causales. <a href="trabajo-herencia.html">Ver el resumen y la ficha</a>.</p>
+  </div>
+  <div class="informe-datos">
+    <dl>
+      <div><dt>Autoras</dt><dd>Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</dd></div>
+      <div><dt>Fecha</dt><dd>Diciembre de 2026, versión 1.0</dd></div>
+      <div><dt>Extensión</dt><dd>28 páginas</dd></div>
+      <div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a></dd></div>
+    </dl>
+    <p class="nota-lectura">El documento se puede leer completo en esta página. Para citarlo: Caicedo Mosquera, D. S., y Gaitán Mosquera, A. P. (2026). <em>Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz</em> (Versión 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25137853">https://doi.org/10.5281/zenodo.25137853</a></p>
+  </div>
+  <div class="visor-informe" data-total="28">
+    <div class="visor-barra" role="toolbar" aria-label="Navegación del documento">
+      <span class="visor-contador" aria-live="polite">Página <strong data-pagina>1</strong> de 28</span>
+      <form class="visor-ir">
+        <label for="ir-pagina">Ir a la página</label>
+        <input id="ir-pagina" type="number" min="1" max="28" inputmode="numeric">
+        <button type="submit">Ir</button>
+      </form>
+    </div>
+    <ol class="visor-paginas">
+      <li id="pagina-1"><img src="herencia-doi/p001.webp" width="1240" height="1605" alt="Página 1 del documento" loading="eager" decoding="async" draggable="false"></li>
+      <li id="pagina-2"><img src="herencia-doi/p002.webp" width="1240" height="1605" alt="Página 2 del documento" loading="eager" decoding="async" draggable="false"></li>
+      <li id="pagina-3"><img src="herencia-doi/p003.webp" width="1240" height="1605" alt="Página 3 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-4"><img src="herencia-doi/p004.webp" width="1240" height="1605" alt="Página 4 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-5"><img src="herencia-doi/p005.webp" width="1240" height="1605" alt="Página 5 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-6"><img src="herencia-doi/p006.webp" width="1240" height="1605" alt="Página 6 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-7"><img src="herencia-doi/p007.webp" width="1240" height="1605" alt="Página 7 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-8"><img src="herencia-doi/p008.webp" width="1240" height="1605" alt="Página 8 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-9"><img src="herencia-doi/p009.webp" width="1240" height="1605" alt="Página 9 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-10"><img src="herencia-doi/p010.webp" width="1240" height="1605" alt="Página 10 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-11"><img src="herencia-doi/p011.webp" width="1240" height="1605" alt="Página 11 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-12"><img src="herencia-doi/p012.webp" width="1240" height="1605" alt="Página 12 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-13"><img src="herencia-doi/p013.webp" width="1240" height="1605" alt="Página 13 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-14"><img src="herencia-doi/p014.webp" width="1240" height="1605" alt="Página 14 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-15"><img src="herencia-doi/p015.webp" width="1240" height="1605" alt="Página 15 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-16"><img src="herencia-doi/p016.webp" width="1240" height="1605" alt="Página 16 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-17"><img src="herencia-doi/p017.webp" width="1240" height="1605" alt="Página 17 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-18"><img src="herencia-doi/p018.webp" width="1240" height="1605" alt="Página 18 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-19"><img src="herencia-doi/p019.webp" width="1240" height="1605" alt="Página 19 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-20"><img src="herencia-doi/p020.webp" width="1240" height="1605" alt="Página 20 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-21"><img src="herencia-doi/p021.webp" width="1240" height="1605" alt="Página 21 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-22"><img src="herencia-doi/p022.webp" width="1240" height="1605" alt="Página 22 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-23"><img src="herencia-doi/p023.webp" width="1240" height="1605" alt="Página 23 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-24"><img src="herencia-doi/p024.webp" width="1240" height="1605" alt="Página 24 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-25"><img src="herencia-doi/p025.webp" width="1240" height="1605" alt="Página 25 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-26"><img src="herencia-doi/p026.webp" width="1240" height="1605" alt="Página 26 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-27"><img src="herencia-doi/p027.webp" width="1240" height="1605" alt="Página 27 del documento" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-28"><img src="herencia-doi/p028.webp" width="1240" height="1605" alt="Página 28 del documento" loading="lazy" decoding="async" draggable="false"></li>
+    </ol>
+  </div>
+</main>
+```

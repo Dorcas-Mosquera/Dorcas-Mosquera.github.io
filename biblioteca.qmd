@@ -1,0 +1,32 @@
+---
+title: "Biblioteca"
+description: "Documentos de Dorcas Caicedo publicados con DOI en Zenodo, para leer completos en línea: informes técnicos y documentos de trabajo sobre el Meta y Colombia."
+pagetitle: "Biblioteca. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Biblioteca</h1>
+    <p class="columna">Documentos publicados con DOI en Zenodo. Cada uno se puede leer completo en el sitio, página por página, y citar con su identificador permanente.</p>
+  </div>
+  <h2>Documentos de trabajo</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Documento de trabajo con DOI</p>
+      <h3><a href="lectura-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a>.</p>
+      <p>Legado de la violencia sexual del conflicto armado, embarazo en niñas y denuncias en 1.100 municipios de Colombia. 28 páginas.</p>
+    </li>
+  </ul>
+  <h2>Informes técnicos</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe con DOI</p>
+      <h3><a href="informe-meta.html">Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a>.</p>
+      <p>Indicadores económicos, sociales, de género y de conflicto armado del departamento del Meta. 113 páginas.</p>
+    </li>
+  </ul>
+</main>
+```

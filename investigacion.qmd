@@ -36,9 +36,9 @@ pagetitle: "Investigación. Dorcas Caicedo"
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
     <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Documento de trabajo con DOI</p>
       <h3><a href="trabajo-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</p>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a>. <a href="lectura-herencia.html">Leer completo</a>.</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>

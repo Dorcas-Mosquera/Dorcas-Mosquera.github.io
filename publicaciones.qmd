@@ -18,10 +18,15 @@ pagetitle: "Publicaciones. Dorcas Caicedo"
       <p class="autores">Dorcas Saray Caicedo Mosquera, Laura Melissa Zambrano Hernández y Seydyss Garay Rodríguez. Universu Editores, 2026. ISBN 978-628-96745-3-8.</p>
     </li>
   </ul>
-  <h2>Informes técnicos</h2>
+  <h2>Documentos con DOI</h2>
   <ul class="trabajos">
     <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado</p>
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Documento de trabajo</p>
+      <h3><a href="lectura-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
       <h3><a href="informe-meta.html">Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a>.</p>
     </li>

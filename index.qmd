@@ -86,12 +86,13 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
       <aside class="leyenda" aria-labelledby="leyenda-t">
         <p class="rotulo" id="leyenda-t">Estado de los trabajos</p>
         <ol>
-          <li><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg><a href="documentos.html">Manuscrito en preparación</a><span class="n">7</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg><a href="documentos.html">Manuscrito en preparación</a><span class="n">6</span></li>
           <li><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg><a href="documentos.html">Investigación finalizada</a><span class="n">1</span></li>
           <li><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg><a href="documentos.html">Listo para envío</a><span class="n">1</span></li>
           <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-enviado"/></svg><span>Enviado</span><span class="n">0</span></li>
           <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-evaluacion"/></svg><span>En evaluación</span><span class="n">0</span></li>
           <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-aceptado"/></svg><span>Aceptado</span><span class="n">0</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg><a href="biblioteca.html">Documento de trabajo con DOI</a><span class="n">1</span></li>
           <li><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg><a href="publicaciones.html">Publicado</a><span class="n">2</span></li>
         </ol>
         <small>Cada trabajo muestra su estado según la evidencia disponible. Un manuscrito listo para envío no se presenta como enviado.</small>
