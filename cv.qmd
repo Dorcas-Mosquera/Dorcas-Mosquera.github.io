@@ -71,7 +71,7 @@ pagetitle: "CV. Dorcas Caicedo"
   <h2>Herramientas e idiomas</h2>
   <p>R, Python, Stata, SQL, Excel avanzado con macros (VBA), Power BI, Tableau y herramientas de inteligencia artificial. Transformación de datos, construcción de indicadores y KPIs, y desarrollo de aplicaciones de escritorio para optimización de procesos. Español nativo, inglés intermedio y portugués básico.</p>
   <h2>Manuscritos</h2>
-  <p>Un documento de trabajo con DOI, una investigación finalizada, un manuscrito listo para envío y seis en preparación. Ver <a href="documentos.html">documentos de trabajo</a>.</p>
+  <p>Un documento de trabajo con DOI, una investigación finalizada, un manuscrito listo para envío y seis en preparación. Ver <a href="investigacion.html">investigación</a>.</p>
 
 </main>
 ```

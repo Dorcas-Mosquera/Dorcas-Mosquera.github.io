@@ -8,7 +8,7 @@ pagetitle: "Investigación. Dorcas Caicedo"
 <main id="contenido" class="plancha">
   <div class="cabeza-pagina">
     <h1>Investigación</h1>
-    <p class="columna">Mis trabajos agrupados por línea de investigación. Cada uno muestra su estado editorial según la evidencia disponible. En el sitio solo se publican los resúmenes.</p>
+    <p class="columna">Todos mis trabajos, agrupados por línea de investigación. Cada uno muestra su estado editorial según la evidencia disponible; al final se explica qué significa cada estado. Los documentos con DOI se pueden leer completos en la <a href="biblioteca.html">Biblioteca</a>.</p>
   </div>
   <h2>Economía pública y finanzas territoriales</h2>
   <ul class="trabajos">
@@ -80,5 +80,16 @@ pagetitle: "Investigación. Dorcas Caicedo"
     </li>
   </ul>
 
+  <h2>Qué significa cada estado</h2>
+  <dl class="glosario">
+    <div><dt>Manuscrito en preparación</dt><dd>Hay un manuscrito o borrador en elaboración.</dd></div>
+    <div><dt>Investigación finalizada</dt><dd>Trabajo concluido, por ejemplo en un curso o semillero, que no se ha enviado a una revista.</dd></div>
+    <div><dt>Documento de trabajo con DOI</dt><dd>Versión pública del trabajo depositada en Zenodo con DOI. No ha pasado por evaluación de pares.</dd></div>
+    <div><dt>Listo para envío</dt><dd>Manuscrito completo y formateado para una revista, todavía sin enviar.</dd></div>
+    <div><dt>Enviado</dt><dd>Enviado a una revista, con constancia de envío.</dd></div>
+    <div><dt>En evaluación</dt><dd>La revista lo envió a evaluadores.</dd></div>
+    <div><dt>Aceptado</dt><dd>Aceptado para publicación, con carta de aceptación.</dd></div>
+    <div><dt>Publicado</dt><dd>Publicado, con DOI, ISBN o ISSN verificable.</dd></div>
+  </dl>
 </main>
 ```
