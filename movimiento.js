@@ -57,6 +57,26 @@
     visor.addEventListener("cancel", function (e) { e.preventDefault(); cerrarVisor(); });
   }
 
+  // Visor del informe: contador de pagina, ir a una pagina y menu contextual desactivado sobre las paginas.
+  var visorInf = document.querySelector(".visor-informe");
+  if (visorInf) {
+    var marcador = visorInf.querySelector("[data-pagina]");
+    var paginas = visorInf.querySelectorAll(".visor-paginas li");
+    visorInf.addEventListener("contextmenu", function (e) { if (e.target.closest(".visor-paginas")) e.preventDefault(); });
+    if ("IntersectionObserver" in window) {
+      var obsPag = new IntersectionObserver(function (es) {
+        es.forEach(function (en) { if (en.isIntersecting) marcador.textContent = en.target.id.replace("pagina-", ""); });
+      }, { rootMargin: "-45% 0px -50% 0px" });
+      paginas.forEach(function (p) { obsPag.observe(p); });
+    }
+    visorInf.querySelector(".visor-ir").addEventListener("submit", function (e) {
+      e.preventDefault();
+      var n = parseInt(visorInf.querySelector("#ir-pagina").value, 10);
+      var destino = document.getElementById("pagina-" + n);
+      if (destino) destino.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    });
+  }
+
   var botones = document.querySelectorAll(".filtros button");
   botones.forEach(function (b) {
     b.addEventListener("click", function () {
