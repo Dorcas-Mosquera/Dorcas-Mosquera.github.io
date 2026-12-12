@@ -8,7 +8,6 @@ project:
     - .nojekyll
 
 website:
-  title: "Dorcas Caicedo"
   site-url: "https://dorcas-mosquera.github.io"
   description: "Economista e investigadora con enfoque territorial, Universidad de los Llanos."
 
