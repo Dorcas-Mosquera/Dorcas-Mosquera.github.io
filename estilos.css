@@ -582,8 +582,10 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .biblio-cuerpo h2 a:hover { text-decoration: underline; }
 .biblio-sub { margin: 0 0 0.6rem; color: var(--menta); font-style: italic; }
 .biblio-cuerpo .autores { margin: 0 0 0.3rem; font-size: 0.9rem; }
-.biblio-doi { margin: 0 0 1rem; font-size: 0.85rem; }
-.biblio-leer { margin-top: auto; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border-radius: 999px; background: var(--turquesa); color: #00304a; font-weight: 600; text-decoration: none; }
+.biblio-doi { margin: 0; font-size: 0.85rem; }
+.biblio-item { display: flex; flex-direction: column; align-items: flex-start; gap: 0.6rem; }
+.biblio-item .biblio-tarjeta { width: 100%; flex: 1; }
+.biblio-leer { display: inline-flex; align-items: center; min-height: 36px; padding: 0 0.9rem; border-radius: 999px; background: var(--turquesa); color: #00304a; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
 .biblio-leer:hover, .biblio-leer:focus-visible { color: #00304a; filter: brightness(1.08); }
 @media (max-width: 520px) { .biblio-tarjeta { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.9rem; } .biblio-cuerpo h2 { font-size: 1.1rem; } }
 @media (prefers-reduced-motion: reduce) { .biblio-tarjeta { transition: none; } }

@@ -8,10 +8,12 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
 <main id="contenido" class="plancha">
   <div class="cabeza-pagina">
     <h1>Biblioteca</h1>
-    <p class="columna">Documentos publicados con DOI en Zenodo. Elige un documento para abrirlo: cada uno se lee completo en su propia página y se cita con su identificador permanente.</p>
+    <p class="columna">Elige un documento para abrirlo.</p>
   </div>
   <ul class="biblio">
-    <li class="biblio-tarjeta">
+    <li class="biblio-item">
+      <a class="biblio-leer" href="lectura-herencia.html">Leer documento</a>
+      <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-herencia.html" tabindex="-1" aria-hidden="true"><img src="img/portada-herencia.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
         <p class="biblio-tipo">Documento de trabajo. 28 páginas</p>
@@ -19,10 +21,12 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
         <p class="biblio-sub">Lo que los datos muestran una década después del Acuerdo de Paz</p>
         <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026.</p>
         <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a></p>
-        <a class="biblio-leer" href="lectura-herencia.html">Leer documento</a>
+      </div>
       </div>
     </li>
-    <li class="biblio-tarjeta">
+    <li class="biblio-item">
+      <a class="biblio-leer" href="informe-meta.html">Leer documento</a>
+      <div class="biblio-tarjeta">
       <a class="biblio-portada" href="informe-meta.html" tabindex="-1" aria-hidden="true"><img src="img/portada-informe-meta.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
         <p class="biblio-tipo">Informe técnico. 113 páginas</p>
@@ -30,7 +34,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
         <p class="biblio-sub">Enfoque de género y conflicto armado</p>
         <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
         <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a></p>
-        <a class="biblio-leer" href="informe-meta.html">Leer documento</a>
+      </div>
       </div>
     </li>
   </ul>
