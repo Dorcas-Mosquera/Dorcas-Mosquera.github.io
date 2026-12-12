@@ -32,6 +32,7 @@ format:
         <link rel="preload" href="fonts/spectral-500-latin.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="stylesheet" href="estilos.css?v=20261212e">
+        <script data-goatcounter="https://dorcascaicedo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
         <script src="movimiento.js?v=20261212e" defer></script>
     include-before-body: _header.html
     include-after-body: _footer.html

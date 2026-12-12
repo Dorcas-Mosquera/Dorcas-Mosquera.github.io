@@ -46,3 +46,9 @@ sitio automaticamente (ver `.github/workflows/publicar.yml`).
 GitHub Pages guarda estilos.css y movimiento.js en cache unos 10 minutos. Cuando cambies
 cualquiera de los dos, sube el numero de version en _quarto.yml (por ejemplo ?v=20261212b a
 ?v=20261213a) para que los visitantes vean el cambio de inmediato.
+
+## Visitas
+
+El sitio cuenta visitas con GoatCounter (sin cookies). Las estadisticas se ven en
+https://dorcascaicedo.goatcounter.com con la cuenta de la autora. El codigo del contador esta en
+_quarto.yml, dentro de include-in-header.
