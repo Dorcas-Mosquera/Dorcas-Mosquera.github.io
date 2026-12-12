@@ -263,7 +263,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
     <div class="grafico-texto">
       <h3 id="hhi-meta-t">¿Qué tan especializada es la agricultura de cada municipio del Meta?</h3>
       <p>Distribución del índice de Herfindahl-Hirschman de especialización agrícola de cada municipio del Meta entre 2006 y 2024, donde 0 es máxima diversificación y 1 máxima especialización. Barranca de Upía y Acacías aparecen entre los más especializados, mientras que Granada y El Castillo están entre los más diversificados.</p>
-      <p class="grafico-obra">De un trabajo académico terminado de economía regional sobre el departamento del Meta, realizado en la Universidad de los Llanos.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Dependencia extractiva y resiliencia territorial. Caicedo, Nieves y Rosero. Investigación finalizada, Universidad de los Llanos.</a></p>
     </div>
     <figure class="grafico-imagen"><img src="img/g-hhi-meta.png" width="1600" height="1419" alt="¿Qué tan especializada es la agricultura de cada municipio del Meta?" loading="lazy"></figure>
   </section>
@@ -271,7 +271,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
     <div class="grafico-texto">
       <h3 id="cultivos-meta-t">¿Cuántos cultivos distintos tiene cada municipio del Meta?</h3>
       <p>Número de cultivos registrados en cada municipio del Meta entre 2006 y 2024, que complementa la lectura del índice de especialización, porque un municipio con pocos cultivos tiende a ser más especializado y más expuesto a los choques de precios de un solo producto.</p>
-      <p class="grafico-obra">De un trabajo académico terminado de economía regional sobre el departamento del Meta, realizado en la Universidad de los Llanos.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Dependencia extractiva y resiliencia territorial. Caicedo, Nieves y Rosero. Investigación finalizada, Universidad de los Llanos.</a></p>
     </div>
     <figure class="grafico-imagen"><img src="img/g-cultivos-meta.png" width="1580" height="1600" alt="¿Cuántos cultivos distintos tiene cada municipio del Meta?" loading="lazy"></figure>
   </section>

@@ -48,9 +48,11 @@ pagetitle: "Investigación. Dorcas Caicedo"
   <h2>Recursos naturales y sustentabilidad</h2>
   <ul class="trabajos">
     <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3>Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos</h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</p>
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg>Investigación finalizada</p>
+      <h3>Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos, 2005-2024</h3>
+      <p class="autores">Dorcas Caicedo, Eddison Nieves y Diego Rosero. Trabajo académico, Universidad de los Llanos.</p>
+      <p>Analiza si los departamentos con mayor dependencia minera lograron diversificar su producción tras el fin del superciclo de los commodities en 2014, con un panel de 33 unidades territoriales y un estudio de eventos con efectos fijos bidimensionales. La concentración productiva, medida con el índice de Herfindahl-Hirschman, cae de forma acumulativa, y para 2022 el efecto equivale a 0,76 desviaciones estándar.</p>
+      <p class="autores">Existe además una versión como artículo, en preparación, con Adriana Patricia Gaitán Mosquera.</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
