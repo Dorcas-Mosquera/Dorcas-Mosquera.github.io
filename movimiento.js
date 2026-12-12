@@ -1,0 +1,43 @@
+// Revela los bloques al entrar en pantalla. Sin JavaScript todo queda visible.
+(function () {
+  var actual = location.pathname.split("/").pop() || "index.html";
+  if (actual === "ficha.html") actual = "investigacion.html";
+  document.querySelectorAll(".nav a").forEach(function (a) {
+    if (a.getAttribute("href") === actual) a.setAttribute("aria-current", "page");
+  });
+
+  var botones = document.querySelectorAll(".filtros button");
+  botones.forEach(function (b) {
+    b.addEventListener("click", function () {
+      var f = b.getAttribute("data-filtro");
+      botones.forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+      document.querySelectorAll(".grupo-graficos").forEach(function (g) {
+        g.hidden = !(f === "todos" || g.getAttribute("data-tema") === f);
+        if (!g.hidden) g.querySelectorAll(".revelar").forEach(function (e) { e.classList.add("visible"); });
+      });
+    });
+  });
+
+  var reducir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var sel = "main h2, .cabeza-pagina, .lineas li, .trabajo, .grafico, .graf-indice li, .hitos li, .glosario div, .leyenda, .contacto, .galeria img, .perfil-largo, .herramientas span, .cifras div, .metodos li, .vitrina li, .agenda li";
+  var els = document.querySelectorAll(sel);
+  if (reducir || !("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("anima");
+  var grupos = new Map();
+  els.forEach(function (el) {
+    var p = el.parentElement;
+    var n = grupos.get(p) || 0;
+    el.style.setProperty("--i", Math.min(n, 6));
+    grupos.set(p, n + 1);
+    el.classList.add("revelar");
+  });
+  var io = new IntersectionObserver(function (entradas) {
+    entradas.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add("visible"); io.unobserve(e.target); }
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  els.forEach(function (el) { io.observe(el); });
+  document.querySelectorAll("[data-imprimir]").forEach(function (b) {
+    b.addEventListener("click", function () { window.print(); });
+  });
+})();

@@ -1,0 +1,29 @@
+---
+title: "Datos y código"
+pagetitle: "Datos y código. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Datos y código</h1>
+    <p class="columna">Herramientas y documentos metodológicos que he desarrollado.</p>
+  </div>
+  <h2>Lenguajes y herramientas</h2>
+  <p class="herramientas"><span>R</span><span>Python</span><span>Stata</span><span>SQL</span><span>Excel avanzado</span><span>Macros en Excel (VBA)</span><span>Power BI</span><span>Tableau</span><span>Herramientas de IA</span></p>
+  <h2>Qué hago con los datos</h2>
+  <ul class="lineas">
+    <li><h3>Transformación y limpieza</h3><p>Integro y depuro bases de datos de fuentes oficiales, construyo paneles municipales y automatizo procesos con SQL, Python, R y macros.</p></li>
+    <li><h3>Indicadores y KPIs</h3><p>Diseño indicadores compuestos y tableros de seguimiento con KPIs para medir resultados y apoyar la toma de decisiones.</p></li>
+    <li><h3>Análisis y modelación</h3><p>Aplico estadística, econometría de panel, econometría espacial y evaluación de impacto para responder preguntas de política pública.</p></li>
+    <li><h3>Aplicaciones de escritorio</h3><p>Desarrollo aplicaciones de escritorio para optimizar y automatizar procesos de análisis y gestión de información.</p></li>
+  </ul>
+  <h2>Recursos</h2>
+  <ul class="lineas">
+    <li><h3>Econometría espacial: modelos clásicos y de vanguardia</h3><p>Documento técnico de septiembre de 2026 sobre los modelos de econometría espacial y su aplicación.</p></li>
+    <li><h3>Panel Builder</h3><p>Aplicación en R y Shiny para construir paneles socioeconómicos municipales a partir del Panel Municipal del CEDE.</p></li>
+  </ul>
+  <p class="nota">Estos recursos se publicarán cuando estén listos. Los datos de fuentes oficiales (CEDE, DANE, DNP, ANH) no se redistribuyen aquí; se consultan en la fuente original.</p>
+
+</main>
+```

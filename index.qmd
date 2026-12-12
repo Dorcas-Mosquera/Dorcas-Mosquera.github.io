@@ -1,0 +1,121 @@
+---
+title: "Investigo cómo el Estado, las instituciones y los recursos públicos moldean el desarrollo económico de los territorios colombianos."
+pagetitle: "Dorcas Caicedo. Economista e investigadora"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <section class="apertura">
+    <div>
+      <p class="antetitulo">Economía aplicada y políticas públicas</p>
+      <h1 class="perfil">Investigo cómo el Estado, las instituciones y los recursos públicos moldean el desarrollo económico de los territorios colombianos.</h1>
+      <p class="bajada">Trabajo en economía aplicada, análisis de políticas públicas y métodos cuantitativos, de modo que construyo bases de datos municipales, indicadores y modelos de panel, y uso la econometría espacial y la evaluación de impacto para pasar de describir los problemas a identificar sus mecanismos.</p>
+      <p class="enlaces"><a href="investigacion.html">Ver investigación</a><a href="graficos.html">Ver gráficos</a><a href="cv.html">CV</a><a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></p>
+    </div>
+    <figure class="retrato retrato-acento"><img src="img/retrato.jpg" width="900" height="900" alt="Retrato de Dorcas Caicedo"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
+  </section>
+
+  <section class="agenda">
+    <div>
+      <h2>Una agenda con hilo conductor</h2>
+      <p>Mis investigaciones no son temas sueltos, porque todas indagan la relación entre el Estado, las instituciones, los recursos públicos y el desarrollo económico territorial, y conectan la economía pública con la economía regional para explicar por qué unos territorios desarrollan capacidades productivas y otros no.</p>
+      <div class="agenda-extra">
+        <p>Algunas de las preguntas que guían mi trabajo:</p>
+        <ul class="preguntas">
+          <li>¿Quién paga la transición energética en los municipios petroleros?</li>
+          <li>¿Se tradujo la designación PDET en más actividad económica?</li>
+          <li>¿Cómo se relaciona la presencia del Estado con el crecimiento territorial?</li>
+        </ul>
+      </div>
+    </div>
+    <ul>
+      <li>Presencia del Estado y crecimiento económico</li>
+      <li>Regalías y transición en los municipios petroleros</li>
+      <li>Programas de Desarrollo con Enfoque Territorial y actividad económica</li>
+      <li>Vulnerabilidad fiscal y productiva de los municipios</li>
+      <li>Economía de la coca, conflicto y construcción de paz</li>
+      <li>Relaciones espaciales entre territorios</li>
+    </ul>
+  </section>
+
+  <h2>Cómo investigo</h2>
+  <ul class="metodos">
+    <li><h3>Econometría espacial</h3><p>Índices de Moran, mapas LISA y agrupamientos bivariados para ver cómo se concentran los fenómenos en el territorio.</p></li>
+    <li><h3>Evaluación de impacto</h3><p>Estudios de eventos, diferencias en diferencias con tratamiento continuo y el estimador doblemente robusto de Callaway y Sant'Anna.</p></li>
+    <li><h3>Regímenes y redes</h3><p>Modelos de cambio de régimen, redes de sincronización y detección de comunidades para seguir la dinámica de la coca municipal.</p></li>
+    <li><h3>Análisis de políticas públicas</h3><p>Evalúo si las reformas y los programas públicos, como las regalías o los PDET, producen resultados observables en los datos.</p></li>
+    <li><h3>Índices y simulación</h3><p>Índices compuestos de vulnerabilidad con pruebas de robustez de Monte Carlo y escenarios de producción a 2035.</p></li>
+  </ul>
+
+  <h2>Gráficos destacados</h2>
+  <ul class="vitrina">
+    <li><a href="graficos.html#vulnerabilidad"><img src="img/g-vulnerabilidad.png" width="1120" height="1400" alt="" loading="lazy"><span>¿Qué municipios son más vulnerables a la caída de las regalías?</span></a></li>
+    <li><a href="graficos.html#cuerdas"><img src="img/g-cuerdas.png" width="1445" height="1600" alt="" loading="lazy"><span>¿Entre qué regiones se sincronizan los cultivos de coca?</span></a></li>
+    <li><a href="graficos.html#bivariado"><img src="img/g-bivariado.png" width="1600" height="1269" alt="" loading="lazy"><span>¿Dónde coinciden el legado de la guerra, el embarazo en niñas y el silencio?</span></a></li>
+  </ul>
+  <p><a href="graficos.html">Ver los 25 gráficos</a></p>
+
+  <h2 id="lineas">Líneas de investigación</h2>
+  <ul class="lineas">
+    <li><h3><a href="investigacion.html">Economía pública y finanzas territoriales</a></h3><p>Regalías, recaudo propio y vulnerabilidad fiscal de los municipios frente a la transición energética.</p></li>
+    <li><h3><a href="investigacion.html">Conflicto, construcción de paz y desarrollo territorial</a></h3><p>Cultivos de coca, aspersión aérea, Programas de Desarrollo con Enfoque Territorial y sus efectos en la actividad económica municipal.</p></li>
+    <li><h3><a href="investigacion.html">Recursos naturales y sustentabilidad</a></h3><p>Dependencia extractiva, diversificación productiva y turismo en territorios rurales.</p></li>
+    <li><h3><a href="investigacion.html">Métodos cuantitativos</a></h3><p>Econometría espacial, evaluación de políticas públicas e inteligencia artificial aplicada a la econometría.</p></li>
+  </ul>
+
+  <h2>Trabajos recientes</h2>
+  <div class="estado-trabajos">
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg>Listo para envío</p>
+      <h3><a href="ficha.html">¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3><a href="investigacion.html">Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3><a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera, Adriana Patricia Gaitán Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+  </ul>
+      <aside class="leyenda" aria-labelledby="leyenda-t">
+        <p class="rotulo" id="leyenda-t">Estado de los trabajos</p>
+        <ol>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg><a href="documentos.html">Manuscrito en preparación</a><span class="n">8</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg><a href="documentos.html">Listo para envío</a><span class="n">1</span></li>
+          <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-enviado"/></svg><span>Enviado</span><span class="n">0</span></li>
+          <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-evaluacion"/></svg><span>En evaluación</span><span class="n">0</span></li>
+          <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-aceptado"/></svg><span>Aceptado</span><span class="n">0</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg><a href="publicaciones.html">Publicado</a><span class="n">1</span></li>
+        </ol>
+        <small>Cada trabajo muestra su estado según la evidencia disponible. Un manuscrito listo para envío no se presenta como enviado.</small>
+      </aside>
+  </div>
+  <p style="margin-top:1.25rem"><a href="investigacion.html">Ver los nueve trabajos</a></p>
+
+  <h2 id="contacto">Contacto</h2>
+  <section class="contacto contacto-amplio">
+    <div class="contacto-texto">
+      <p class="contacto-titulo">Conversemos sobre investigación</p>
+      <p>Estoy abierta a colaborar en proyectos de investigación, evaluaciones de políticas públicas y análisis de datos territoriales, así como a participar en seminarios, congresos y redes académicas.</p>
+      <ul class="temas-contacto">
+        <li>Coautorías y proyectos conjuntos</li>
+        <li>Evaluación de políticas públicas</li>
+        <li>Econometría espacial y datos municipales</li>
+        <li>Ponencias y divulgación</li>
+      </ul>
+      <ul class="canales">
+        <li><span>Correo</span><a href="mailto:caicedodorcas1209@gmail.com">caicedodorcas1209@gmail.com</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/573245706318">+57 324 570 6318</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/dorcas-caicedo/">dorcas-caicedo</a></li>
+        <li><span>ORCID</span><a href="https://orcid.org/0000-0001-7061-5973">0000-0001-7061-5973</a></li>
+      </ul>
+    </div>
+    <img src="img/ponencia.jpg" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia" loading="lazy">
+  </section>
+</main>
+```

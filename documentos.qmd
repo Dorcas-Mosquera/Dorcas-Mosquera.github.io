@@ -1,0 +1,74 @@
+---
+title: "Documentos de trabajo"
+pagetitle: "Documentos de trabajo. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Documentos de trabajo</h1>
+    <p class="columna">Manuscritos que aún no han sido publicados, ordenados por estado editorial.</p>
+  </div>
+  <h2>Listo para envío</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg>Listo para envío</p>
+      <h3><a href="ficha.html">¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+  </ul>
+  <h2>Manuscrito en preparación</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera, Adriana Patricia Gaitán Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional)</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia</h3>
+      <p class="autores">Adriana Patricia Gaitán Mosquera y Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+  </ul>
+  <h2>Qué significa cada estado</h2>
+  <dl class="glosario">
+    <div><dt>Manuscrito en preparación</dt><dd>Hay un manuscrito o borrador en elaboración.</dd></div>
+    <div><dt>Listo para envío</dt><dd>Manuscrito completo y formateado para una revista, todavía sin enviar.</dd></div>
+    <div><dt>Enviado</dt><dd>Enviado a una revista, con constancia de envío.</dd></div>
+    <div><dt>En evaluación</dt><dd>La revista lo envió a evaluadores.</dd></div>
+    <div><dt>Aceptado</dt><dd>Aceptado para publicación, con carta de aceptación.</dd></div>
+    <div><dt>Publicado</dt><dd>Publicado, con DOI, ISBN o ISSN verificable.</dd></div>
+  </dl>
+
+</main>
+```

@@ -1,0 +1,74 @@
+---
+title: "Curriculum vitae"
+pagetitle: "CV. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Curriculum vitae</h1>
+    
+  </div>
+  <p class="enlaces-claro"><button type="button" class="boton-cv" data-imprimir>Guardar en PDF o imprimir</button></p>
+  <h2>Formación</h2>
+  <ul class="hitos">
+    <li><strong>Economista</strong>, Universidad de los Llanos, de agosto de 2020 a agosto de 2026.</li>
+    <li><strong>Técnica en Contabilización de Operaciones Comerciales y Financieras</strong>, SENA, de 2017 a 2018.</li>
+  </ul>
+  <h2>Investigación</h2>
+  <ul class="hitos">
+    <li><strong>Investigadora</strong>, Semillero de Estructura Productiva (SIEP), Universidad de los Llanos, desde junio de 2026.</li>
+    <li><strong>Coordinadora estudiantil</strong>, Semillero de Economía Regional, Universidad de los Llanos, durante 2025.</li>
+  </ul>
+  <h2>Experiencia profesional</h2>
+  <ul class="hitos">
+    <li><strong>Economista y editora de contenido digital</strong>, Radio 1, desde enero de 2026. Redacción de noticias económicas y análisis de coyuntura regional y nacional con base en fuentes oficiales.</li>
+    <li><strong>Técnica de campo</strong>, LAP, Especialistas en Análisis de Datos, de febrero de 2022 a junio de 2023.</li>
+    <li><strong>Secretaria administrativa</strong>, Abogados Soluciones Integrales, de agosto de 2019 a agosto de 2020.</li>
+  </ul>
+  <h2>Publicaciones y ponencias</h2>
+  <ul class="hitos">
+    <li>Capítulo de libro: Evolución de la actividad económica de explotación de hidrocarburos en el Meta (2005-2024). Universu Editores, 2026.</li>
+    <li>Ponencia en Cartagena, 2025. Póster en el ITFIP, 2021.</li>
+  </ul>
+  <h2>Certificaciones y cursos</h2>
+  <div class="certs">
+    <section>
+      <h3>Análisis de datos y programación</h3>
+      <ul>
+        <li><strong>Google Data Analytics</strong> y <strong>Google Advanced Data Analytics</strong><span>Google y Coursera</span></li>
+        <li><strong>Análisis de datos con programación R</strong><span>Coursera, 2025</span></li>
+        <li><strong>Introducción a Python</strong><span>Coursera, 2025</span></li>
+        <li><strong>Fundamentos de la ciencia de datos</strong><span>Coursera, 2025</span></li>
+        <li><strong>Web Development with Python</strong><span>IBM SkillsBuild, 2025</span></li>
+        <li><strong>Fundamentos de Git y GitHub</strong><span>IBM SkillsBuild, 2025</span></li>
+      </ul>
+    </section>
+    <section>
+      <h3>Tecnología, datos y gestión</h3>
+      <ul>
+        <li><strong>Plan Nacional de Infraestructura de Datos y Modelo de Gobernanza</strong><span>MinTIC</span></li>
+        <li><strong>Activos, amenazas y vulnerabilidades</strong><span>Google, 2025</span></li>
+        <li><strong>Cybersecurity Fundamentals</strong><span>IBM SkillsBuild, 2025</span></li>
+        <li><strong>Explore Emerging Tech</strong><span>IBM SkillsBuild, 2025</span></li>
+        <li><strong>Fundamentos de Internet</strong><span>IBM SkillsBuild, 2025</span></li>
+        <li><strong>Agile Explorer</strong><span>IBM SkillsBuild, 2025</span></li>
+      </ul>
+    </section>
+    <section>
+      <h3>Políticas públicas y comunicación</h3>
+      <ul>
+        <li><strong>Construcción de Paz y Administración Pública</strong><span>ESAP</span></li>
+        <li><strong>Storytelling en Marketing Digital</strong><span>University of Chicago y Coursera</span></li>
+        <li><strong>Marketing Digital</strong><span>Fundación Telefónica Movistar</span></li>
+        <li><strong>Desarrollo de Contenido Digital</strong><span>Fundación Carlos Slim</span></li>
+      </ul>
+    </section>
+  </div>
+  <h2>Herramientas e idiomas</h2>
+  <p>R, Python, Stata, SQL, Excel avanzado con macros (VBA), Power BI, Tableau y herramientas de inteligencia artificial. Transformación de datos, construcción de indicadores y KPIs, y desarrollo de aplicaciones de escritorio para optimización de procesos. Español nativo, inglés intermedio y portugués básico.</p>
+  <h2>Manuscritos</h2>
+  <p>Un manuscrito listo para envío y ocho en preparación. Ver <a href="documentos.html">documentos de trabajo</a>.</p>
+
+</main>
+```

@@ -1,0 +1,45 @@
+---
+title: "¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos"
+pagetitle: "¿Quién paga la transición? Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="investigacion.html">Investigación</a> / Economía pública y finanzas territoriales</p>
+  <div class="ficha">
+    <article>
+      <p class="serie"><strong>Documentos de investigación</strong>. Economía regional, pública y territorial</p>
+      <ol class="escala" aria-label="Estado editorial">
+        <li class="hecho">Manuscrito en preparación</li>
+        <li class="hecho" aria-current="step">Listo para envío</li>
+        <li>Enviado</li>
+        <li>En evaluación</li>
+        <li>Aceptado</li>
+        <li>Publicado</li>
+      </ol>
+      <h1>¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos</h1>
+      <p class="traduccion" lang="en"><span lang="es">Traducción</span>Who pays for the transition? The geography of fiscal and productive vulnerability in Colombia's oil-producing municipalities</p>
+      <div class="autoria">
+        <ul>
+          <li><strong>Dorcas Saray Caicedo Mosquera</strong>, <span class="afil">Universidad de los Llanos</span>. <a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></li>
+          <li>Andrea Danitza Alfonso, <span class="afil">Universidad Pedagógica y Tecnológica de Colombia</span></li>
+        </ul>
+      </div>
+      <h2 style="margin-top:0">Resumen</h2>
+      <div class="columna">
+        <p>Este artículo pregunta qué municipios colombianos asumirán la pérdida de regalías que traerá la caída de la producción de hidrocarburos, si su recaudo propio puede compensarla y cuánto pesa esa pérdida en sus presupuestos. Para responder, construye un índice de vulnerabilidad fiscal y productiva para 1.102 municipios, con exposición, sensibilidad y capacidad de adaptación, cuya robustez se prueba con 1.000 escenarios de Monte Carlo y cuya geografía se analiza con autocorrelación espacial; estima estudios de eventos con tratamiento continuo para las reformas del Sistema General de Regalías de 2012 y 2020; y simula la pérdida a 2035 bajo tres escenarios de producción.</p>
+        <p>Los productores de la Orinoquía son más vulnerables que los del resto del país y la baja capacidad de adaptación forma agrupaciones espaciales, mientras que en ninguna reforma la respuesta del recaudo propio queda identificada, porque las tendencias previas no lo permiten. La pérdida que incluye todas las regalías del presupuesto es entre 6 y 10 veces la de las asignaciones directas y se concentra en municipios con menor capacidad de adaptación, de modo que la transición no puede planearse suponiendo que el recaudo propio compensará esa pérdida.</p>
+      </div>
+    </article>
+    <aside class="margen-info" aria-label="Información del trabajo">
+      <dl>
+        <div><dt>Tipo</dt><dd>Artículo, documento de trabajo</dd></div>
+        <div><dt>JEL</dt><dd>H71, H77, O54, Q32, Q35, Q48, R12</dd></div>
+        <div><dt>Palabras clave</dt><dd>Regalías; transición energética; vulnerabilidad fiscal</dd></div>
+        <div><dt>Versión</dt><dd>Diciembre de 2026</dd></div>
+        <div><dt>Documento</dt><dd>No se publica en el sitio mientras no haya sido enviado</dd></div>
+      </dl>
+    </aside>
+  </div>
+</main>
+```

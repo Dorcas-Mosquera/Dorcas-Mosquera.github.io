@@ -1,0 +1,71 @@
+---
+title: "Investigación"
+pagetitle: "Investigación. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Investigación</h1>
+    <p class="columna">Mis trabajos agrupados por línea de investigación. Cada uno muestra su estado editorial según la evidencia disponible. En el sitio solo se publican los resúmenes.</p>
+  </div>
+  <h2>Economía pública y finanzas territoriales</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg>Listo para envío</p>
+      <h3><a href="ficha.html">¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+  </ul>
+  <h2>Conflicto, construcción de paz y desarrollo territorial</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera, Adriana Patricia Gaitán Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional)</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+  </ul>
+  <h2>Recursos naturales y sustentabilidad</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia</h3>
+      <p class="autores">Adriana Patricia Gaitán Mosquera y Dorcas Saray Caicedo Mosquera</p>
+    </li>
+  </ul>
+  <h2>Métodos cuantitativos</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3>¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+  </ul>
+
+</main>
+```

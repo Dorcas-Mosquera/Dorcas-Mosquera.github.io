@@ -1,0 +1,42 @@
+# Sitio academico de Dorcas Caicedo
+
+Sitio construido con Quarto y publicado en GitHub Pages.
+
+## Estructura
+
+- `_quarto.yml`: configuracion general del sitio.
+- `_header.html` y `_footer.html`: encabezado y pie comunes a todas las paginas.
+- `estilos.css`: diseno visual (colores, tipografia, componentes).
+- `movimiento.js`: transiciones, filtros de graficos y marca del menu activo.
+- `*.qmd`: una pagina por archivo (inicio, sobre mi, investigacion, documentos,
+  publicaciones, graficos, datos y codigo, CV y ficha).
+- `img/`: retrato, fotografias y graficos. `fonts/`: tipografias locales.
+
+## Ver el sitio en el computador
+
+```
+quarto preview
+```
+
+## Publicar cambios
+
+Cada vez que se suben cambios a la rama `main`, GitHub construye y publica el
+sitio automaticamente (ver `.github/workflows/publicar.yml`).
+
+## Agregar una investigacion nueva
+
+1. Abrir `investigacion.qmd` y copiar un bloque `<li class="trabajo">...</li>`
+   de la linea de investigacion que corresponda.
+2. Cambiar titulo, autores, estado y resumen. Estados validos: Manuscrito en
+   preparacion, Listo para envio, Enviado, En evaluacion, Aceptado, Publicado.
+3. Si el trabajo cambia de estado, actualizar tambien `documentos.qmd` y los
+   conteos de la leyenda en `index.qmd`.
+4. Para agregar un grafico, guardar la imagen en `img/` y copiar un bloque
+   `<section class="grafico">` en `graficos.qmd`.
+
+## Reglas de contenido
+
+- No publicar manuscritos completos, PDF, bases de datos ni certificados.
+- No presentar un trabajo enviado como publicado ni inventar revistas o DOI.
+- Antes de abrir el sitio a buscadores, quitar la linea
+  `<meta name="robots" content="noindex">` de `_quarto.yml`.

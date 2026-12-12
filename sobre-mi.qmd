@@ -1,0 +1,44 @@
+---
+title: "Sobre mí"
+pagetitle: "Sobre mí. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Sobre mí</h1>
+    
+  </div>
+  <div class="sobre">
+    <div>
+      <p class="perfil-largo">Soy economista de la Universidad de los Llanos e investigadora con enfoque territorial en el Semillero de Estructura Productiva (SIEP), y trabajo en la intersección entre la economía aplicada, el análisis de políticas públicas y los métodos cuantitativos.</p>
+      <p>Me interesa comprender cómo se configuran las desigualdades territoriales, por qué unas regiones desarrollan capacidades productivas y otras no, y cómo la presencia del Estado y el uso de los recursos públicos inciden en las dinámicas económicas locales. Por eso no me quedo en describir los problemas, sino que busco identificar sus mecanismos con datos municipales, econometría espacial y evaluación de impacto, desde la construcción de las bases de datos hasta la interpretación de los resultados.</p>
+      <p>Me acerco también a la sociología, la ruralidad, el género y las instituciones para enriquecer la mirada económica, porque detrás de cada indicador hay condiciones de vida concretas y territorios con posibilidades reales de transformación.</p>
+      <h2>Investigación</h2>
+      <ul class="hitos">
+        <li><strong>Investigadora</strong>, Semillero de Estructura Productiva (SIEP), Universidad de los Llanos, desde junio de 2026. Allí desarrollo mis investigaciones sobre economía regional, conflicto y desarrollo territorial, que van desde el diseño metodológico hasta la escritura de los manuscritos.</li>
+        <li><strong>Coordinadora estudiantil</strong>, Semillero de Economía Regional, Universidad de los Llanos, durante 2025. Coordiné proyectos de investigación aplicada en los que participé en el diseño metodológico, la gestión de bases de datos y la construcción de indicadores, y además acompañé la elaboración de informes técnicos y productos de divulgación.</li>
+      </ul>
+      <h2>Trabajo actual</h2>
+      <ul class="hitos">
+        <li><strong>Economista y editora de contenido digital</strong>, Radio 1, desde enero de 2026. Redacto noticias económicas y elaboro análisis de coyuntura regional y nacional a partir de fuentes oficiales, de modo que sigo indicadores y tendencias, identifico los cambios que importan y los convierto en contenidos claros para audiencias que no son especialistas.</li>
+      </ul>
+      <h2>Formación</h2>
+      <ul class="hitos">
+        <li><strong>Economista</strong>, Universidad de los Llanos, de 2020 a 2026, con formación en estadística, econometría, métodos cuantitativos, desarrollo regional y evaluación de políticas públicas.</li>
+        <li><strong>Técnica en Contabilización de Operaciones Comerciales y Financieras</strong>, SENA, de 2017 a 2018.</li>
+      </ul>
+      <h2>Herramientas e idiomas</h2>
+      <p>Trabajo con R, Python y Stata para el análisis estadístico y econométrico, con SQL para la gestión y transformación de bases de datos, y con Excel avanzado, macros, Power BI y Tableau para los indicadores, los KPIs y la visualización; además desarrollo aplicaciones de escritorio para optimizar procesos e incorporo herramientas de inteligencia artificial en mi trabajo de análisis. Hablo español como lengua materna, inglés en nivel intermedio y portugués en nivel básico.</p>
+      <h2>Divulgación</h2>
+      <p>Comparto mis investigaciones en ponencias y ferias de semilleros, y también en medios locales como Radio 1, porque creo que los datos sobre el territorio deben llegar a quienes lo habitan.</p>
+    </div>
+    <div class="galeria">
+      <img src="img/retrato-oficina.jpg" width="900" height="1200" alt="Dorcas Caicedo en una oficina" loading="lazy">
+      <img src="img/radio.jpg" width="960" height="1280" alt="Dorcas Caicedo en una cabina de radio" loading="lazy">
+      <img src="img/semillero.jpg" width="900" height="1200" alt="Dorcas Caicedo en el stand de un semillero de investigación" loading="lazy">
+    </div>
+  </div>
+
+</main>
+```

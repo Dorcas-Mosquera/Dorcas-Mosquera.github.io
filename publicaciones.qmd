@@ -1,0 +1,35 @@
+---
+title: "Publicaciones"
+pagetitle: "Publicaciones. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Publicaciones</h1>
+    <p class="columna">Trabajos publicados y presentados en eventos académicos. Los artículos se agregarán a medida que se publiquen.</p>
+  </div>
+  <h2>Capítulos de libro</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado</p>
+      <h3>Evolución de la actividad económica de explotación de hidrocarburos en el Meta. Un enfoque en política de regalías (2005-2024)</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera, Laura Melissa Zambrano Hernández y Seydyss Garay Rodríguez. Universu Editores, 2026. ISBN 978-628-96745-3-8.</p>
+    </li>
+  </ul>
+  <h2>Ponencias</h2>
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado">Ponencia, 2025</p>
+      <h3>Evolución de la actividad económica de explotación de hidrocarburos en el Meta (2005-2024)</h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Cartagena, 2025.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado">Póster, 2021</p>
+      <h3>La evolución de la pobreza en el Meta</h3>
+      <p class="autores">Memorias del ITFIP, 2021. ISSN 2665-1637.</p>
+    </li>
+  </ul>
+
+</main>
+```

@@ -1,0 +1,280 @@
+---
+title: "Gráficos y mapas"
+pagetitle: "Gráficos y mapas. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="graf-intro">
+    <div>
+      <h1>Gráficos y mapas</h1>
+      <p class="columna">25 visualizaciones de mis investigaciones, entre mapas, redes, estudios de eventos y distribuciones. Cada una responde una pregunta y explica lo que muestra. Los resultados de trabajos que aún no han sido publicados pueden cambiar en la versión final.</p>
+    </div>
+  </div>
+  <div class="filtros" role="group" aria-label="Filtrar gráficos por tema">
+    <button type="button" aria-pressed="true" data-filtro="todos">Todos <span>25</span></button>
+    <button type="button" aria-pressed="false" data-filtro="petroleo">Petróleo, regalías y transición energética <span>5</span></button>
+    <button type="button" aria-pressed="false" data-filtro="coca">Regímenes territoriales de la coca <span>5</span></button>
+    <button type="button" aria-pressed="false" data-filtro="aspersion-g">Fin de la aspersión aérea <span>3</span></button>
+    <button type="button" aria-pressed="false" data-filtro="paz">Programas de Desarrollo con Enfoque Territorial <span>3</span></button>
+    <button type="button" aria-pressed="false" data-filtro="genero">Violencia sexual armada y embarazo en niñas <span>6</span></button>
+    <button type="button" aria-pressed="false" data-filtro="territorio">Presencia estatal y economía del Meta <span>3</span></button>
+  </div>
+  <section class="grupo-graficos" data-tema="petroleo" aria-labelledby="g-petroleo">
+  <h2 id="g-petroleo">Petróleo, regalías y transición energética</h2>
+  <section class="grafico" id="produccion-hab" aria-labelledby="produccion-hab-t">
+    <div class="grafico-texto">
+      <h3 id="produccion-hab-t">¿Dónde se produce el petróleo y el gas por habitante?</h3>
+      <p>Producción de crudo y gas por habitante en cada municipio, que es el primer indicador del componente de exposición del índice de vulnerabilidad. La producción se concentra en pocos municipios, buena parte de ellos en la Orinoquía, y en la mayor parte del país es nula.</p>
+      <p class="destacado"><strong>128</strong> municipios tuvieron producción de hidrocarburos entre 2013 y 2025.</p>
+      <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos de la ANH y el DANE.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-produccion-hab.png" width="1280" height="1600" alt="¿Dónde se produce el petróleo y el gas por habitante?" loading="lazy"></figure>
+  </section>
+  <section class="grafico" id="dependencia" aria-labelledby="dependencia-t">
+    <div class="grafico-texto">
+      <h3 id="dependencia-t">¿Qué municipios dependen más de las regalías para financiarse?</h3>
+      <p>Peso de las regalías en los ingresos de cada municipio, que es el indicador con el que el índice mide la sensibilidad de los presupuestos. Los tonos más oscuros señalan los municipios donde las regalías superan el 20 % de los ingresos, y la línea marca la Orinoquía, donde esa dependencia es más frecuente.</p>
+      <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del DNP (Operaciones Efectivas de Caja).</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-dependencia.png" width="1280" height="1600" alt="¿Qué municipios dependen más de las regalías para financiarse?" loading="lazy"></figure>
+  </section>
+  <section class="grafico" id="vulnerabilidad" aria-labelledby="vulnerabilidad-t">
+    <div class="grafico-texto">
+      <h3 id="vulnerabilidad-t">¿Qué municipios son más vulnerables a la caída de las regalías?</h3>
+      <p>El mapa clasifica a los 1.102 municipios según un índice de vulnerabilidad fiscal y productiva que combina tres componentes: exposición a las regalías, sensibilidad de sus presupuestos y baja capacidad de adaptación. Los tonos más oscuros son los municipios más vulnerables. La línea blanca marca la Orinoquía, donde los municipios productores resultan más vulnerables que los del resto del país.</p>
+        <p class="destacado"><strong>10 de 20</strong> de los productores más vulnerables están en la Orinoquía, que reúne 32 de los 128 municipios productores. La posición exacta de cada municipio en el ordenamiento es incierta.</p>
+      <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos de la ANH, el DNP, el DANE y el CEDE.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-vulnerabilidad.png" width="1120" height="1400" alt="¿Qué municipios son más vulnerables a la caída de las regalías?" loading="eager"></figure>
+  </section>
+  <section class="grafico" id="lisa" aria-labelledby="lisa-t">
+    <div class="grafico-texto">
+      <h3 id="lisa-t">¿La vulnerabilidad se agrupa en el territorio?</h3>
+      <p>El mapa muestra dónde un municipio vulnerable está rodeado de municipios igualmente vulnerables (y al revés). Se calcula con el índice de Moran local, que compara cada municipio con sus vecinos. Solo aparecen las agrupaciones estadísticamente significativas.</p>
+      <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del DANE (Marco Geoestadístico Nacional 2023).</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-lisa.png" width="1120" height="1400" alt="¿La vulnerabilidad se agrupa en el territorio?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="orinoquia" aria-labelledby="orinoquia-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="orinoquia-t">¿Cómo se ve la vulnerabilidad dentro de la Orinoquía?</h3>
+      <p>Acercamiento al índice de vulnerabilidad fiscal y productiva en la Orinoquía, con los municipios estudiados como casos señalados en el mapa. La diferencia con los productores del resto del país no viene de la exposición, que es parecida, sino de una sensibilidad mucho mayor, es decir, de presupuestos y economías más atados a las regalías.</p></div><div class="lado-b">
+      <p class="destacado"><strong>0,471 frente a 0,413</strong> es la mediana del índice en los productores de la Orinoquía frente a los del resto del país (prueba de Wilcoxon, p = 0,002).</p>
+      <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos de la ANH, el DNP, el DANE y el CEDE.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-orinoquia.png" width="1600" height="1133" alt="¿Cómo se ve la vulnerabilidad dentro de la Orinoquía?" loading="lazy"></figure>
+  </section>
+  </section>
+  <section class="grupo-graficos" data-tema="coca" aria-labelledby="g-coca">
+  <h2 id="g-coca">Regímenes territoriales de la coca</h2>
+  <section class="grafico ancho" id="violin" aria-labelledby="violin-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="violin-t">¿Qué tan volátil es la coca en cada régimen?</h3>
+      <p>Cada punto es un municipio y su altura es la volatilidad de su cultivo, medida como la desviación típica del cambio anual del área sembrada. La volatilidad no equivale a tamaño: Caucasia está en el régimen alto con un máximo de 95 hectáreas, mientras que Patía permaneció casi dos décadas en el régimen bajo antes de saltar a 2.908 hectáreas en 2023.</p></div><div class="lado-b">
+      <p class="destacado"><strong>37, 175 y 38</strong> municipios quedan en los regímenes alto, medio y bajo, con volatilidades medianas de 1,36, 0,78 y 0,55.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-violin.png" width="1600" height="1234" alt="¿Qué tan volátil es la coca en cada régimen?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="permanencia" aria-labelledby="permanencia-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="permanencia-t">¿Los municipios se quedan en su régimen?</h3>
+      <p>De cada 100 municipios que están en un régimen, cuántos siguen en él al año siguiente, comparando 2002-2012 con 2013-2023. Después de 2013 la turbulencia se concentró en pocos municipios que no salen de ella, mientras que en los regímenes medio y bajo la permanencia cayó.</p></div><div class="lado-b">
+      <p class="destacado"><strong>28 a 90</strong> de cada 100 municipios: así subió la permanencia en el régimen de intensidad alta entre los dos periodos.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-permanencia.png" width="1600" height="910" alt="¿Los municipios se quedan en su régimen?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="archipielago" aria-labelledby="archipielago-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="archipielago-t">¿Los cultivos de coca se mueven juntos entre municipios?</h3>
+      <p>Cada punto es un municipio y cada línea une municipios cuyas áreas de coca suben y bajan al mismo tiempo, una vez descontado el ciclo nacional. El resultado no es una red continua sino un archipiélago: islas de municipios conectados, algunas de ellas entre regiones lejanas como el Catatumbo y el Pacífico sur.</p></div><div class="lado-b">
+        <p class="destacado"><strong>45 %</strong> de los municipios analizados no se sincroniza con ningún otro: su cultivo se mueve solo.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-archipielago.png" width="1600" height="1146" alt="¿Los cultivos de coca se mueven juntos entre municipios?" loading="lazy"></figure>
+  </section>
+  <section class="grafico" id="cuerdas" aria-labelledby="cuerdas-t">
+    <div class="grafico-texto">
+      <h3 id="cuerdas-t">¿Entre qué regiones se sincronizan los cultivos?</h3>
+      <p>Cada cuerda une dos municipios cuyos cultivos de coca se mueven juntos más allá del ciclo nacional, agrupados por región alrededor del círculo. Las sacudidas compartidas son simultáneas y no secuenciales, lo que corresponde a choques comunes vividos en paralelo y no a un contagio que avance de vereda en vereda.</p>
+      <p class="destacado"><strong>26</strong> pares de municipios se sincronizan más de lo que produce el azar (p = 0,01), y 9 de ellos son vecinos.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-cuerdas.png" width="1445" height="1600" alt="¿Entre qué regiones se sincronizan los cultivos?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="constelacion" aria-labelledby="constelacion-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="constelacion-t">¿Qué une a municipios que están lejos entre sí?</h3>
+      <p>Conexiones de la comunidad 20 sobre el mapa, una de las islas de la red de sincronización. Sus 25 municipios unen Nariño, Norte de Santander, Cauca, Chocó y Antioquia, aunque solo 24 de sus 300 pares son vecinos, de modo que ninguna matriz de contigüidad habría trazado ese arco.</p></div><div class="lado-b">
+      <p class="destacado"><strong>7</strong> socios tiene San Calixto, epicentro del Catatumbo, entre el Catatumbo y Nariño.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-constelacion.png" width="1600" height="1034" alt="¿Qué une a municipios que están lejos entre sí?" loading="lazy"></figure>
+  </section>
+  </section>
+  <section class="grupo-graficos" data-tema="aspersion-g" aria-labelledby="g-aspersion-g">
+  <h2 id="g-aspersion-g">Fin de la aspersión aérea</h2>
+  <section class="grafico ancho" id="aspersion-grupos" aria-labelledby="aspersion-grupos-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="aspersion-grupos-t">¿Cuánto se asperjó en cada grupo de municipios?</h3>
+      <p>Área asperjada media por municipio en los municipios de dosis alta, de dosis baja y sin aspersión en soporte común, entre 2003 y 2015. La aspersión se dirigió a los núcleos cocaleros, y ningún municipio no asperjado se les parece, lo que hace que el hallazgo sea territorial antes que técnico.</p></div><div class="lado-b">
+      <p class="grafico-obra">De: <a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros. Caicedo Mosquera, Gaitán Mosquera y Alfonso. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Panel de Conflicto y Violencia del CEDE (Acevedo y Bornacelly, 2014).</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-aspersion-grupos.png" width="1600" height="848" alt="¿Cuánto se asperjó en cada grupo de municipios?" loading="lazy"></figure>
+  </section>
+  <section class="grafico" id="dosis" aria-labelledby="dosis-t">
+    <div class="grafico-texto">
+      <h3 id="dosis-t">¿Dónde se concentró la aspersión aérea antes de su fin?</h3>
+      <p>El mapa agrupa a los municipios según la dosis de aspersión que recibieron entre 2008 y 2012: el área asperjada acumulada frente al área media de coca en esos años. Los tonos más oscuros recibieron la dosis más alta. Esta clasificación es la base para comparar qué pasó con la coca después de que la aspersión terminó en 2015.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023. Caicedo Mosquera, Gaitán Mosquera y Alfonso. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del CEDE y el Marco Geoestadístico Nacional del DANE.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-dosis.png" width="1041" height="1400" alt="¿Dónde se concentró la aspersión aérea antes de su fin?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="sincoca" aria-labelledby="sincoca-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="sincoca-t">¿El fin de la aspersión hizo que los núcleos volvieran a la coca?</h3>
+      <p>Estudio de eventos del efecto del retiro sobre la probabilidad de que un municipio no tenga coca, con la franja verde marcando el retiro de 2013 a 2015. Los coeficientes anuales oscilan alrededor de cero en todo el periodo posterior, por lo que no se detecta un efecto del retiro en los núcleos.</p></div><div class="lado-b">
+      <p class="destacado"><strong>0,027</strong> es el efecto promedio 2016-2023, con un intervalo de -0,166 a 0,219 y un valor p de 0,786.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros. Caicedo Mosquera, Gaitán Mosquera y Alfonso. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia. Intervalos del 95 % con errores de Conley a 150 km.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-sincoca.png" width="1600" height="727" alt="¿El fin de la aspersión hizo que los núcleos volvieran a la coca?" loading="lazy"></figure>
+  </section>
+  </section>
+  <section class="grupo-graficos" data-tema="paz" aria-labelledby="g-paz">
+  <h2 id="g-paz">Programas de Desarrollo con Enfoque Territorial</h2>
+  <section class="grafico" id="pdet" aria-labelledby="pdet-t">
+    <div class="grafico-texto">
+      <h3 id="pdet-t">¿Qué municipios fueron designados PDET y ZOMAC?</h3>
+      <p>El mapa muestra cómo se superponen dos designaciones territoriales del Acuerdo de Paz: los Programas de Desarrollo con Enfoque Territorial (PDET) y las Zonas Más Afectadas por el Conflicto Armado (ZOMAC). Casi todos los municipios PDET son también ZOMAC, pero muchas ZOMAC quedaron por fuera de los PDET.</p>
+      <p class="destacado"><strong>170</strong> municipios PDET y 344 ZOMAC; 167 tienen las dos designaciones.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Designación sin ejecución. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con el Marco Geoestadístico Nacional del DANE y los Decretos 893 y 1650 de 2017.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-pdet.png" width="1225" height="1400" alt="¿Qué municipios fueron designados PDET y ZOMAC?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="homicidio" aria-labelledby="homicidio-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="homicidio-t">¿Qué pasó con los homicidios en los municipios PDET?</h3>
+      <p>Tasa de homicidio por 100.000 habitantes en los municipios PDET, las ZOMAC no PDET y el resto del país. En 2016, el año del cese al fuego bilateral, los homicidios en los PDET fueron anormalmente bajos, y después volvieron a sus niveles previos, de modo que el dividendo del cese al fuego fue transitorio.</p></div><div class="lado-b">
+      <p class="destacado"><strong>0,544 a 0,148</strong>: así baja el efecto estimado al comparar con el promedio 2011-2015 en lugar de 2016, y deja de ser significativo.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Designación sin ejecución. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del Panel Municipal del CEDE.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-homicidio.png" width="1600" height="1000" alt="¿Qué pasó con los homicidios en los municipios PDET?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="va-pdet" aria-labelledby="va-pdet-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="va-pdet-t">¿La designación PDET aumentó la actividad económica?</h3>
+      <p>Efecto de la designación sobre el valor agregado per cápita, estimado con un estudio de eventos y con el estimador doblemente robusto de Callaway y Sant'Anna. Ningún coeficiente previo es significativo (p = 0,35), y después de 2017 los efectos son pequeños y no significativos, lo que configura un efecto nulo y preciso.</p></div><div class="lado-b">
+      <p class="destacado"><strong>22,5 %</strong> es el aumento que el diseño habría detectado con un 80 % de probabilidad, así que se descartan efectos grandes de la designación.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Designación sin ejecución. Caicedo Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del DANE y el CEDE.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-va-pdet.png" width="1600" height="1000" alt="¿La designación PDET aumentó la actividad económica?" loading="lazy"></figure>
+  </section>
+  </section>
+  <section class="grupo-graficos" data-tema="genero" aria-labelledby="g-genero">
+  <h2 id="g-genero">Violencia sexual armada y embarazo en niñas</h2>
+  <section class="grafico" id="grupos" aria-labelledby="grupos-t">
+    <div class="grafico-texto">
+      <h3 id="grupos-t">¿Dónde operaron los grupos armados después del Acuerdo de Paz?</h3>
+      <p>Cada panel marca en coral los municipios con al menos un evento letal con participación de un grupo armado no estatal entre 2017 y 2025. Tras la desmovilización de las FARC, el Clan del Golfo, el ELN y las disidencias ocuparon territorios distintos, y en muchos municipios coinciden varios grupos.</p>
+      <p class="destacado"><strong>409</strong> de los 1.100 municipios estudiados registraron presencia armada; en 151 operaron dos o más grupos.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del Uppsala Conflict Data Program (UCDP).</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-grupos.png" width="1107" height="1400" alt="¿Dónde operaron los grupos armados después del Acuerdo de Paz?" loading="lazy"></figure>
+  </section>
+  <section class="grafico" id="fecundidad-mapa" aria-labelledby="fecundidad-mapa-t">
+    <div class="grafico-texto">
+      <h3 id="fecundidad-mapa-t">¿Dónde es más alto el embarazo en niñas?</h3>
+      <p>Fecundidad en niñas de 10 a 14 años por municipio, junto con los municipios donde se registraron grupos armados entre 2017 y 2025. La fecundidad infantil no se reparte al azar, porque se agrupa en el territorio y coincide en buena parte con la presencia armada.</p>
+      <p class="destacado"><strong>0,51</strong> es el índice de Moran del embarazo en niñas, con un valor p de 0,001.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del DANE y el UCDP.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-fecundidad-mapa.png" width="1339" height="1600" alt="¿Dónde es más alto el embarazo en niñas?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="brecha" aria-labelledby="brecha-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="brecha-t">¿Se cerró la brecha de embarazo en niñas después del Acuerdo de Paz?</h3>
+      <p>Las dos líneas comparan la tasa de nacimientos de madres de 10 a 14 años en municipios con y sin presencia de grupos armados. La fecundidad bajó en todo el país desde 2017, pero la distancia entre los dos grupos se mantuvo. Es una comparación descriptiva: motiva el análisis, no prueba una causa.</p></div><div class="lado-b">
+      <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del DANE (Estadísticas Vitales) y UCDP.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-brecha.png" width="1600" height="866" alt="¿Se cerró la brecha de embarazo en niñas después del Acuerdo de Paz?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="legado-pobreza" aria-labelledby="legado-pobreza-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="legado-pobreza-t">¿El legado de la violencia sexual pesa igual en todos los niveles de pobreza?</h3>
+      <p>Nacimientos por 1.000 niñas de 10 a 14 años según el cuartil de legado de violencia sexual armada entre 1985 y 2016, separados por nivel de pobreza multidimensional. En los tres niveles de pobreza los municipios con más legado tienen más embarazos en niñas, y la brecha es mayor donde la pobreza es alta.</p></div><div class="lado-b">
+      <p class="destacado"><strong>3,4 frente a 2,0</strong> nacimientos por 1.000 niñas en los municipios de pobreza alta con mayor y menor legado.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del CNMH, el DANE y el censo de 2018.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-legado-pobreza.png" width="1600" height="823" alt="¿El legado de la violencia sexual pesa igual en todos los niveles de pobreza?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="grupo-presente" aria-labelledby="grupo-presente-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="grupo-presente-t">¿Cambia el embarazo en niñas según el grupo armado presente?</h3>
+      <p>Nacimientos por 1.000 niñas de 10 a 14 años y víctimas de violencia sexual denunciadas por 100.000 niñas, niños y adolescentes, según el grupo armado presente entre 2017 y 2025. Los municipios con cualquier grupo armado registran más embarazos en niñas que los 712 municipios sin grupos.</p></div><div class="lado-b">
+      <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del DANE, la Fiscalía y el UCDP.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-grupo-presente.png" width="1600" height="707" alt="¿Cambia el embarazo en niñas según el grupo armado presente?" loading="lazy"></figure>
+  </section>
+  <section class="grafico ancho" id="bivariado" aria-labelledby="bivariado-t">
+    <div class="grafico-texto">
+      <div class="lado-a"><h3 id="bivariado-t">¿Dónde coinciden el legado de la guerra, el embarazo en niñas y el silencio?</h3>
+      <p>El panel de la izquierda cruza la violencia sexual armada de 1985 a 2016 con el embarazo en niñas de 10 a 14 años en los municipios vecinos. El de la derecha cruza el embarazo en niñas con las denuncias de violencia sexual. En coral aparecen los focos ocultos: municipios con alto embarazo rodeados de vecinos que denuncian poco.</p></div><div class="lado-b">
+      <p class="destacado"><strong>164</strong> municipios son focos ocultos: alto embarazo en niñas y vecinos con baja denuncia.</p>
+      <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
+      <p class="grafico-fuente">Elaboración propia con datos del CNMH, el DANE y la Fiscalía General de la Nación.</p></div>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-bivariado.png" width="1600" height="1269" alt="¿Dónde coinciden el legado de la guerra, el embarazo en niñas y el silencio?" loading="lazy"></figure>
+  </section>
+  </section>
+  <section class="grupo-graficos" data-tema="territorio" aria-labelledby="g-territorio">
+  <h2 id="g-territorio">Presencia estatal y economía del Meta</h2>
+  <section class="grafico" id="estado" aria-labelledby="estado-t">
+    <div class="grafico-texto">
+      <h3 id="estado-t">¿Dónde está presente el Estado y cómo se relaciona con el crecimiento?</h3>
+      <p>Cuatro mapas departamentales para 2006-2022: el índice de presencia estatal promedio, el crecimiento promedio del PIB, cuatro tipologías territoriales obtenidas con clustering de Ward y la capacidad de cada departamento para irradiar presencia estatal a sus vecinos. Las tipologías van del núcleo institucional a la periferia institucional, que coincide con la Orinoquía y la Amazonía.</p>
+      <p class="grafico-obra">Investigación en curso sobre presencia estatal y crecimiento económico territorial.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-estado.png" width="1234" height="1600" alt="¿Dónde está presente el Estado y cómo se relaciona con el crecimiento?" loading="lazy"></figure>
+  </section>
+  <section class="grafico" id="hhi-meta" aria-labelledby="hhi-meta-t">
+    <div class="grafico-texto">
+      <h3 id="hhi-meta-t">¿Qué tan especializada es la agricultura de cada municipio del Meta?</h3>
+      <p>Distribución del índice de Herfindahl-Hirschman de especialización agrícola de cada municipio del Meta entre 2006 y 2024, donde 0 es máxima diversificación y 1 máxima especialización. Barranca de Upía y Acacías aparecen entre los más especializados, mientras que Granada y El Castillo están entre los más diversificados.</p>
+      <p class="grafico-obra">Análisis exploratorio del departamento del Meta.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-hhi-meta.png" width="1600" height="1419" alt="¿Qué tan especializada es la agricultura de cada municipio del Meta?" loading="lazy"></figure>
+  </section>
+  <section class="grafico" id="cultivos-meta" aria-labelledby="cultivos-meta-t">
+    <div class="grafico-texto">
+      <h3 id="cultivos-meta-t">¿Cuántos cultivos distintos tiene cada municipio del Meta?</h3>
+      <p>Número de cultivos registrados en cada municipio del Meta entre 2006 y 2024, que complementa la lectura del índice de especialización, porque un municipio con pocos cultivos tiende a ser más especializado y más expuesto a los choques de precios de un solo producto.</p>
+      <p class="grafico-obra">Análisis exploratorio del departamento del Meta.</p>
+    </div>
+    <figure class="grafico-imagen"><img src="img/g-cultivos-meta.png" width="1580" height="1600" alt="¿Cuántos cultivos distintos tiene cada municipio del Meta?" loading="lazy"></figure>
+  </section>
+  </section>
+</main>
+```
