@@ -589,3 +589,7 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .biblio-leer:hover, .biblio-leer:focus-visible { color: #00304a; filter: brightness(1.08); }
 @media (max-width: 520px) { .biblio-tarjeta { grid-template-columns: 6.5rem minmax(0, 1fr); gap: 0.9rem; } .biblio-cuerpo h2 { font-size: 1.1rem; } }
 @media (prefers-reduced-motion: reduce) { .biblio-tarjeta { transition: none; } }
+.biblio-acciones { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.biblio-pdf, .visor-descarga { display: inline-flex; align-items: center; min-height: 36px; padding: 0 0.9rem; border-radius: 999px; border: 1px solid var(--turquesa); color: var(--aqua); font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+.biblio-pdf:hover, .visor-descarga:hover { background: rgba(151, 235, 219, 0.1); color: var(--aqua); }
+.visor-descarga { min-height: 44px; }

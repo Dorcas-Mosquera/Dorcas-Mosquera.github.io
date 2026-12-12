@@ -12,7 +12,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
   </div>
   <ul class="biblio">
     <li class="biblio-item">
-      <a class="biblio-leer" href="lectura-herencia.html">Leer documento</a>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-herencia.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25137853/files/herencia-de-violencia-sexual-y-silencio.pdf?download=1">Descargar PDF</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-herencia.html" tabindex="-1" aria-hidden="true"><img src="img/portada-herencia.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -25,7 +25,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <a class="biblio-leer" href="informe-meta.html">Leer documento</a>
+      <div class="biblio-acciones"><a class="biblio-leer" href="informe-meta.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25137478/files/Coyuntura%20economica%20del%20Meta%202023-2026%20Caicedo%20v1.pdf?download=1">Descargar PDF</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="informe-meta.html" tabindex="-1" aria-hidden="true"><img src="img/portada-informe-meta.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
