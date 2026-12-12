@@ -1,5 +1,6 @@
 ---
 title: "¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos"
+description: "Ficha del trabajo ¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos, de Dorcas Caicedo y Andrea Alfonso."
 pagetitle: "¿Quién paga la transición? Dorcas Caicedo"
 ---
 

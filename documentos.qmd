@@ -1,5 +1,6 @@
 ---
 title: "Documentos de trabajo"
+description: "Documentos de trabajo de Dorcas Caicedo ordenados por estado: investigaciones finalizadas, manuscritos listos para envío y en preparación."
 pagetitle: "Documentos de trabajo. Dorcas Caicedo"
 ---
 

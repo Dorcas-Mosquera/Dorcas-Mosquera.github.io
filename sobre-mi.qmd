@@ -1,5 +1,6 @@
 ---
 title: "Sobre mí"
+description: "Perfil, formación y experiencia de Dorcas Caicedo, economista de la Universidad de los Llanos con enfoque territorial y métodos cuantitativos."
 pagetitle: "Sobre mí. Dorcas Caicedo"
 ---
 

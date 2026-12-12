@@ -1,5 +1,6 @@
 ---
 title: "Investigación"
+description: "Líneas de investigación y trabajos de Dorcas Caicedo sobre el Estado, los recursos públicos y el desarrollo económico de los territorios colombianos."
 pagetitle: "Investigación. Dorcas Caicedo"
 ---
 

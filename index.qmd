@@ -1,5 +1,6 @@
 ---
 title: "Investigo cómo el Estado, las instituciones y los recursos públicos moldean el desarrollo económico de los territorios colombianos."
+description: "Dorcas Saray Caicedo Mosquera (Dorcas Caicedo), economista e investigadora de la Universidad de los Llanos. Economía regional, políticas públicas, econometría espacial y desarrollo territorial en Colombia."
 pagetitle: "Dorcas Caicedo. Economista e investigadora"
 ---
 
@@ -118,4 +119,24 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
     <img src="img/ponencia.webp" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia" loading="lazy">
   </section>
 </main>
+```
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Dorcas Caicedo",
+  "alternateName": ["Dorcas Saray Caicedo Mosquera", "Saray Caicedo", "Dorcas Caicedo Mosquera"],
+  "url": "https://dorcas-mosquera.github.io/",
+  "image": "https://dorcas-mosquera.github.io/img/retrato.jpg",
+  "jobTitle": "Economista e investigadora",
+  "description": "Economista e investigadora con enfoque territorial. Economía regional, políticas públicas, econometría espacial y desarrollo territorial en Colombia.",
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidad de los Llanos"},
+  "knowsAbout": ["Economía regional", "Economía pública", "Econometría espacial", "Desarrollo territorial", "Evaluación de políticas públicas", "Métodos cuantitativos"],
+  "email": "mailto:caicedodorcas1209@gmail.com",
+  "sameAs": ["https://orcid.org/0000-0001-7061-5973", "https://www.linkedin.com/in/dorcas-caicedo/"]
+}
+</script>
+<link rel="canonical" href="https://dorcas-mosquera.github.io/">
 ```

@@ -1,5 +1,6 @@
 ---
 title: "Publicaciones"
+description: "Publicaciones de Dorcas Caicedo, economista e investigadora de la Universidad de los Llanos."
 pagetitle: "Publicaciones. Dorcas Caicedo"
 ---
 

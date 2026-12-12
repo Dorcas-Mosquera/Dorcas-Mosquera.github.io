@@ -11,6 +11,11 @@ project:
 website:
   site-url: "https://dorcas-mosquera.github.io"
   description: "Economista e investigadora con enfoque territorial, Universidad de los Llanos."
+  image: img/retrato.jpg
+  open-graph:
+    locale: es_CO
+    site-name: "Dorcas Caicedo"
+  twitter-card: true
 
 lang: es
 
@@ -23,10 +28,9 @@ format:
     link-external-newwindow: false
     include-in-header:
       text: |
-        <meta name="robots" content="noindex">
         <link rel="preload" href="fonts/spectral-500-latin.woff2" as="font" type="font/woff2" crossorigin>
         <link rel="preload" href="fonts/public-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
-        <link rel="stylesheet" href="estilos.css?v=20261212d">
-        <script src="movimiento.js?v=20261212d" defer></script>
+        <link rel="stylesheet" href="estilos.css?v=20261212e">
+        <script src="movimiento.js?v=20261212e" defer></script>
     include-before-body: _header.html
     include-after-body: _footer.html

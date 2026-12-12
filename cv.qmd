@@ -1,5 +1,6 @@
 ---
 title: "Curriculum vitae"
+description: "Hoja de vida académica de Dorcas Saray Caicedo Mosquera: formación, experiencia en investigación, producción académica y certificaciones."
 pagetitle: "CV. Dorcas Caicedo"
 ---
 

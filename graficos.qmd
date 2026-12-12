@@ -1,5 +1,6 @@
 ---
 title: "Gráficos y mapas"
+description: "Gráficos y mapas elaborados por Dorcas Caicedo sobre petróleo y regalías, coca, construcción de paz, género y economía territorial en Colombia."
 pagetitle: "Gráficos y mapas. Dorcas Caicedo"
 ---
 

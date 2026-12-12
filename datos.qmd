@@ -1,5 +1,6 @@
 ---
 title: "Datos y código"
+description: "Herramientas, fuentes de datos y métodos que utiliza Dorcas Caicedo en sus investigaciones: R, Python, Stata, SQL y econometría espacial."
 pagetitle: "Datos y código. Dorcas Caicedo"
 ---
 
