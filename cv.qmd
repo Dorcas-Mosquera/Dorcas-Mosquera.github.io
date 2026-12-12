@@ -30,6 +30,7 @@ pagetitle: "CV. Dorcas Caicedo"
   <h2>Publicaciones y ponencias</h2>
   <ul class="hitos">
     <li>Capítulo de libro: Evolución de la actividad económica de explotación de hidrocarburos en el Meta (2005-2024). Universu Editores, 2026.</li>
+    <li>Informe técnico: <a href="informe-meta.html">Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a>.</li>
     <li>Ponencia en Cartagena, 2025. Póster en el ITFIP, 2021.</li>
   </ul>
   <h2>Certificaciones y cursos</h2>

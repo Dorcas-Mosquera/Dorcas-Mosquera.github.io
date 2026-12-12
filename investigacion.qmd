@@ -73,9 +73,9 @@ pagetitle: "Investigación. Dorcas Caicedo"
   <h2>Informes técnicos</h2>
   <ul class="trabajos">
     <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg>Informe finalizado</p>
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
       <h3><a href="informe-meta.html">Informe de coyuntura económica del Meta 2023-2026</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Villavicencio, diciembre de 2026.</p>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a>.</p>
       <p>Indicadores económicos, sociales, de género y de conflicto armado del departamento del Meta, con lectura completa en el sitio.</p>
     </li>
   </ul>

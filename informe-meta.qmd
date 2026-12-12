@@ -7,7 +7,7 @@ pagetitle: "Informe de coyuntura económica del Meta 2023-2026. Dorcas Caicedo"
 ```{=html}
 <main id="contenido" class="plancha">
   <div class="cabeza-pagina">
-    <p class="antetitulo">Informe técnico</p>
+    <p class="antetitulo">Informe técnico publicado</p>
     <h1>Informe de coyuntura económica del Meta 2023-2026</h1>
     <p class="columna">Principales indicadores económicos, sociales, de género y de conflicto armado del departamento del Meta. Actualiza el diagnóstico de coyuntura que la Gobernación del Meta publicó en 2023, conserva su estructura para que las cifras sean comparables y suma cuatro capítulos nuevos: turismo y tejido empresarial, seguridad y convivencia, brechas de género y conflicto armado.</p>
   </div>
@@ -16,9 +16,11 @@ pagetitle: "Informe de coyuntura económica del Meta 2023-2026. Dorcas Caicedo"
       <div><dt>Autora</dt><dd>Dorcas Saray Caicedo Mosquera</dd></div>
       <div><dt>Fecha</dt><dd>Villavicencio, diciembre de 2026</dd></div>
       <div><dt>Extensión</dt><dd>113 páginas</dd></div>
+      <div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a></dd></div>
+      <div><dt>Repositorio</dt><dd><a href="https://zenodo.org/records/25137478">Zenodo</a>, versión 1.0, 12 de diciembre de 2026</dd></div>
       <div><dt>Fuentes</dt><dd>DANE, DNP (TerriData), MinCIT, Banco de la República, ANH, Policía Nacional y UARIV, entre otras</dd></div>
     </dl>
-    <p class="nota-lectura">El informe se puede leer completo en esta página. No está disponible para descarga. Para citarlo: Caicedo Mosquera, D. S. (2026). <em>Informe de coyuntura económica del Meta 2023-2026</em>. Villavicencio.</p>
+    <p class="nota-lectura">El informe se puede leer completo en esta página. Para citarlo: Caicedo Mosquera, D. S. (2026). <em>Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</em> (Versión 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25137478">https://doi.org/10.5281/zenodo.25137478</a></p>
   </div>
   <div class="visor-informe" data-total="113">
     <div class="visor-barra" role="toolbar" aria-label="Navegación del informe">
