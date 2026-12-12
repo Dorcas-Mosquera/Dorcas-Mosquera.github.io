@@ -30,7 +30,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos de la ANH y el DANE.</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-produccion-hab.png" width="1280" height="1600" alt="¿Dónde se produce el petróleo y el gas por habitante?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-produccion-hab.webp" width="1280" height="1600" alt="¿Dónde se produce el petróleo y el gas por habitante?" loading="lazy"></figure>
   </section>
   <section class="grafico" id="dependencia" aria-labelledby="dependencia-t">
     <div class="grafico-texto">
@@ -39,7 +39,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del DNP (Operaciones Efectivas de Caja).</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-dependencia.png" width="1280" height="1600" alt="¿Qué municipios dependen más de las regalías para financiarse?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-dependencia.webp" width="1280" height="1600" alt="¿Qué municipios dependen más de las regalías para financiarse?" loading="lazy"></figure>
   </section>
   <section class="grafico" id="vulnerabilidad" aria-labelledby="vulnerabilidad-t">
     <div class="grafico-texto">
@@ -49,7 +49,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos de la ANH, el DNP, el DANE y el CEDE.</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-vulnerabilidad.png" width="1120" height="1400" alt="¿Qué municipios son más vulnerables a la caída de las regalías?" loading="eager"></figure>
+    <figure class="grafico-imagen"><img src="img/g-vulnerabilidad.webp" width="1120" height="1400" alt="¿Qué municipios son más vulnerables a la caída de las regalías?" loading="eager"></figure>
   </section>
   <section class="grafico" id="lisa" aria-labelledby="lisa-t">
     <div class="grafico-texto">
@@ -58,7 +58,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del DANE (Marco Geoestadístico Nacional 2023).</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-lisa.png" width="1120" height="1400" alt="¿La vulnerabilidad se agrupa en el territorio?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-lisa.webp" width="1120" height="1400" alt="¿La vulnerabilidad se agrupa en el territorio?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="orinoquia" aria-labelledby="orinoquia-t">
     <div class="grafico-texto">
@@ -68,7 +68,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="ficha.html">¿Quién paga la transición? Caicedo Mosquera y Alfonso. Listo para envío.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos de la ANH, el DNP, el DANE y el CEDE.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-orinoquia.png" width="1600" height="1133" alt="¿Cómo se ve la vulnerabilidad dentro de la Orinoquía?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-orinoquia.webp" width="1600" height="1133" alt="¿Cómo se ve la vulnerabilidad dentro de la Orinoquía?" loading="lazy"></figure>
   </section>
   </section>
   <section class="grupo-graficos" data-tema="coca" aria-labelledby="g-coca">
@@ -81,7 +81,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-violin.png" width="1600" height="1234" alt="¿Qué tan volátil es la coca en cada régimen?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-violin.webp" width="1600" height="1234" alt="¿Qué tan volátil es la coca en cada régimen?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="permanencia" aria-labelledby="permanencia-t">
     <div class="grafico-texto">
@@ -91,7 +91,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-permanencia.png" width="1600" height="910" alt="¿Los municipios se quedan en su régimen?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-permanencia.webp" width="1600" height="910" alt="¿Los municipios se quedan en su régimen?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="archipielago" aria-labelledby="archipielago-t">
     <div class="grafico-texto">
@@ -101,7 +101,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-archipielago.png" width="1600" height="1146" alt="¿Los cultivos de coca se mueven juntos entre municipios?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-archipielago.webp" width="1600" height="1146" alt="¿Los cultivos de coca se mueven juntos entre municipios?" loading="lazy"></figure>
   </section>
   <section class="grafico" id="cuerdas" aria-labelledby="cuerdas-t">
     <div class="grafico-texto">
@@ -111,7 +111,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-cuerdas.png" width="1445" height="1600" alt="¿Entre qué regiones se sincronizan los cultivos?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-cuerdas.webp" width="1445" height="1600" alt="¿Entre qué regiones se sincronizan los cultivos?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="constelacion" aria-labelledby="constelacion-t">
     <div class="grafico-texto">
@@ -121,7 +121,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Del régimen al territorio. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC).</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-constelacion.png" width="1600" height="1034" alt="¿Qué une a municipios que están lejos entre sí?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-constelacion.webp" width="1600" height="1034" alt="¿Qué une a municipios que están lejos entre sí?" loading="lazy"></figure>
   </section>
   </section>
   <section class="grupo-graficos" data-tema="aspersion-g" aria-labelledby="g-aspersion-g">
@@ -133,7 +133,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros. Caicedo Mosquera, Gaitán Mosquera y Alfonso. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Panel de Conflicto y Violencia del CEDE (Acevedo y Bornacelly, 2014).</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-aspersion-grupos.png" width="1600" height="848" alt="¿Cuánto se asperjó en cada grupo de municipios?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-aspersion-grupos.webp" width="1600" height="848" alt="¿Cuánto se asperjó en cada grupo de municipios?" loading="lazy"></figure>
   </section>
   <section class="grafico" id="dosis" aria-labelledby="dosis-t">
     <div class="grafico-texto">
@@ -142,7 +142,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023. Caicedo Mosquera, Gaitán Mosquera y Alfonso. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del CEDE y el Marco Geoestadístico Nacional del DANE.</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-dosis.png" width="1041" height="1400" alt="¿Dónde se concentró la aspersión aérea antes de su fin?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-dosis.webp" width="1041" height="1400" alt="¿Dónde se concentró la aspersión aérea antes de su fin?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="sincoca" aria-labelledby="sincoca-t">
     <div class="grafico-texto">
@@ -152,7 +152,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros. Caicedo Mosquera, Gaitán Mosquera y Alfonso. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia. Intervalos del 95 % con errores de Conley a 150 km.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-sincoca.png" width="1600" height="727" alt="¿El fin de la aspersión hizo que los núcleos volvieran a la coca?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-sincoca.webp" width="1600" height="727" alt="¿El fin de la aspersión hizo que los núcleos volvieran a la coca?" loading="lazy"></figure>
   </section>
   </section>
   <section class="grupo-graficos" data-tema="paz" aria-labelledby="g-paz">
@@ -165,7 +165,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Designación sin ejecución. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con el Marco Geoestadístico Nacional del DANE y los Decretos 893 y 1650 de 2017.</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-pdet.png" width="1225" height="1400" alt="¿Qué municipios fueron designados PDET y ZOMAC?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-pdet.webp" width="1225" height="1400" alt="¿Qué municipios fueron designados PDET y ZOMAC?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="homicidio" aria-labelledby="homicidio-t">
     <div class="grafico-texto">
@@ -175,7 +175,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Designación sin ejecución. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del Panel Municipal del CEDE.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-homicidio.png" width="1600" height="1000" alt="¿Qué pasó con los homicidios en los municipios PDET?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-homicidio.webp" width="1600" height="1000" alt="¿Qué pasó con los homicidios en los municipios PDET?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="va-pdet" aria-labelledby="va-pdet-t">
     <div class="grafico-texto">
@@ -185,7 +185,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Designación sin ejecución. Caicedo Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del DANE y el CEDE.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-va-pdet.png" width="1600" height="1000" alt="¿La designación PDET aumentó la actividad económica?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-va-pdet.webp" width="1600" height="1000" alt="¿La designación PDET aumentó la actividad económica?" loading="lazy"></figure>
   </section>
   </section>
   <section class="grupo-graficos" data-tema="genero" aria-labelledby="g-genero">
@@ -198,7 +198,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del Uppsala Conflict Data Program (UCDP).</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-grupos.png" width="1107" height="1400" alt="¿Dónde operaron los grupos armados después del Acuerdo de Paz?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-grupos.webp" width="1107" height="1400" alt="¿Dónde operaron los grupos armados después del Acuerdo de Paz?" loading="lazy"></figure>
   </section>
   <section class="grafico" id="fecundidad-mapa" aria-labelledby="fecundidad-mapa-t">
     <div class="grafico-texto">
@@ -208,7 +208,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del DANE y el UCDP.</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-fecundidad-mapa.png" width="1339" height="1600" alt="¿Dónde es más alto el embarazo en niñas?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-fecundidad-mapa.webp" width="1339" height="1600" alt="¿Dónde es más alto el embarazo en niñas?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="brecha" aria-labelledby="brecha-t">
     <div class="grafico-texto">
@@ -217,7 +217,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del DANE (Estadísticas Vitales) y UCDP.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-brecha.png" width="1600" height="866" alt="¿Se cerró la brecha de embarazo en niñas después del Acuerdo de Paz?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-brecha.webp" width="1600" height="866" alt="¿Se cerró la brecha de embarazo en niñas después del Acuerdo de Paz?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="legado-pobreza" aria-labelledby="legado-pobreza-t">
     <div class="grafico-texto">
@@ -227,7 +227,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del CNMH, el DANE y el censo de 2018.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-legado-pobreza.png" width="1600" height="823" alt="¿El legado de la violencia sexual pesa igual en todos los niveles de pobreza?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-legado-pobreza.webp" width="1600" height="823" alt="¿El legado de la violencia sexual pesa igual en todos los niveles de pobreza?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="grupo-presente" aria-labelledby="grupo-presente-t">
     <div class="grafico-texto">
@@ -236,7 +236,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del DANE, la Fiscalía y el UCDP.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-grupo-presente.png" width="1600" height="707" alt="¿Cambia el embarazo en niñas según el grupo armado presente?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-grupo-presente.webp" width="1600" height="707" alt="¿Cambia el embarazo en niñas según el grupo armado presente?" loading="lazy"></figure>
   </section>
   <section class="grafico ancho" id="bivariado" aria-labelledby="bivariado-t">
     <div class="grafico-texto">
@@ -246,7 +246,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del CNMH, el DANE y la Fiscalía General de la Nación.</p></div>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-bivariado.png" width="1600" height="1269" alt="¿Dónde coinciden el legado de la guerra, el embarazo en niñas y el silencio?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-bivariado.webp" width="1600" height="1269" alt="¿Dónde coinciden el legado de la guerra, el embarazo en niñas y el silencio?" loading="lazy"></figure>
   </section>
   </section>
   <section class="grupo-graficos" data-tema="territorio" aria-labelledby="g-territorio">
@@ -257,7 +257,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p>Cuatro mapas departamentales para 2006-2022: el índice de presencia estatal promedio, el crecimiento promedio del PIB, cuatro tipologías territoriales obtenidas con clustering de Ward y la capacidad de cada departamento para irradiar presencia estatal a sus vecinos. Las tipologías van del núcleo institucional a la periferia institucional, que coincide con la Orinoquía y la Amazonía.</p>
       <p class="grafico-obra">Investigación en curso sobre presencia estatal y crecimiento económico territorial.</p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-estado.png" width="1234" height="1600" alt="¿Dónde está presente el Estado y cómo se relaciona con el crecimiento?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-estado.webp" width="1234" height="1600" alt="¿Dónde está presente el Estado y cómo se relaciona con el crecimiento?" loading="lazy"></figure>
   </section>
   <section class="grafico" id="hhi-meta" aria-labelledby="hhi-meta-t">
     <div class="grafico-texto">
@@ -265,7 +265,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p>Distribución del índice de Herfindahl-Hirschman de especialización agrícola de cada municipio del Meta entre 2006 y 2024, donde 0 es máxima diversificación y 1 máxima especialización. Barranca de Upía y Acacías aparecen entre los más especializados, mientras que Granada y El Castillo están entre los más diversificados.</p>
       <p class="grafico-obra">De: <a href="investigacion.html">Dependencia extractiva y resiliencia territorial. Caicedo, Nieves y Rosero. Investigación finalizada, Universidad de los Llanos.</a></p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-hhi-meta.png" width="1600" height="1419" alt="¿Qué tan especializada es la agricultura de cada municipio del Meta?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-hhi-meta.webp" width="1600" height="1419" alt="¿Qué tan especializada es la agricultura de cada municipio del Meta?" loading="lazy"></figure>
   </section>
   <section class="grafico" id="cultivos-meta" aria-labelledby="cultivos-meta-t">
     <div class="grafico-texto">
@@ -273,7 +273,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
       <p>Número de cultivos registrados en cada municipio del Meta entre 2006 y 2024, que complementa la lectura del índice de especialización, porque un municipio con pocos cultivos tiende a ser más especializado y más expuesto a los choques de precios de un solo producto.</p>
       <p class="grafico-obra">De: <a href="investigacion.html">Dependencia extractiva y resiliencia territorial. Caicedo, Nieves y Rosero. Investigación finalizada, Universidad de los Llanos.</a></p>
     </div>
-    <figure class="grafico-imagen"><img src="img/g-cultivos-meta.png" width="1580" height="1600" alt="¿Cuántos cultivos distintos tiene cada municipio del Meta?" loading="lazy"></figure>
+    <figure class="grafico-imagen"><img src="img/g-cultivos-meta.webp" width="1580" height="1600" alt="¿Cuántos cultivos distintos tiene cada municipio del Meta?" loading="lazy"></figure>
   </section>
   </section>
 </main>

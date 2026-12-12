@@ -34,9 +34,9 @@ pagetitle: "Sobre mí. Dorcas Caicedo"
       <p>Comparto mis investigaciones en ponencias y ferias de semilleros, y también en medios locales como Radio 1, porque creo que los datos sobre el territorio deben llegar a quienes lo habitan.</p>
     </div>
     <div class="galeria">
-      <img src="img/retrato-oficina.jpg" width="900" height="1200" alt="Dorcas Caicedo en una oficina" loading="lazy">
-      <img src="img/radio.jpg" width="960" height="1280" alt="Dorcas Caicedo en una cabina de radio" loading="lazy">
-      <img src="img/semillero.jpg" width="900" height="1200" alt="Dorcas Caicedo en el stand de un semillero de investigación" loading="lazy">
+      <img src="img/retrato-oficina.webp" width="900" height="1200" alt="Dorcas Caicedo en una oficina" loading="lazy">
+      <img src="img/radio.webp" width="960" height="1280" alt="Dorcas Caicedo en una cabina de radio" loading="lazy">
+      <img src="img/semillero.webp" width="900" height="1200" alt="Dorcas Caicedo en el stand de un semillero de investigación" loading="lazy">
     </div>
   </div>
 

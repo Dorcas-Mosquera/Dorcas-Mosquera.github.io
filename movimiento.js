@@ -26,8 +26,8 @@
     cab.querySelectorAll(".nav a").forEach(function (a) { a.addEventListener("click", cerrar); });
   }
 
-  // Fotos de la galeria: al tocarlas se abren ampliadas como tarjeta, sin mover la pagina.
-  var fotos = document.querySelectorAll(".galeria img");
+  // Fotos y graficos: al tocarlos se abren ampliados como tarjeta, sin mover la pagina.
+  var fotos = document.querySelectorAll(".galeria img, .grafico img");
   if (fotos.length && typeof HTMLDialogElement === "function") {
     var visor = document.createElement("dialog");
     visor.className = "visor";
@@ -42,7 +42,10 @@
       var abrir = function () {
         vImg.src = f.currentSrc || f.src;
         vImg.alt = f.alt;
-        vCap.textContent = f.alt;
+        var fig = f.closest("section.grafico, figure");
+        var tit = fig && fig.querySelector("h2, h3, figcaption");
+        vCap.textContent = tit ? tit.textContent.trim() : f.alt;
+        visor.classList.toggle("visor-ancho", !f.closest(".galeria"));
         visor.showModal();
         requestAnimationFrame(function () { visor.classList.add("visible"); });
       };
