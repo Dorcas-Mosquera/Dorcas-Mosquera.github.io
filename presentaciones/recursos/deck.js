@@ -228,6 +228,11 @@
   var rt;
   window.addEventListener("resize", function () { clearTimeout(rt); rt = setTimeout(function () { dibujarEn(slides[actual]); }, 120); });
 
+  window.addEventListener("hashchange", function () {
+    var n = parseInt((location.hash || "").replace("#", ""), 10);
+    if (!isNaN(n) && n - 1 !== actual) ir(n - 1, true);
+  });
+
   /* Inicio: respeta el numero de diapositiva en la direccion (#3) */
   var h = parseInt((location.hash || "").replace("#", ""), 10);
   ir(isNaN(h) ? 0 : h - 1, false);
