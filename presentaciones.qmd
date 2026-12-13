@@ -1,6 +1,6 @@
 ---
 title: "Presentaciones"
-description: "Presentaciones de Dorcas Caicedo sobre sus documentos con DOI: informes de coyuntura económica del Meta, Casanare y Arauca y la investigación sobre la herencia de la violencia sexual del conflicto en las niñas de Colombia, en formato de boletín técnico."
+description: "Presentaciones de Dorcas Caicedo sobre sus documentos con DOI: informes de coyuntura económica del Meta, Casanare y Arauca y la investigación sobre la herencia de la violencia sexual del conflicto en las niñas de Colombia."
 pagetitle: "Presentaciones. Dorcas Caicedo"
 ---
 
@@ -8,13 +8,13 @@ pagetitle: "Presentaciones. Dorcas Caicedo"
 <main id="contenido" class="plancha">
   <div class="cabeza-pagina">
     <h1>Presentaciones</h1>
-    <p class="columna">Cada ficha abre la presentación de un documento publicado con DOI. Primero aparecen las investigaciones y después los informes técnicos. Cada presentación sigue el formato de un boletín técnico: principales resultados, secciones numeradas con texto explicativo, gráficos y cuadros con su fuente, y una ficha metodológica al final. Dentro de cada presentación se avanza con los botones Anterior y Siguiente, con las flechas del teclado o deslizando en el celular.</p>
+    <p class="columna">Cada ficha abre la presentación de un documento publicado con DOI. Primero aparecen las investigaciones y después los informes técnicos. Los informes técnicos se presentan como un tablero de indicadores y la investigación recorre la pregunta, los datos, el método y los hallazgos. Dentro de cada presentación se avanza con los botones Anterior y Siguiente, con las flechas del teclado o deslizando en el celular.</p>
   </div>
   <ul class="pres">
     <li class="pres-ficha">
-      <a class="pres-imagen" href="presentaciones/herencia-violencia-sexual.html" tabindex="-1" aria-hidden="true"><img src="img/pres-herencia-violencia-sexual.webp?v=2" width="800" height="462" alt="" loading="lazy"></a>
+      <a class="pres-imagen" href="presentaciones/herencia-violencia-sexual.html" tabindex="-1" aria-hidden="true"><img src="img/pres-herencia-violencia-sexual.webp?v=3" width="800" height="462" alt="" loading="lazy"></a>
       <div class="pres-cuerpo">
-        <p class="biblio-tipo">Documento de trabajo. Boletín de 10 secciones</p>
+        <p class="biblio-tipo">Documento de trabajo. Investigación en 17 diapositivas</p>
         <h2><a href="presentaciones/herencia-violencia-sexual.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a></h2>
         <p class="biblio-sub">Lo que los datos muestran una década después del Acuerdo de Paz</p>
         <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026.</p>
@@ -23,9 +23,9 @@ pagetitle: "Presentaciones. Dorcas Caicedo"
       </div>
     </li>
     <li class="pres-ficha">
-      <a class="pres-imagen" href="presentaciones/coyuntura-meta.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-meta.webp?v=2" width="800" height="462" alt="" loading="lazy"></a>
+      <a class="pres-imagen" href="presentaciones/coyuntura-meta.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-meta.webp?v=3" width="800" height="462" alt="" loading="lazy"></a>
       <div class="pres-cuerpo">
-        <p class="biblio-tipo">Informe técnico. Boletín de 12 secciones</p>
+        <p class="biblio-tipo">Informe técnico. Tablero de 20 diapositivas</p>
         <h2><a href="presentaciones/coyuntura-meta.html">Coyuntura económica del Meta 2023-2026</a></h2>
         <p class="biblio-sub">Enfoque de género y conflicto armado</p>
         <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
@@ -34,9 +34,9 @@ pagetitle: "Presentaciones. Dorcas Caicedo"
       </div>
     </li>
     <li class="pres-ficha">
-      <a class="pres-imagen" href="presentaciones/coyuntura-casanare.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-casanare.webp?v=2" width="800" height="462" alt="" loading="lazy"></a>
+      <a class="pres-imagen" href="presentaciones/coyuntura-casanare.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-casanare.webp?v=3" width="800" height="462" alt="" loading="lazy"></a>
       <div class="pres-cuerpo">
-        <p class="biblio-tipo">Informe técnico. Boletín de 10 secciones</p>
+        <p class="biblio-tipo">Informe técnico. Tablero de 18 diapositivas</p>
         <h2><a href="presentaciones/coyuntura-casanare.html">Coyuntura económica de Casanare 2023-2026</a></h2>
         <p class="biblio-sub">Enfoque de género y conflicto armado</p>
         <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
@@ -45,9 +45,9 @@ pagetitle: "Presentaciones. Dorcas Caicedo"
       </div>
     </li>
     <li class="pres-ficha">
-      <a class="pres-imagen" href="presentaciones/coyuntura-arauca.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-arauca.webp?v=2" width="800" height="462" alt="" loading="lazy"></a>
+      <a class="pres-imagen" href="presentaciones/coyuntura-arauca.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-arauca.webp?v=3" width="800" height="462" alt="" loading="lazy"></a>
       <div class="pres-cuerpo">
-        <p class="biblio-tipo">Informe técnico. Boletín de 9 secciones</p>
+        <p class="biblio-tipo">Informe técnico. Tablero de 19 diapositivas</p>
         <h2><a href="presentaciones/coyuntura-arauca.html">Coyuntura económica de Arauca 2023-2026</a></h2>
         <p class="biblio-sub">Enfoque de género y conflicto armado</p>
         <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
