@@ -6,6 +6,7 @@ project:
     - informe-meta/
     - herencia-doi/
     - casanare-doi/
+    - arauca-doi/
     - fonts/
     - movimiento.js
     - estilos.css

@@ -32,6 +32,7 @@ pagetitle: "CV. Dorcas Caicedo"
     <li>Capítulo de libro: Evolución de la actividad económica de explotación de hidrocarburos en el Meta (2005-2024). Universu Editores, 2026.</li>
     <li>Informe técnico: <a href="informe-meta.html">Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a>.</li>
     <li>Informe técnico: <a href="lectura-casanare.html">Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25139076">10.5281/zenodo.25139076</a>.</li>
+    <li>Informe técnico: <a href="lectura-arauca.html">Coyuntura económica de Arauca 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25139555">10.5281/zenodo.25139555</a>.</li>
     <li>Documento de trabajo: <a href="lectura-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a>, con Adriana Patricia Gaitán Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a>.</li>
     <li>Ponencia en Cartagena, 2025. Póster en el ITFIP, 2021.</li>
   </ul>
