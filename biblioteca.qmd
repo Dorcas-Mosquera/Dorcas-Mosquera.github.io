@@ -68,7 +68,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-vichada.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25140954/files/coyuntura-economica-de-vichada.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-vichada.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25140954/files/coyuntura-economica-de-vichada.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-vichada.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-vichada.html" tabindex="-1" aria-hidden="true"><img src="img/portada-vichada.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -84,7 +84,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
   <h2 class="biblio-seccion">Informes regionales</h2>
   <ul class="biblio">
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-regiones.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141270/files/coyuntura-economica-regiones-de-colombia-comparativo.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-regiones.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141270/files/coyuntura-economica-regiones-de-colombia-comparativo.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-regiones-comparativo.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-regiones.html" tabindex="-1" aria-hidden="true"><img src="img/portada-regiones.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -97,7 +97,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-orinoquia.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141262/files/coyuntura-economica-region-orinoquia.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-orinoquia.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141262/files/coyuntura-economica-region-orinoquia.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-region-orinoquia.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-orinoquia.html" tabindex="-1" aria-hidden="true"><img src="img/portada-orinoquia.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -110,7 +110,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-caribe.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141256/files/coyuntura-economica-region-caribe.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-caribe.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141256/files/coyuntura-economica-region-caribe.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-region-caribe.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-caribe.html" tabindex="-1" aria-hidden="true"><img src="img/portada-caribe.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -123,7 +123,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-andina.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141258/files/coyuntura-economica-region-andina.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-andina.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141258/files/coyuntura-economica-region-andina.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-region-andina.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-andina.html" tabindex="-1" aria-hidden="true"><img src="img/portada-andina.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -136,7 +136,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-pacifica.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141260/files/coyuntura-economica-region-pacifica.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-pacifica.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141260/files/coyuntura-economica-region-pacifica.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-region-pacifica.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-pacifica.html" tabindex="-1" aria-hidden="true"><img src="img/portada-pacifica.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -149,7 +149,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-amazonia.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141264/files/coyuntura-economica-region-amazonia.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-amazonia.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141264/files/coyuntura-economica-region-amazonia.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-region-amazonia.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-amazonia.html" tabindex="-1" aria-hidden="true"><img src="img/portada-amazonia.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
@@ -162,7 +162,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
       </div>
     </li>
     <li class="biblio-item">
-      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-insular.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141266/files/coyuntura-economica-region-insular.pdf?download=1">Descargar PDF</a></div>
+      <div class="biblio-acciones"><a class="biblio-leer" href="lectura-insular.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25141266/files/coyuntura-economica-region-insular.pdf?download=1">Descargar PDF</a><a class="biblio-pdf" href="presentaciones/coyuntura-region-insular.html">Ver presentación</a></div>
       <div class="biblio-tarjeta">
       <a class="biblio-portada" href="lectura-insular.html" tabindex="-1" aria-hidden="true"><img src="img/portada-insular.webp" width="520" height="673" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">

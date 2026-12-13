@@ -1,6 +1,6 @@
 ---
 title: "Presentaciones"
-description: "Presentaciones de Dorcas Caicedo sobre sus documentos con DOI: informes de coyuntura económica del Meta, Casanare y Arauca y la investigación sobre la herencia de la violencia sexual del conflicto en las niñas de Colombia."
+description: "Presentaciones de Dorcas Caicedo sobre sus documentos con DOI: informes de coyuntura económica del Meta, Casanare, Arauca y Vichada, de las seis regiones naturales y su comparativo, y la investigación sobre la herencia de la violencia sexual del conflicto en las niñas de Colombia."
 pagetitle: "Presentaciones. Dorcas Caicedo"
 ---
 
@@ -53,6 +53,94 @@ pagetitle: "Presentaciones. Dorcas Caicedo"
         <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
         <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25139555">10.5281/zenodo.25139555</a></p>
         <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-arauca.html">Ver presentación</a><a class="biblio-pdf" href="lectura-arauca.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-vichada.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-vichada.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 21 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-vichada.html">Coyuntura económica de Vichada 2023-2026</a></h2>
+        <p class="biblio-sub">Enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25140954">10.5281/zenodo.25140954</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-vichada.html">Ver presentación</a><a class="biblio-pdf" href="lectura-vichada.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-regiones-comparativo.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-regiones-comparativo.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 20 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-regiones-comparativo.html">Coyuntura económica de las regiones de Colombia 2023-2026</a></h2>
+        <p class="biblio-sub">Análisis comparativo de las seis regiones naturales</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25141270">10.5281/zenodo.25141270</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-regiones-comparativo.html">Ver presentación</a><a class="biblio-pdf" href="lectura-regiones.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-region-orinoquia.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-region-orinoquia.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 19 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-region-orinoquia.html">Coyuntura económica de la Orinoquía 2023-2026</a></h2>
+        <p class="biblio-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25141262">10.5281/zenodo.25141262</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-region-orinoquia.html">Ver presentación</a><a class="biblio-pdf" href="lectura-orinoquia.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-region-caribe.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-region-caribe.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 19 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-region-caribe.html">Coyuntura económica de la región Caribe 2023-2026</a></h2>
+        <p class="biblio-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25141256">10.5281/zenodo.25141256</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-region-caribe.html">Ver presentación</a><a class="biblio-pdf" href="lectura-caribe.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-region-andina.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-region-andina.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 19 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-region-andina.html">Coyuntura económica de la región Andina 2023-2026</a></h2>
+        <p class="biblio-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25141258">10.5281/zenodo.25141258</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-region-andina.html">Ver presentación</a><a class="biblio-pdf" href="lectura-andina.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-region-pacifica.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-region-pacifica.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 19 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-region-pacifica.html">Coyuntura económica de la región Pacífica 2023-2026</a></h2>
+        <p class="biblio-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25141260">10.5281/zenodo.25141260</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-region-pacifica.html">Ver presentación</a><a class="biblio-pdf" href="lectura-pacifica.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-region-amazonia.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-region-amazonia.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 19 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-region-amazonia.html">Coyuntura económica de la Amazonía 2023-2026</a></h2>
+        <p class="biblio-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25141264">10.5281/zenodo.25141264</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-region-amazonia.html">Ver presentación</a><a class="biblio-pdf" href="lectura-amazonia.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-region-insular.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-region-insular.webp?v=1" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 18 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-region-insular.html">Coyuntura económica de la región Insular 2023-2026</a></h2>
+        <p class="biblio-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25141266">10.5281/zenodo.25141266</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-region-insular.html">Ver presentación</a><a class="biblio-pdf" href="lectura-insular.html">Leer documento</a></div>
       </div>
     </li>
   </ul>
