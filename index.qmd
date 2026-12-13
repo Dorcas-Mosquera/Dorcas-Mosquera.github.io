@@ -115,6 +115,7 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
         <li><span>Correo</span><a href="mailto:caicedodorcas1209@gmail.com">caicedodorcas1209@gmail.com</a></li>
         <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/dorcas-caicedo/">dorcas-caicedo</a></li>
         <li><span>ORCID</span><a href="https://orcid.org/0000-0001-7061-5973">0000-0001-7061-5973</a></li>
+        <li><span>GitHub</span><a href="https://github.com/Dorcas-Mosquera">Dorcas-Mosquera</a></li>
       </ul>
     </div>
     <img src="img/ponencia.webp" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia" loading="lazy">
@@ -167,7 +168,8 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
   },
   "sameAs": [
     "https://orcid.org/0000-0001-7061-5973",
-    "https://www.linkedin.com/in/dorcas-caicedo/"
+    "https://www.linkedin.com/in/dorcas-caicedo/",
+    "https://github.com/Dorcas-Mosquera"
   ]
 }
 </script>
