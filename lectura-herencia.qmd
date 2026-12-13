@@ -2,6 +2,24 @@
 title: "Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz"
 description: "Documento de trabajo de Dorcas Caicedo y Adriana Gaitán sobre el legado de la violencia sexual del conflicto armado, el embarazo en niñas y las denuncias en los municipios de Colombia. Lectura completa en línea, DOI 10.5281/zenodo.25137853."
 pagetitle: "Herencia de violencia sexual y silencio. Dorcas Caicedo"
+format:
+  html:
+    include-in-header:
+      - _cabecera.html
+      - text: |
+          <meta name="citation_title" content="Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz">
+          <meta name="citation_author" content="Caicedo Mosquera, Dorcas Saray">
+          <meta name="citation_author_institution" content="Universidad de los Llanos">
+          <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-7061-5973">
+          <meta name="citation_author" content="Gaitán Mosquera, Adriana Patricia">
+          <meta name="citation_author_institution" content="Universidad Nacional Abierta y a Distancia">
+          <meta name="citation_author_orcid" content="https://orcid.org/0009-0003-6082-3607">
+          <meta name="citation_publication_date" content="2026/12/12">
+          <meta name="citation_publisher" content="Zenodo">
+          <meta name="citation_doi" content="10.5281/zenodo.25137853">
+          <meta name="citation_pdf_url" content="https://zenodo.org/records/25137853/files/herencia-de-violencia-sexual-y-silencio.pdf?download=1">
+          <meta name="citation_language" content="es">
+          <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz", "headline": "Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano: lo que los datos muestran una década después del Acuerdo de Paz", "inLanguage": "es", "datePublished": "2026-12-12", "version": "1.0", "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25137853"}, "sameAs": "https://doi.org/10.5281/zenodo.25137853", "publisher": {"@type": "Organization", "name": "Zenodo"}, "author": [{"@type": "Person", "@id": "https://dorcas-mosquera.github.io/#persona", "name": "Dorcas Saray Caicedo Mosquera", "identifier": "https://orcid.org/0000-0001-7061-5973", "sameAs": "https://orcid.org/0000-0001-7061-5973", "affiliation": {"@type": "Organization", "name": "Universidad de los Llanos"}}, {"@type": "Person", "name": "Adriana Patricia Gaitán Mosquera", "identifier": "https://orcid.org/0009-0003-6082-3607", "sameAs": "https://orcid.org/0009-0003-6082-3607", "affiliation": {"@type": "Organization", "name": "Universidad Nacional Abierta y a Distancia"}}]}</script>
 ---
 
 ```{=html}

@@ -2,6 +2,22 @@
 title: "Informe de coyuntura económica del Meta 2023-2026"
 description: "Informe de coyuntura económica del Meta 2023-2026 de Dorcas Caicedo: PIB, inflación, comercio exterior, finanzas públicas, mercado laboral, pobreza, educación, salud, seguridad, género y conflicto armado en el departamento del Meta."
 pagetitle: "Informe de coyuntura económica del Meta 2023-2026. Dorcas Caicedo"
+format:
+  html:
+    include-in-header:
+      - _cabecera.html
+      - text: |
+          <meta name="citation_title" content="Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado">
+          <meta name="citation_author" content="Caicedo Mosquera, Dorcas Saray">
+          <meta name="citation_author_institution" content="Universidad de los Llanos">
+          <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-7061-5973">
+          <meta name="citation_publication_date" content="2026/12/12">
+          <meta name="citation_publisher" content="Zenodo">
+          <meta name="citation_doi" content="10.5281/zenodo.25137478">
+          <meta name="citation_pdf_url" content="https://zenodo.org/records/25137478/files/Coyuntura%20economica%20del%20Meta%202023-2026%20Caicedo%20v1.pdf?download=1">
+          <meta name="citation_language" content="es">
+          <meta name="citation_technical_report_institution" content="Zenodo">
+          <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "name": "Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado", "headline": "Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado", "inLanguage": "es", "datePublished": "2026-12-12", "version": "1.0", "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25137478"}, "sameAs": "https://doi.org/10.5281/zenodo.25137478", "publisher": {"@type": "Organization", "name": "Zenodo"}, "author": [{"@type": "Person", "@id": "https://dorcas-mosquera.github.io/#persona", "name": "Dorcas Saray Caicedo Mosquera", "identifier": "https://orcid.org/0000-0001-7061-5973", "sameAs": "https://orcid.org/0000-0001-7061-5973", "affiliation": {"@type": "Organization", "name": "Universidad de los Llanos"}}]}</script>
 ---
 
 ```{=html}

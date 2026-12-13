@@ -127,16 +127,48 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
 {
   "@context": "https://schema.org",
   "@type": "Person",
-  "name": "Dorcas Caicedo",
-  "alternateName": ["Dorcas Saray Caicedo Mosquera", "Saray Caicedo", "Dorcas Caicedo Mosquera"],
+  "@id": "https://dorcas-mosquera.github.io/#persona",
+  "name": "Dorcas Saray Caicedo Mosquera",
+  "givenName": "Dorcas Saray",
+  "familyName": "Caicedo Mosquera",
+  "alternateName": [
+    "Dorcas Caicedo",
+    "Saray Caicedo",
+    "D. S. Caicedo Mosquera",
+    "Caicedo Mosquera, Dorcas Saray",
+    "Dorcas Caicedo Mosquera"
+  ],
   "url": "https://dorcas-mosquera.github.io/",
   "image": "https://dorcas-mosquera.github.io/img/retrato.jpg",
   "jobTitle": "Economista e investigadora",
   "description": "Economista e investigadora con enfoque territorial. Economía regional, políticas públicas, econometría espacial y desarrollo territorial en Colombia.",
-  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Universidad de los Llanos"},
-  "knowsAbout": ["Economía regional", "Economía pública", "Econometría espacial", "Desarrollo territorial", "Evaluación de políticas públicas", "Métodos cuantitativos"],
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad de los Llanos"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad de los Llanos"
+  },
+  "knowsAbout": [
+    "Economía regional",
+    "Economía pública",
+    "Econometría espacial",
+    "Desarrollo territorial",
+    "Evaluación de políticas públicas",
+    "Métodos cuantitativos"
+  ],
   "email": "mailto:caicedodorcas1209@gmail.com",
-  "sameAs": ["https://orcid.org/0000-0001-7061-5973", "https://www.linkedin.com/in/dorcas-caicedo/"]
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0000-0001-7061-5973",
+    "url": "https://orcid.org/0000-0001-7061-5973"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0001-7061-5973",
+    "https://www.linkedin.com/in/dorcas-caicedo/"
+  ]
 }
 </script>
 <link rel="canonical" href="https://dorcas-mosquera.github.io/">

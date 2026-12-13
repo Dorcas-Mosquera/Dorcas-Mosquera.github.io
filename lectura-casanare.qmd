@@ -2,6 +2,22 @@
 title: "Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado"
 description: "Informe de Dorcas Caicedo sobre la coyuntura económica y social de Casanare entre 2023 y 2026, con enfoque de género y conflicto armado: hidrocarburos, PIB, pobreza, educación, brechas de género y víctimas. Lectura completa en línea, DOI 10.5281/zenodo.25139076."
 pagetitle: "Coyuntura económica de Casanare 2023-2026. Dorcas Caicedo"
+format:
+  html:
+    include-in-header:
+      - _cabecera.html
+      - text: |
+          <meta name="citation_title" content="Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado">
+          <meta name="citation_author" content="Caicedo Mosquera, Dorcas Saray">
+          <meta name="citation_author_institution" content="Universidad de los Llanos">
+          <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-7061-5973">
+          <meta name="citation_publication_date" content="2026/12/12">
+          <meta name="citation_publisher" content="Zenodo">
+          <meta name="citation_doi" content="10.5281/zenodo.25139076">
+          <meta name="citation_pdf_url" content="https://zenodo.org/records/25139076/files/coyuntura-economica-de-casanare.pdf?download=1">
+          <meta name="citation_language" content="es">
+          <meta name="citation_technical_report_institution" content="Zenodo">
+          <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "name": "Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado", "headline": "Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado", "inLanguage": "es", "datePublished": "2026-12-12", "version": "1.0", "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25139076"}, "sameAs": "https://doi.org/10.5281/zenodo.25139076", "publisher": {"@type": "Organization", "name": "Zenodo"}, "author": [{"@type": "Person", "@id": "https://dorcas-mosquera.github.io/#persona", "name": "Dorcas Saray Caicedo Mosquera", "identifier": "https://orcid.org/0000-0001-7061-5973", "sameAs": "https://orcid.org/0000-0001-7061-5973", "affiliation": {"@type": "Organization", "name": "Universidad de los Llanos"}}]}</script>
 ---
 
 ```{=html}
