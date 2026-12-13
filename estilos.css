@@ -606,3 +606,7 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .pres-cuerpo .autores { margin: 0 0 0.3rem; font-size: 0.9rem; }
 .pres-cuerpo .biblio-acciones { margin-top: auto; padding-top: 0.8rem; }
 @media (prefers-reduced-motion: reduce) { .pres-ficha { transition: none; } }
+.biblio-seccion { margin: 2.25rem 0 1rem; }
+.biblio-cuerpo h3 { font-size: 1.2rem; line-height: 1.25; margin: 0 0 0.35rem; }
+.biblio-cuerpo h3 a { color: var(--blanco); text-decoration: none; }
+.biblio-cuerpo h3 a:hover { text-decoration: underline; }

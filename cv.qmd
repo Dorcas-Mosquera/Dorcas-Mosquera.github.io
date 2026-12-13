@@ -33,6 +33,8 @@ pagetitle: "CV. Dorcas Caicedo"
     <li>Informe técnico: <a href="informe-meta.html">Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a>.</li>
     <li>Informe técnico: <a href="lectura-casanare.html">Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25139076">10.5281/zenodo.25139076</a>.</li>
     <li>Informe técnico: <a href="lectura-arauca.html">Coyuntura económica de Arauca 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25139555">10.5281/zenodo.25139555</a>.</li>
+    <li>Informe técnico: <a href="lectura-vichada.html">Coyuntura económica de Vichada 2023-2026: enfoque de género y conflicto armado</a>. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25140954">10.5281/zenodo.25140954</a>.</li>
+    <li>Serie de informes regionales: <a href="biblioteca.html">Coyuntura económica de las regiones de Colombia 2023-2026</a>, siete informes (Orinoquía, Caribe, Andina, Pacífica, Amazonía, Insular y comparativo de las seis regiones). Zenodo, 2026. DOI del comparativo <a href="https://doi.org/10.5281/zenodo.25141270">10.5281/zenodo.25141270</a>.</li>
     <li>Documento de trabajo: <a href="lectura-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a>, con Adriana Patricia Gaitán Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a>.</li>
     <li>Ponencia en Cartagena, 2025. Póster en el ITFIP, 2021.</li>
   </ul>

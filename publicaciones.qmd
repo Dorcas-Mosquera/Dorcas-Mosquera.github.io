@@ -40,6 +40,46 @@ pagetitle: "Publicaciones. Dorcas Caicedo"
       <h3><a href="lectura-arauca.html">Coyuntura económica de Arauca 2023-2026: enfoque de género y conflicto armado</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25139555">10.5281/zenodo.25139555</a>.</p>
     </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-vichada.html">Coyuntura económica de Vichada 2023-2026: enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25140954">10.5281/zenodo.25140954</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-orinoquia.html">Coyuntura económica de la Orinoquía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25141262">10.5281/zenodo.25141262</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-caribe.html">Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25141256">10.5281/zenodo.25141256</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-andina.html">Coyuntura económica de la región Andina 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25141258">10.5281/zenodo.25141258</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-pacifica.html">Coyuntura económica de la región Pacífica 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25141260">10.5281/zenodo.25141260</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-amazonia.html">Coyuntura económica de la Amazonía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25141264">10.5281/zenodo.25141264</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-insular.html">Coyuntura económica de la región Insular 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25141266">10.5281/zenodo.25141266</a>.</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Informe técnico</p>
+      <h3><a href="lectura-regiones.html">Coyuntura económica de las regiones de Colombia 2023-2026: análisis comparativo de las seis regiones naturales</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. Versión 1.0. DOI <a href="https://doi.org/10.5281/zenodo.25141270">10.5281/zenodo.25141270</a>.</p>
+    </li>
   </ul>
   <h2>Ponencias</h2>
   <ul class="trabajos">

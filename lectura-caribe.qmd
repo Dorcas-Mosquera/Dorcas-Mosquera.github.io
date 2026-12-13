@@ -1,0 +1,80 @@
+---
+title: "Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado"
+description: "Informe de Dorcas Caicedo: Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado. Atlántico, Bolívar, Cesar, Córdoba, La Guajira, Magdalena y Sucre. Compara los departamentos de la región entre sí y con el promedio nacional en. Lectura completa en línea, DOI 10.5281/zenodo.25141256."
+pagetitle: "Coyuntura económica de la región Caribe 2023-2026. Dorcas Caicedo"
+format:
+  html:
+    include-in-header:
+      - _cabecera.html
+      - text: |
+          <meta name="citation_title" content="Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado">
+          <meta name="citation_author" content="Caicedo Mosquera, Dorcas Saray">
+          <meta name="citation_author_institution" content="Universidad de los Llanos">
+          <meta name="citation_author_orcid" content="https://orcid.org/0000-0001-7061-5973">
+          <meta name="citation_publication_date" content="2026/12/12">
+          <meta name="citation_publisher" content="Zenodo">
+          <meta name="citation_doi" content="10.5281/zenodo.25141256">
+          <meta name="citation_pdf_url" content="https://zenodo.org/records/25141256/files/coyuntura-economica-region-caribe.pdf?download=1">
+          <meta name="citation_language" content="es">
+          <meta name="citation_technical_report_institution" content="Zenodo">
+          <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "name": "Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado", "headline": "Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado", "inLanguage": "es", "datePublished": "2026-12-12", "version": "1.0", "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25141256"}, "sameAs": "https://doi.org/10.5281/zenodo.25141256", "publisher": {"@type": "Organization", "name": "Zenodo"}, "author": [{"@type": "Person", "@id": "https://dorcas-mosquera.github.io/#persona", "name": "Dorcas Saray Caicedo Mosquera", "identifier": "https://orcid.org/0000-0001-7061-5973", "sameAs": "https://orcid.org/0000-0001-7061-5973", "affiliation": {"@type": "Organization", "name": "Universidad de los Llanos"}}]}</script>
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="biblioteca.html">Biblioteca</a> / Informe técnico</p>
+  <div class="cabeza-pagina">
+    <p class="antetitulo">Informe técnico publicado</p>
+    <h1>Coyuntura económica de la región Caribe 2023-2026</h1>
+    <p class="columna">Diagnóstico regional con enfoque de género y conflicto armado. Atlántico, Bolívar, Cesar, Córdoba, La Guajira, Magdalena y Sucre. Compara los departamentos de la región entre sí y con el promedio nacional en producción, pobreza, educación, vivienda, seguridad, violencia de género y conflicto armado.</p>
+  </div>
+  <div class="informe-datos">
+    <dl>
+      <div><dt>Autora</dt><dd>Dorcas Saray Caicedo Mosquera</dd></div>
+      <div><dt>Fecha</dt><dd>Diciembre de 2026, versión 1.0</dd></div>
+      <div><dt>Extensión</dt><dd>26 páginas</dd></div>
+      <div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25141256">10.5281/zenodo.25141256</a></dd></div>
+    </dl>
+    <p class="nota-lectura">El informe se puede leer completo en esta página o descargar en PDF desde Zenodo. Para citarlo: Caicedo Mosquera, D. S. (2026). <em>Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</em> (Versión 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25141256">https://doi.org/10.5281/zenodo.25141256</a></p>
+  </div>
+  <div class="visor-informe" data-total="26">
+    <div class="visor-barra" role="toolbar" aria-label="Navegación del informe">
+      <a class="visor-descarga" href="https://zenodo.org/records/25141256/files/coyuntura-economica-region-caribe.pdf?download=1">Descargar PDF (2,1 MB)</a>
+      <span class="visor-contador" aria-live="polite">Página <strong data-pagina>1</strong> de 26</span>
+      <form class="visor-ir">
+        <label for="ir-pagina">Ir a la página</label>
+        <input id="ir-pagina" type="number" min="1" max="26" inputmode="numeric">
+        <button type="submit">Ir</button>
+      </form>
+    </div>
+    <ol class="visor-paginas">
+      <li id="pagina-1"><img src="caribe-doi/p001.webp" width="1800" height="2329" alt="Página 1 del informe" loading="eager" decoding="async" draggable="false"></li>
+      <li id="pagina-2"><img src="caribe-doi/p002.webp" width="1800" height="2329" alt="Página 2 del informe" loading="eager" decoding="async" draggable="false"></li>
+      <li id="pagina-3"><img src="caribe-doi/p003.webp" width="1800" height="2329" alt="Página 3 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-4"><img src="caribe-doi/p004.webp" width="1800" height="2329" alt="Página 4 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-5"><img src="caribe-doi/p005.webp" width="1800" height="2329" alt="Página 5 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-6"><img src="caribe-doi/p006.webp" width="1800" height="2329" alt="Página 6 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-7"><img src="caribe-doi/p007.webp" width="1800" height="2329" alt="Página 7 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-8"><img src="caribe-doi/p008.webp" width="1800" height="2329" alt="Página 8 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-9"><img src="caribe-doi/p009.webp" width="1800" height="2329" alt="Página 9 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-10"><img src="caribe-doi/p010.webp" width="1800" height="2329" alt="Página 10 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-11"><img src="caribe-doi/p011.webp" width="1800" height="2329" alt="Página 11 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-12"><img src="caribe-doi/p012.webp" width="1800" height="2329" alt="Página 12 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-13"><img src="caribe-doi/p013.webp" width="1800" height="2329" alt="Página 13 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-14"><img src="caribe-doi/p014.webp" width="1800" height="2329" alt="Página 14 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-15"><img src="caribe-doi/p015.webp" width="1800" height="2329" alt="Página 15 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-16"><img src="caribe-doi/p016.webp" width="1800" height="2329" alt="Página 16 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-17"><img src="caribe-doi/p017.webp" width="1800" height="2329" alt="Página 17 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-18"><img src="caribe-doi/p018.webp" width="1800" height="2329" alt="Página 18 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-19"><img src="caribe-doi/p019.webp" width="1800" height="2329" alt="Página 19 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-20"><img src="caribe-doi/p020.webp" width="1800" height="2329" alt="Página 20 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-21"><img src="caribe-doi/p021.webp" width="1800" height="2329" alt="Página 21 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-22"><img src="caribe-doi/p022.webp" width="1800" height="2329" alt="Página 22 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-23"><img src="caribe-doi/p023.webp" width="1800" height="2329" alt="Página 23 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-24"><img src="caribe-doi/p024.webp" width="1800" height="2329" alt="Página 24 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-25"><img src="caribe-doi/p025.webp" width="1800" height="2329" alt="Página 25 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-26"><img src="caribe-doi/p026.webp" width="1800" height="2329" alt="Página 26 del informe" loading="lazy" decoding="async" draggable="false"></li>
+    </ol>
+  </div>
+</main>
+```

@@ -7,6 +7,14 @@ project:
     - herencia-doi/
     - casanare-doi/
     - arauca-doi/
+    - vichada-doi/
+    - orinoquia-doi/
+    - caribe-doi/
+    - andina-doi/
+    - pacifica-doi/
+    - amazonia-doi/
+    - insular-doi/
+    - regiones-doi/
     - presentaciones/
     - fonts/
     - movimiento.js
