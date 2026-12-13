@@ -5,6 +5,7 @@ project:
     - img/
     - informe-meta/
     - herencia-doi/
+    - casanare-doi/
     - fonts/
     - movimiento.js
     - estilos.css

@@ -1,0 +1,117 @@
+---
+title: "Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado"
+description: "Informe de Dorcas Caicedo sobre la coyuntura económica y social de Casanare entre 2023 y 2026, con enfoque de género y conflicto armado: hidrocarburos, PIB, pobreza, educación, brechas de género y víctimas. Lectura completa en línea, DOI 10.5281/zenodo.25139076."
+pagetitle: "Coyuntura económica de Casanare 2023-2026. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <p class="migas"><a href="biblioteca.html">Biblioteca</a> / Informe técnico</p>
+  <div class="cabeza-pagina">
+    <p class="antetitulo">Informe técnico publicado</p>
+    <h1>Coyuntura económica de Casanare 2023-2026</h1>
+    <p class="columna">Enfoque de género y conflicto armado. Diagnóstico de la economía y la situación social del departamento con fuentes oficiales: una economía en transición tras la caída de la producción de crudo y gas, avances en pobreza multidimensional, rezagos en acueducto rural, educación y vivienda, brechas de género y dinámica reciente del conflicto.</p>
+  </div>
+  <div class="informe-datos">
+    <dl>
+      <div><dt>Autora</dt><dd>Dorcas Saray Caicedo Mosquera</dd></div>
+      <div><dt>Fecha</dt><dd>Diciembre de 2026, versión 1.0</dd></div>
+      <div><dt>Extensión</dt><dd>79 páginas</dd></div>
+      <div><dt>DOI</dt><dd><a href="https://doi.org/10.5281/zenodo.25139076">10.5281/zenodo.25139076</a></dd></div>
+    </dl>
+    <p class="nota-lectura">El informe se puede leer completo en esta página o descargar en PDF desde Zenodo. Para citarlo: Caicedo Mosquera, D. S. (2026). <em>Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado</em> (Versión 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25139076">https://doi.org/10.5281/zenodo.25139076</a></p>
+  </div>
+  <div class="visor-informe" data-total="79">
+    <div class="visor-barra" role="toolbar" aria-label="Navegación del informe">
+      <a class="visor-descarga" href="https://zenodo.org/records/25139076/files/coyuntura-economica-de-casanare.pdf?download=1">Descargar PDF (7,7 MB)</a>
+      <span class="visor-contador" aria-live="polite">Página <strong data-pagina>1</strong> de 79</span>
+      <form class="visor-ir">
+        <label for="ir-pagina">Ir a la página</label>
+        <input id="ir-pagina" type="number" min="1" max="79" inputmode="numeric">
+        <button type="submit">Ir</button>
+      </form>
+    </div>
+    <ol class="visor-paginas">
+      <li id="pagina-1"><img src="casanare-doi/p001.webp" width="1800" height="2329" alt="Página 1 del informe" loading="eager" decoding="async" draggable="false"></li>
+      <li id="pagina-2"><img src="casanare-doi/p002.webp" width="1800" height="2329" alt="Página 2 del informe" loading="eager" decoding="async" draggable="false"></li>
+      <li id="pagina-3"><img src="casanare-doi/p003.webp" width="1800" height="2329" alt="Página 3 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-4"><img src="casanare-doi/p004.webp" width="1800" height="2329" alt="Página 4 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-5"><img src="casanare-doi/p005.webp" width="1800" height="2329" alt="Página 5 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-6"><img src="casanare-doi/p006.webp" width="1800" height="2329" alt="Página 6 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-7"><img src="casanare-doi/p007.webp" width="1800" height="2329" alt="Página 7 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-8"><img src="casanare-doi/p008.webp" width="1800" height="2329" alt="Página 8 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-9"><img src="casanare-doi/p009.webp" width="1800" height="2329" alt="Página 9 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-10"><img src="casanare-doi/p010.webp" width="1800" height="2329" alt="Página 10 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-11"><img src="casanare-doi/p011.webp" width="1800" height="2329" alt="Página 11 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-12"><img src="casanare-doi/p012.webp" width="1800" height="2329" alt="Página 12 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-13"><img src="casanare-doi/p013.webp" width="1800" height="2329" alt="Página 13 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-14"><img src="casanare-doi/p014.webp" width="1800" height="2329" alt="Página 14 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-15"><img src="casanare-doi/p015.webp" width="1800" height="2329" alt="Página 15 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-16"><img src="casanare-doi/p016.webp" width="1800" height="2329" alt="Página 16 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-17"><img src="casanare-doi/p017.webp" width="1800" height="2329" alt="Página 17 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-18"><img src="casanare-doi/p018.webp" width="1800" height="2329" alt="Página 18 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-19"><img src="casanare-doi/p019.webp" width="1800" height="2329" alt="Página 19 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-20"><img src="casanare-doi/p020.webp" width="1800" height="2329" alt="Página 20 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-21"><img src="casanare-doi/p021.webp" width="1800" height="2329" alt="Página 21 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-22"><img src="casanare-doi/p022.webp" width="1800" height="2329" alt="Página 22 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-23"><img src="casanare-doi/p023.webp" width="1800" height="2329" alt="Página 23 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-24"><img src="casanare-doi/p024.webp" width="1800" height="2329" alt="Página 24 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-25"><img src="casanare-doi/p025.webp" width="1800" height="2329" alt="Página 25 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-26"><img src="casanare-doi/p026.webp" width="1800" height="2329" alt="Página 26 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-27"><img src="casanare-doi/p027.webp" width="1800" height="2329" alt="Página 27 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-28"><img src="casanare-doi/p028.webp" width="1800" height="2329" alt="Página 28 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-29"><img src="casanare-doi/p029.webp" width="1800" height="2329" alt="Página 29 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-30"><img src="casanare-doi/p030.webp" width="1800" height="2329" alt="Página 30 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-31"><img src="casanare-doi/p031.webp" width="1800" height="2329" alt="Página 31 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-32"><img src="casanare-doi/p032.webp" width="1800" height="2329" alt="Página 32 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-33"><img src="casanare-doi/p033.webp" width="1800" height="2329" alt="Página 33 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-34"><img src="casanare-doi/p034.webp" width="1800" height="2329" alt="Página 34 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-35"><img src="casanare-doi/p035.webp" width="1800" height="2329" alt="Página 35 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-36"><img src="casanare-doi/p036.webp" width="1800" height="2329" alt="Página 36 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-37"><img src="casanare-doi/p037.webp" width="1800" height="2329" alt="Página 37 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-38"><img src="casanare-doi/p038.webp" width="1800" height="2329" alt="Página 38 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-39"><img src="casanare-doi/p039.webp" width="1800" height="2329" alt="Página 39 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-40"><img src="casanare-doi/p040.webp" width="1800" height="2329" alt="Página 40 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-41"><img src="casanare-doi/p041.webp" width="1800" height="2329" alt="Página 41 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-42"><img src="casanare-doi/p042.webp" width="1800" height="2329" alt="Página 42 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-43"><img src="casanare-doi/p043.webp" width="1800" height="2329" alt="Página 43 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-44"><img src="casanare-doi/p044.webp" width="1800" height="2329" alt="Página 44 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-45"><img src="casanare-doi/p045.webp" width="1800" height="2329" alt="Página 45 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-46"><img src="casanare-doi/p046.webp" width="1800" height="2329" alt="Página 46 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-47"><img src="casanare-doi/p047.webp" width="1800" height="2329" alt="Página 47 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-48"><img src="casanare-doi/p048.webp" width="1800" height="2329" alt="Página 48 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-49"><img src="casanare-doi/p049.webp" width="1800" height="2329" alt="Página 49 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-50"><img src="casanare-doi/p050.webp" width="1800" height="2329" alt="Página 50 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-51"><img src="casanare-doi/p051.webp" width="1800" height="2329" alt="Página 51 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-52"><img src="casanare-doi/p052.webp" width="1800" height="2329" alt="Página 52 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-53"><img src="casanare-doi/p053.webp" width="1800" height="2329" alt="Página 53 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-54"><img src="casanare-doi/p054.webp" width="1800" height="2329" alt="Página 54 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-55"><img src="casanare-doi/p055.webp" width="1800" height="2329" alt="Página 55 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-56"><img src="casanare-doi/p056.webp" width="1800" height="2329" alt="Página 56 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-57"><img src="casanare-doi/p057.webp" width="1800" height="2329" alt="Página 57 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-58"><img src="casanare-doi/p058.webp" width="1800" height="2329" alt="Página 58 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-59"><img src="casanare-doi/p059.webp" width="1800" height="2329" alt="Página 59 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-60"><img src="casanare-doi/p060.webp" width="1800" height="2329" alt="Página 60 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-61"><img src="casanare-doi/p061.webp" width="1800" height="2329" alt="Página 61 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-62"><img src="casanare-doi/p062.webp" width="1800" height="2329" alt="Página 62 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-63"><img src="casanare-doi/p063.webp" width="1800" height="2329" alt="Página 63 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-64"><img src="casanare-doi/p064.webp" width="1800" height="2329" alt="Página 64 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-65"><img src="casanare-doi/p065.webp" width="1800" height="2329" alt="Página 65 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-66"><img src="casanare-doi/p066.webp" width="1800" height="2329" alt="Página 66 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-67"><img src="casanare-doi/p067.webp" width="1800" height="2329" alt="Página 67 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-68"><img src="casanare-doi/p068.webp" width="1800" height="2329" alt="Página 68 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-69"><img src="casanare-doi/p069.webp" width="1800" height="2329" alt="Página 69 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-70"><img src="casanare-doi/p070.webp" width="1800" height="2329" alt="Página 70 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-71"><img src="casanare-doi/p071.webp" width="1800" height="2329" alt="Página 71 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-72"><img src="casanare-doi/p072.webp" width="1800" height="2329" alt="Página 72 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-73"><img src="casanare-doi/p073.webp" width="1800" height="2329" alt="Página 73 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-74"><img src="casanare-doi/p074.webp" width="1800" height="2329" alt="Página 74 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-75"><img src="casanare-doi/p075.webp" width="1800" height="2329" alt="Página 75 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-76"><img src="casanare-doi/p076.webp" width="1800" height="2329" alt="Página 76 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-77"><img src="casanare-doi/p077.webp" width="1800" height="2329" alt="Página 77 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-78"><img src="casanare-doi/p078.webp" width="1800" height="2329" alt="Página 78 del informe" loading="lazy" decoding="async" draggable="false"></li>
+      <li id="pagina-79"><img src="casanare-doi/p079.webp" width="1800" height="2329" alt="Página 79 del informe" loading="lazy" decoding="async" draggable="false"></li>
+    </ol>
+  </div>
+</main>
+```
