@@ -1,0 +1,60 @@
+---
+title: "Presentaciones"
+description: "Presentaciones de Dorcas Caicedo sobre sus documentos con DOI: informes de coyuntura económica del Meta, Casanare y Arauca en estilo tablero, y la investigación sobre la herencia de la violencia sexual del conflicto en las niñas de Colombia."
+pagetitle: "Presentaciones. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Presentaciones</h1>
+    <p class="columna">Cada ficha abre la presentación de un documento publicado con DOI. Los informes técnicos se presentan como un tablero de indicadores y las investigaciones recorren la pregunta, los datos, el método y los hallazgos. Dentro de cada presentación se avanza con los botones Anterior y Siguiente, con las flechas del teclado o deslizando en el celular.</p>
+  </div>
+  <ul class="pres">
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-meta.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-meta.webp" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 12 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-meta.html">Coyuntura económica del Meta 2023-2026</a></h2>
+        <p class="biblio-sub">Enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-meta.html">Ver presentación</a><a class="biblio-pdf" href="informe-meta.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-casanare.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-casanare.webp" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 11 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-casanare.html">Coyuntura económica de Casanare 2023-2026</a></h2>
+        <p class="biblio-sub">Enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25139076">10.5281/zenodo.25139076</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-casanare.html">Ver presentación</a><a class="biblio-pdf" href="lectura-casanare.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/coyuntura-arauca.html" tabindex="-1" aria-hidden="true"><img src="img/pres-coyuntura-arauca.webp" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Informe técnico. Tablero de 11 diapositivas</p>
+        <h2><a href="presentaciones/coyuntura-arauca.html">Coyuntura económica de Arauca 2023-2026</a></h2>
+        <p class="biblio-sub">Enfoque de género y conflicto armado</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25139555">10.5281/zenodo.25139555</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/coyuntura-arauca.html">Ver presentación</a><a class="biblio-pdf" href="lectura-arauca.html">Leer documento</a></div>
+      </div>
+    </li>
+    <li class="pres-ficha">
+      <a class="pres-imagen" href="presentaciones/herencia-violencia-sexual.html" tabindex="-1" aria-hidden="true"><img src="img/pres-herencia-violencia-sexual.webp" width="800" height="462" alt="" loading="lazy"></a>
+      <div class="pres-cuerpo">
+        <p class="biblio-tipo">Documento de trabajo. Investigación en 11 diapositivas</p>
+        <h2><a href="presentaciones/herencia-violencia-sexual.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a></h2>
+        <p class="biblio-sub">Lo que los datos muestran una década después del Acuerdo de Paz</p>
+        <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026.</p>
+        <p class="biblio-doi">DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a></p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="presentaciones/herencia-violencia-sexual.html">Ver presentación</a><a class="biblio-pdf" href="lectura-herencia.html">Leer documento</a></div>
+      </div>
+    </li>
+  </ul>
+</main>
+```
