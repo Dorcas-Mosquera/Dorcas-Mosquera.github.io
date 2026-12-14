@@ -610,3 +610,14 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .biblio-cuerpo h3 { font-size: 1.2rem; line-height: 1.25; margin: 0 0 0.35rem; }
 .biblio-cuerpo h3 a { color: var(--blanco); text-decoration: none; }
 .biblio-cuerpo h3 a:hover { text-decoration: underline; }
+
+/* Datos y codigo: repositorios */
+.repos { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+.repo { display: flex; flex-direction: column; padding: 1.1rem; border: 1px solid var(--linea); border-radius: var(--radio); background: rgba(151, 235, 219, 0.04); }
+.repo-lenguaje { margin: 0 0 0.5rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--aqua); }
+.repo h3 { font-size: 1.15rem; line-height: 1.25; margin: 0 0 0.5rem; }
+.repo h3 a { color: var(--blanco); text-decoration: none; }
+.repo h3 a:hover { text-decoration: underline; }
+.repo p { margin: 0 0 0.75rem; }
+.repo .repo-enlaces { margin: auto 0 0; font-size: 0.9rem; }
+.repo-enlaces a { display: inline-flex; align-items: center; min-height: 44px; }

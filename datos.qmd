@@ -8,7 +8,7 @@ pagetitle: "Datos y código. Dorcas Caicedo"
 <main id="contenido" class="plancha">
   <div class="cabeza-pagina">
     <h1>Datos y código</h1>
-    <p class="columna">Herramientas y documentos metodológicos que he desarrollado.</p>
+    <p class="columna">Repositorios de código, herramientas y documentos metodológicos que he desarrollado.</p>
   </div>
   <h2>Lenguajes y herramientas</h2>
   <p class="herramientas"><span>R</span><span>Python</span><span>Stata</span><span>SQL</span><span>Excel avanzado</span><span>Macros en Excel (VBA)</span><span>Power BI</span><span>Tableau</span><span>Herramientas de IA</span></p>
@@ -19,12 +19,33 @@ pagetitle: "Datos y código. Dorcas Caicedo"
     <li><h3>Análisis y modelación</h3><p>Aplico estadística, econometría de panel, econometría espacial y evaluación de impacto para responder preguntas de política pública.</p></li>
     <li><h3>Aplicaciones de escritorio</h3><p>Desarrollo aplicaciones de escritorio para optimizar y automatizar procesos de análisis y gestión de información.</p></li>
   </ul>
+  <h2>Repositorios</h2>
+  <p class="columna">Código y datos procesados de mis trabajos, publicados en <a href="https://github.com/Dorcas-Mosquera/">GitHub</a>.</p>
+  <ul class="repos">
+    <li class="repo">
+      <p class="repo-lenguaje">Python</p>
+      <h3><a href="https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion">Replicación de los informes de coyuntura económica</a></h3>
+      <p>Código que reproduce, a partir de las bases de datos originales, las cifras, tablas y figuras de los informes de coyuntura del Meta, Casanare, Arauca y Vichada, de las seis regiones naturales y del comparativo entre regiones.</p>
+      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/informes-coyuntura-replicacion">Ver en GitHub</a>. <a href="biblioteca.html">Informes en la Biblioteca</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">CSV y PNG</p>
+      <h3><a href="https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026">Coyuntura económica del Meta 2023-2026: tablas y figuras</a></h3>
+      <p>Tablas procesadas en CSV y figuras del informe del Meta, para consultar las cifras de cada gráfico y reutilizarlas citando la fuente.</p>
+      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026">Ver en GitHub</a>. <a href="informe-meta.html">Leer el informe</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">R y Shiny</p>
+      <h3><a href="https://github.com/Dorcas-Mosquera/panel-builder-cede">Panel Builder</a></h3>
+      <p>Aplicación de escritorio en R y Shiny para construir paneles socioeconómicos municipales a partir del Panel Municipal del CEDE, con selección de variables y municipios sobre un mapa y exportación a Excel o CSV. Los datos del CEDE no se incluyen y se descargan en la fuente.</p>
+      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/panel-builder-cede">Ver en GitHub</a></p>
+    </li>
+  </ul>
   <h2>Recursos</h2>
   <ul class="lineas">
     <li><h3>Econometría espacial: modelos clásicos y de vanguardia</h3><p>Documento técnico de septiembre de 2026 sobre los modelos de econometría espacial y su aplicación.</p></li>
-    <li><h3>Panel Builder</h3><p>Aplicación en R y Shiny para construir paneles socioeconómicos municipales a partir del Panel Municipal del CEDE.</p></li>
   </ul>
-  <p class="nota">Estos recursos se publicarán cuando estén listos. Los datos de fuentes oficiales (CEDE, DANE, DNP, ANH) no se redistribuyen aquí; se consultan en la fuente original.</p>
+  <p class="nota">Este recurso se publicará cuando esté listo. Los datos de fuentes oficiales (CEDE, DANE, DNP, ANH) no se redistribuyen aquí; se consultan en la fuente original.</p>
 
 </main>
 ```
