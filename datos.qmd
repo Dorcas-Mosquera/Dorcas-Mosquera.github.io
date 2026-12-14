@@ -20,25 +20,9 @@ pagetitle: "Datos y código. Dorcas Caicedo"
     <li><h3>Aplicaciones de escritorio</h3><p>Desarrollo aplicaciones de escritorio para optimizar y automatizar procesos de análisis y gestión de información.</p></li>
   </ul>
   <h2>Repositorios</h2>
-  <p class="columna">Todo mi código está publicado en <a href="https://github.com/Dorcas-Mosquera/">GitHub</a> con licencia abierta. Los repositorios de investigación incluyen solo los scripts: las bases de datos se consultan en su fuente original.</p>
-  <h3 class="repos-grupo">Código de investigaciones</h3>
+  <p class="columna">Publico en <a href="https://github.com/Dorcas-Mosquera/">GitHub</a> con licencia abierta el código de las investigaciones que ya tienen DOI. Los repositorios incluyen solo los scripts: las bases de datos se consultan en su fuente original.</p>
+  <h3 class="repos-grupo">Código de investigaciones publicadas</h3>
   <ul class="repos">
-    <li class="repo">
-      <p class="repo-lenguaje">R</p>
-      <h3><a href="https://github.com/Dorcas-Mosquera/quien-paga-la-transicion">¿Quién paga la transición? Vulnerabilidad fiscal y productiva de los municipios petroleros</a></h3>
-      <p>Código de la investigación sobre la geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos.</p>
-      <p class="repo-sub">Métodos</p>
-      <ul class="repo-metodos"><li>Índice de vulnerabilidad con componentes principales</li><li>Autocorrelación espacial global y local (I de Moran, LISA) con matrices de vecindad</li><li>Estudio de eventos con efectos fijos (fixest)</li><li>Sensibilidad de Rambachan y Roth (HonestDiD)</li><li>Bootstrap salvaje por conglomerados</li><li>Simulación de Monte Carlo</li></ul>
-      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/quien-paga-la-transicion">Ver en GitHub</a>. <a href="ficha.html">Ver la investigación</a></p>
-    </li>
-    <li class="repo">
-      <p class="repo-lenguaje">R</p>
-      <h3><a href="https://github.com/Dorcas-Mosquera/pdet-designacion-sin-ejecucion">Designación sin ejecución: los PDET y la actividad económica municipal en Colombia</a></h3>
-      <p>Código de la investigación sobre los Programas de Desarrollo con Enfoque Territorial y la actividad económica de los municipios.</p>
-      <p class="repo-sub">Métodos</p>
-      <ul class="repo-metodos"><li>Puntaje de propensión y soporte común</li><li>Estudio de eventos con efectos fijos (fixest)</li><li>Diferencias en diferencias escalonadas de Callaway y Sant'Anna (did)</li><li>Sensibilidad de Rambachan y Roth (HonestDiD)</li><li>Errores de Conley y agrupados por departamento</li><li>Corrección por pruebas múltiples de Romano y Wolf y de Benjamini y Hochberg</li></ul>
-      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/pdet-designacion-sin-ejecucion">Ver en GitHub</a>. <a href="trabajo-pdet.html">Ver la investigación</a></p>
-    </li>
     <li class="repo">
       <p class="repo-lenguaje">Python, Shell</p>
       <h3><a href="https://github.com/Dorcas-Mosquera/herencia-violencia-sexual">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a></h3>
@@ -46,46 +30,6 @@ pagetitle: "Datos y código. Dorcas Caicedo"
       <p class="repo-sub">Métodos</p>
       <ul class="repo-metodos"><li>Panel municipal de tasas por 100.000 habitantes</li><li>Autocorrelación espacial local (LISA, I de Moran) con PySAL</li></ul>
       <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/herencia-violencia-sexual">Ver en GitHub</a>. <a href="trabajo-herencia.html">Ver la investigación</a></p>
-    </li>
-    <li class="repo">
-      <p class="repo-lenguaje">R (R Markdown), Python</p>
-      <h3><a href="https://github.com/Dorcas-Mosquera/regimenes-coca-colombia">Del régimen al territorio: cultivos de coca en los municipios de Colombia, 2001-2023</a></h3>
-      <p>Código de la investigación sobre la asimetría, la sincronización y la estructura emergente de los cultivos de coca en los municipios de Colombia.</p>
-      <p class="repo-sub">Métodos</p>
-      <ul class="repo-metodos"><li>Cadenas de Markov de presencia y ausencia de cultivos</li><li>Modelos ocultos de Markov (depmixS4)</li><li>Modelos de panel con umbral (PanelTM)</li><li>Análisis de recurrencia cruzada (crqa)</li><li>Redes multicapa y análisis topológico de datos (igraph, TDAstats)</li><li>Selección de casos por sorteo</li></ul>
-      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/regimenes-coca-colombia">Ver en GitHub</a>. <a href="trabajo-regimen.html">Ver la investigación</a></p>
-    </li>
-    <li class="repo">
-      <p class="repo-lenguaje">Python, R</p>
-      <h3><a href="https://github.com/Dorcas-Mosquera/aspersion-coca-colombia">Fin de la aspersión aérea y núcleos cocaleros en Colombia, 2003-2023</a></h3>
-      <p>Código de la investigación sobre el fin de la aspersión aérea y la consolidación de núcleos cocaleros.</p>
-      <p class="repo-sub">Métodos</p>
-      <ul class="repo-metodos"><li>Diferencias en diferencias doblemente robustas (DRDID, Callaway y Sant'Anna)</li><li>Soporte común entre grupos</li><li>Sensibilidad a tendencias previas de Rambachan y Roth (HonestDiD)</li><li>Errores estándar con corrección espacial de Conley</li></ul>
-      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/aspersion-coca-colombia">Ver en GitHub</a>. <a href="trabajo-aspersion.html">Ver la investigación</a></p>
-    </li>
-    <li class="repo">
-      <p class="repo-lenguaje">Python</p>
-      <h3><a href="https://github.com/Dorcas-Mosquera/uso-de-suelo-posconflicto">Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia</a></h3>
-      <p>Código de la investigación sobre el efecto del fin del conflicto con las FARC en la parcelación del suelo rural.</p>
-      <p class="repo-sub">Métodos</p>
-      <ul class="repo-metodos"><li>Diferencias en diferencias y estudio de eventos (pyfixest)</li><li>Efectos fijos de municipio y de departamento por año</li><li>Errores agrupados por municipio</li></ul>
-      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/uso-de-suelo-posconflicto">Ver en GitHub</a>. <a href="trabajo-uso-suelo.html">Ver la investigación</a></p>
-    </li>
-    <li class="repo">
-      <p class="repo-lenguaje">Python, R</p>
-      <h3><a href="https://github.com/Dorcas-Mosquera/feminicidio-supervivencia">Riesgo de feminicidio en los municipios de Colombia: análisis de supervivencia</a></h3>
-      <p>Código de análisis del riesgo mensual de feminicidio en los municipios.</p>
-      <p class="repo-sub">Métodos</p>
-      <ul class="repo-metodos"><li>Curvas de Kaplan-Meier y prueba log-rank (lifelines)</li><li>Modelos de supervivencia en tiempo discreto con enlace log-log complementario</li><li>Verificación con modelos mixtos en R (lme4)</li><li>Pruebas de espuriedad</li></ul>
-      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/feminicidio-supervivencia">Ver en GitHub</a></p>
-    </li>
-    <li class="repo">
-      <p class="repo-lenguaje">Python, R</p>
-      <h3><a href="https://github.com/Dorcas-Mosquera/impunidad-violencia-sexual">Impunidad de la violencia sexual en Colombia: análisis de los procesos judiciales</a></h3>
-      <p>Código de análisis de la condena en los procesos por delitos sexuales.</p>
-      <p class="repo-sub">Métodos</p>
-      <ul class="repo-metodos"><li>Riesgos proporcionales para datos de estado actual</li><li>Efectos aleatorios municipales con aproximación de Laplace</li><li>Verificación con modelos mixtos en R (lme4)</li><li>Robustez del enlace: log-log complementario frente a logit</li></ul>
-      <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/impunidad-violencia-sexual">Ver en GitHub</a></p>
     </li>
   </ul>
   <h3 class="repos-grupo">Informes de coyuntura</h3>
