@@ -621,3 +621,7 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .repo p { margin: 0 0 0.75rem; }
 .repo .repo-enlaces { margin: auto 0 0; font-size: 0.9rem; }
 .repo-enlaces a { display: inline-flex; align-items: center; min-height: 44px; }
+.repos-grupo { font-size: 1.05rem; margin: 1.5rem 0 0.75rem; color: var(--aqua); }
+.repo-sub { margin: 0 0 0.25rem !important; font-size: 0.78rem; font-weight: 700; color: var(--blanco); }
+.repo-metodos { margin: 0 0 0.9rem; padding-left: 1.1rem; font-size: 0.88rem; line-height: 1.45; }
+.repo-metodos li { margin: 0 0 0.2rem; }
