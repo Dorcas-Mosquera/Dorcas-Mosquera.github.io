@@ -1,0 +1,202 @@
+---
+title: "Servicios: UNIVERSA"
+description: "UNIVERSA: soluciones académicas y profesionales. Investigación, análisis de datos, informes y edición de documentos."
+pagetitle: "Servicios: UNIVERSA. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>UNIVERSA</h1>
+    <p class="columna"><strong>Soluciones académicas y profesionales.</strong> Transformamos ideas, información y proyectos en productos bien estructurados, rigurosos y profesionales.</p>
+  </div>
+  <p class="columna">UNIVERSA es una iniciativa de servicios académicos y profesionales que integra investigación, análisis de datos, elaboración de informes, edición de contenidos y acompañamiento multidisciplinario. Trabajamos con estudiantes, profesionales, docentes, investigadores y organizaciones de diferentes áreas del conocimiento y niveles de formación, y adaptamos cada servicio a los objetivos del proyecto y a los requerimientos de presentación.</p>
+
+  <h2>Qué hacemos</h2>
+  <div class="selector">
+    <input type="radio" name="svc" id="sv1" class="sel-radio" checked>
+    <input type="radio" name="svc" id="sv2" class="sel-radio">
+    <input type="radio" name="svc" id="sv3" class="sel-radio">
+    <input type="radio" name="svc" id="sv4" class="sel-radio">
+    <input type="radio" name="svc" id="sv6" class="sel-radio">
+    <div class="sel-lista">
+      <label for="sv1"><span class="num">01</span><span class="tit">Acompañamiento académico multidisciplinario</span></label>
+      <label for="sv2"><span class="num">02</span><span class="tit">Investigación y asesoría metodológica</span></label>
+      <label for="sv3"><span class="num">03</span><span class="tit">Informes y documentos</span></label>
+      <label for="sv4"><span class="num">04</span><span class="tit">Análisis de datos y estadística</span></label>
+      <label for="sv6"><span class="num">05</span><span class="tit">Redacción, edición y presentación de documentos</span></label>
+    </div>
+    <div class="sel-paneles">
+      <section class="sel-panel p1" aria-label="Acompañamiento académico multidisciplinario">
+        <h3>Acompañamiento académico multidisciplinario</h3>
+        <p>Apoyo en actividades, proyectos y productos académicos de ciencias económicas y administrativas, ciencias sociales, psicología, ciencias políticas y relaciones internacionales, matemáticas y estadística, educación y pedagogía, humanidades, derecho y áreas afines, en todos los niveles de formación, desde la educación básica y media hasta la maestría y la formación avanzada.</p>
+        <p class="ejemplo"><span>Ejemplo</span>Organización y desarrollo metodológico de trabajos, ejercicios de estadística y análisis de información, revisión y estructuración de ensayos, preparación de exposiciones, orientación para proyectos de investigación y asesoría en interpretación de resultados y argumentación.</p>
+              <div class="ejemplo muestras-propias"><span>Muestras propias</span>
+        <ul class="muestras-docs">
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 9 páginas</span>
+            <h4>Estadística descriptiva con datos reales</h4>
+            <p>Guía didáctica de medidas de tendencia central, dispersión y posición, con un ejercicio resuelto paso a paso sobre la inflación mensual de Colombia en 2025 (IPC del DANE) y un ejercicio de práctica.</p></div>
+            <a class="muestra-ver" href="muestras/estadistica-descriptiva.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+        </ul></div>
+      </section>
+      <section class="sel-panel p2" aria-label="Investigación y asesoría metodológica">
+        <h3>Investigación y asesoría metodológica</h3>
+        <p>Acompañamos el proceso desde la formulación de una idea hasta la presentación de resultados: problema, preguntas y objetivos, diseño metodológico, revisión de literatura y marcos teóricos, selección de fuentes, instrumentos de recolección, sistematización y análisis, y organización de referencias y citación académica.</p>
+        <p class="ejemplo"><span>Ejemplo</span>Estructuración de una investigación sobre problemáticas sociales, económicas o territoriales, con delimitación del problema, objetivos, metodología y fuentes de información.</p>
+              <div class="ejemplo muestras-propias"><span>Muestras propias</span>
+        <ul class="muestras-docs">
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 7 páginas</span>
+            <h4>Educación media en el Meta: brechas de cobertura, permanencia y calidad entre municipios</h4>
+            <p>Esquema de proyecto de investigación sobre las brechas en educación media entre los 29 municipios del Meta, 2005-2024: problema, preguntas, hipótesis, metodología, fuentes de TerriData y cronograma.</p></div>
+            <a class="muestra-ver" href="muestras/educacion-media-meta.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 7 páginas</span>
+            <h4>Análisis de supervivencia: guía pedagógica con un ejemplo reproducible</h4>
+            <p>Guía de Kaplan-Meier, prueba log-rank y modelo de Cox, aplicada a la base pública de reincidencia de Rossi, Berk y Lenihan (1980).</p></div>
+            <a class="muestra-ver" href="muestras/analisis-supervivencia.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+        </ul></div>
+      </section>
+      <section class="sel-panel p3" aria-label="Informes y documentos">
+        <h3>Informes y documentos</h3>
+        <p>Informes técnicos y ejecutivos, de gestión y resultados, económicos y sectoriales, diagnósticos institucionales y organizacionales, caracterizaciones sociales y territoriales, informes de investigación, estudios de consultoría, informes estadísticos y de seguimiento, y presentaciones ejecutivas.</p>
+        <div class="ejemplo"><span>Trabajos propios</span>
+        <p>Informes de coyuntura económica con indicadores, gráficos y análisis, publicados con DOI.</p>
+        <ul class="muestras">
+          <li><a href="informe-meta.html">Coyuntura económica del Meta 2023-2026</a><a class="doi" href="https://doi.org/10.5281/zenodo.25137478">DOI</a></li>
+          <li><a href="lectura-casanare.html">Coyuntura económica de Casanare 2023-2026</a><a class="doi" href="https://doi.org/10.5281/zenodo.25139076">DOI</a></li>
+          <li><a href="lectura-arauca.html">Coyuntura económica de Arauca 2023-2026</a><a class="doi" href="https://doi.org/10.5281/zenodo.25139555">DOI</a></li>
+          <li><a href="lectura-vichada.html">Coyuntura económica de Vichada 2023-2026</a><a class="doi" href="https://doi.org/10.5281/zenodo.25140954">DOI</a></li>
+          <li><a href="lectura-regiones.html">Coyuntura económica de las regiones de Colombia 2023-2026</a><a class="doi" href="https://doi.org/10.5281/zenodo.25141270">DOI</a></li>
+        </ul></div>
+              <div class="ejemplo muestras-propias"><span>Muestras propias</span>
+        <ul class="muestras-docs">
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 7 páginas</span>
+            <h4>Economía y bienestar del Meta, 2005 a 2025</h4>
+            <p>Informe ejecutivo sobre PIB real, estructura productiva, pobreza, informalidad y desigualdad del Meta, con conclusiones y recomendaciones. Datos del DANE y TerriData (DNP).</p></div>
+            <a class="muestra-ver" href="muestras/economia-bienestar-meta.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 15 páginas</span>
+            <h4>Análisis económico y financiero de Bavaria, 2023 y 2024</h4>
+            <p>Informe empresarial sobre posición, rentabilidad, descomposición DuPont, endeudamiento y escenarios, frente al resto de la manufactura.</p><p class="muestra-nota">Ejercicio propio con datos públicos de la Superintendencia de Sociedades y el DANE; no fue encargado por Bavaria ni realizado para esa empresa.</p></div>
+            <a class="muestra-ver" href="muestras/analisis-financiero-bavaria.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+        </ul></div>
+      </section>
+      <section class="sel-panel p4" aria-label="Análisis de datos y estadística">
+        <h3>Análisis de datos y estadística</h3>
+        <p>Limpieza y depuración de bases de datos, estadística descriptiva e inferencial, análisis exploratorio, modelos econométricos y estadísticos, construcción de indicadores, análisis de información territorial, visualización de datos, tableros y reportes cuantitativos.</p>
+        <p class="ejemplo"><span>Ejemplo</span>Procesamiento de una base de datos, elaboración de tablas y gráficos, interpretación de resultados y construcción de un informe analítico.</p>
+            </section>
+      <section class="sel-panel p6" aria-label="Redacción, edición y presentación de documentos">
+        <h3>Redacción, edición y presentación de documentos</h3>
+        <p>Corrección de estilo y ortotipografía, revisión y edición, organización y estructura de textos, formato de trabajos académicos, aplicación de normas de citación, elaboración de presentaciones, síntesis de información y preparación de documentos para entrega o publicación.</p>
+              <div class="ejemplo muestras-propias"><span>Muestras propias</span>
+        <ul class="muestras-docs">
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 9 páginas</span>
+            <h4>Redacción y edición de un texto corto</h4>
+            <p>Versión original y versión corregida de un párrafo, cuadro de correcciones, criterios de edición con normas APA 7, lista de control y ejercicio.</p></div>
+            <a class="muestra-ver" href="muestras/redaccion-edicion-texto.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+        </ul></div>
+      </section>
+    </div>
+  </div>
+
+  <h2>Cómo trabajamos</h2>
+  <ol class="pasos">
+    <li tabindex="0"><h3>Recepción</h3><p>Conocemos la necesidad, el área de conocimiento y las instrucciones.</p></li>
+    <li tabindex="0"><h3>Definición</h3><p>Acordamos alcance, metodología, materiales, formato y tiempo de entrega.</p></li>
+    <li tabindex="0"><h3>Desarrollo</h3><p>Ejecutamos las actividades acordadas.</p></li>
+    <li tabindex="0"><h3>Revisión</h3><p>Verificamos contenido, coherencia, presentación y cumplimiento de los requerimientos.</p></li>
+    <li tabindex="0"><h3>Entrega</h3><p>Presentamos el producto final en el formato acordado.</p></li>
+  </ol>
+
+  <h2>Qué entregamos</h2>
+  <p class="columna">Documentos en Word y PDF, informes técnicos, académicos y ejecutivos, presentaciones en PowerPoint, bases de datos organizadas y depuradas, tablas, gráficos e indicadores, análisis estadísticos y econométricos, documentos de investigación, diagnósticos y estudios especializados, y tableros de visualización.</p>
+
+  <h2>A quiénes nos dirigimos</h2>
+  <p class="columna">A estudiantes de diferentes niveles de formación, profesionales que necesitan desarrollar o presentar documentos, docentes e investigadores, emprendedores y trabajadores independientes, empresas, organizaciones e instituciones que requieren informes o análisis.</p>
+
+  <h2>Nuestro compromiso</h2>
+  <p class="columna">Trabajamos con responsabilidad, confidencialidad, rigor técnico y atención al detalle. Promovemos el acompañamiento responsable, la comprensión de los contenidos y la calidad de los productos, respetando los requisitos académicos, profesionales y de autoría de cada proyecto. La autoría del producto final corresponde al cliente.</p>
+
+  <h2 id="solicitud">Arma tu solicitud</h2>
+  <p class="columna">Elige el servicio, el nivel y el plazo, y cuéntanos en pocas palabras qué necesitas. Al pulsar el botón se abre WhatsApp, o tu correo, con el mensaje ya escrito, y tú decides si lo envías.</p>
+  <form class="solicitud" id="form-solicitud" onsubmit="return false">
+    <fieldset>
+      <legend>Servicio</legend>
+      <div class="opciones">
+          <label class="opcion"><input type="radio" name="f-servicio" value="Acompañamiento académico multidisciplinario" checked><span>Acompañamiento académico multidisciplinario</span></label>
+          <label class="opcion"><input type="radio" name="f-servicio" value="Investigación y asesoría metodológica"><span>Investigación y asesoría metodológica</span></label>
+          <label class="opcion"><input type="radio" name="f-servicio" value="Informes y documentos"><span>Informes y documentos</span></label>
+          <label class="opcion"><input type="radio" name="f-servicio" value="Análisis de datos y estadística"><span>Análisis de datos y estadística</span></label>
+          <label class="opcion"><input type="radio" name="f-servicio" value="Redacción, edición y presentación de documentos"><span>Redacción, edición y presentación de documentos</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Nivel o tipo de solicitante</legend>
+      <div class="opciones">
+          <label class="opcion"><input type="radio" name="f-nivel" value="Educación básica y media" checked><span>Educación básica y media</span></label>
+          <label class="opcion"><input type="radio" name="f-nivel" value="Técnico o tecnológico"><span>Técnico o tecnológico</span></label>
+          <label class="opcion"><input type="radio" name="f-nivel" value="Pregrado"><span>Pregrado</span></label>
+          <label class="opcion"><input type="radio" name="f-nivel" value="Especialización o maestría"><span>Especialización o maestría</span></label>
+          <label class="opcion"><input type="radio" name="f-nivel" value="Profesional, empresa o institución"><span>Profesional, empresa o institución</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>Plazo</legend>
+      <div class="opciones">
+          <label class="opcion"><input type="radio" name="f-plazo" value="Esta semana" checked><span>Esta semana</span></label>
+          <label class="opcion"><input type="radio" name="f-plazo" value="En dos semanas"><span>En dos semanas</span></label>
+          <label class="opcion"><input type="radio" name="f-plazo" value="Sin urgencia"><span>Sin urgencia</span></label>
+      </div>
+    </fieldset>
+    <label class="detalle" for="f-detalle">Cuéntanos tu proyecto (opcional)</label>
+    <textarea id="f-detalle" rows="4" placeholder="Tema, área de conocimiento, formato esperado"></textarea>
+    <p class="resumen-solicitud" id="resumen-solicitud" aria-live="polite"></p>
+    <div class="acciones-solicitud">
+      <a class="boton-solicitud" id="enviar-wa" href="https://wa.me/573245706318">Enviar por WhatsApp</a>
+      <a class="boton-solicitud secundario" id="enviar-correo" href="mailto:caicedodorcas1209@gmail.com">Enviar por correo</a>
+    </div>
+  </form>
+  <script>
+  (function () {
+    var f = document.getElementById("form-solicitud");
+    if (!f) return;
+    function valor(n) { var e = f.querySelector('input[name="' + n + '"]:checked'); return e ? e.value : ""; }
+    function actualizar() {
+      var d = document.getElementById("f-detalle").value.trim();
+      var t = "Hola, quiero solicitar un servicio de UNIVERSA.\nServicio: " + valor("f-servicio") +
+        "\nNivel o tipo de solicitante: " + valor("f-nivel") + "\nPlazo: " + valor("f-plazo") +
+        (d ? "\nDetalle: " + d : "");
+      document.getElementById("resumen-solicitud").textContent = valor("f-servicio") + ". " + valor("f-nivel") + ". " + valor("f-plazo") + ".";
+      document.getElementById("enviar-wa").href = "https://wa.me/573245706318?text=" + encodeURIComponent(t);
+      document.getElementById("enviar-correo").href = "mailto:caicedodorcas1209@gmail.com?subject=" + encodeURIComponent("Solicitud UNIVERSA: " + valor("f-servicio")) + "&body=" + encodeURIComponent(t);
+    }
+    f.addEventListener("input", actualizar);
+    f.addEventListener("change", actualizar);
+    actualizar();
+  })();
+  </script>
+
+  <h2 id="contacto">Contacto</h2>
+  <section class="contacto contacto-amplio">
+    <div class="contacto-texto">
+      <p class="contacto-titulo">Cuéntanos tu proyecto</p>
+      <p>Desde una actividad académica hasta un informe institucional o un análisis estadístico, construyamos una solución a tu medida.</p>
+      <ul class="canales">
+        <li><span>Correo</span><a href="mailto:caicedodorcas1209@gmail.com">caicedodorcas1209@gmail.com</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/573245706318">+57 324 570 6318</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+```

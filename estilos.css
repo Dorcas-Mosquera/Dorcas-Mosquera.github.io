@@ -625,3 +625,120 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .repo-sub { margin: 0 0 0.25rem !important; font-size: 0.78rem; font-weight: 700; color: var(--blanco); }
 .repo-metodos { margin: 0 0 0.9rem; padding-left: 1.1rem; font-size: 0.88rem; line-height: 1.45; }
 .repo-metodos li { margin: 0 0 0.2rem; }
+
+
+/* Servicios (UNIVERSA): acordeon y linea de proceso, solo CSS */
+.servicios-lista { border-bottom: 1px solid var(--linea); margin-bottom: 1rem; }
+.servicios-lista details { border-top: 1px solid var(--linea); }
+.servicios-lista summary { display: grid; grid-template-columns: 3rem 1fr 1.5rem; align-items: baseline; padding: 1.1rem 0; cursor: pointer; list-style: none; }
+.servicios-lista summary::-webkit-details-marker { display: none; }
+.servicios-lista summary::after { content: "+"; justify-self: end; font-size: 1.4rem; line-height: 1; color: var(--azul); transition: transform 0.25s ease; }
+.servicios-lista details[open] summary::after { content: "-"; }
+.servicios-lista .num { font-variant-numeric: tabular-nums; color: var(--azul); font-size: 0.95rem; }
+.servicios-lista .tit { font-size: 1.2rem; color: var(--marino); transition: transform 0.2s ease, color 0.2s ease; }
+.servicios-lista summary:hover .tit, .servicios-lista details[open] .tit { color: var(--azul); transform: translateX(0.35rem); }
+.servicios-lista summary:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; }
+.servicios-lista details[open] { background: linear-gradient(to right, var(--turquesa) 0 3px, transparent 3px); }
+.servicios-lista .cuerpo { padding: 0 1.5rem 1.4rem 3rem; max-width: 46rem; animation: abrir-servicio 0.3s ease; }
+.servicios-lista .ejemplo { border-left: 2px solid var(--linea); padding-left: 0.9rem; color: var(--marino); }
+.servicios-lista .ejemplo span { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--azul); margin-bottom: 0.15rem; }
+@keyframes abrir-servicio { from { opacity: 0; transform: translateY(-0.4rem); } to { opacity: 1; transform: none; } }
+
+.pasos { list-style: none; counter-reset: paso; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; }
+.pasos li { counter-increment: paso; position: relative; padding: 2.4rem 1rem 1rem 0; border-top: 2px solid var(--linea); transition: border-color 0.2s ease, transform 0.2s ease; cursor: default; }
+.pasos li::before { content: counter(paso); position: absolute; top: 0.6rem; left: 0; font-variant-numeric: tabular-nums; font-size: 0.95rem; color: var(--azul); }
+.pasos h3 { margin: 0 0 0.3rem; }
+.pasos p { margin: 0; font-size: 0.95rem; }
+.pasos li:hover, .pasos li:focus-visible { border-color: var(--turquesa); transform: translateY(-2px); outline: none; }
+.pasos li:focus-visible { box-shadow: 0 2px 0 var(--azul); }
+@media (max-width: 760px) {
+  .pasos { grid-template-columns: 1fr; }
+  .servicios-lista .cuerpo { padding-left: 0; }
+  .servicios-lista summary { grid-template-columns: 2.4rem 1fr 1.5rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .servicios-lista .cuerpo { animation: none; }
+  .servicios-lista .tit, .pasos li { transition: none; }
+}
+
+.servicios-lista .muestras { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.servicios-lista .muestras li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0; border-top: 1px solid var(--linea); transition: padding-left 0.2s ease; }
+.servicios-lista .muestras li:hover { padding-left: 0.4rem; }
+.servicios-lista .muestras .doi { font-size: 0.85rem; white-space: nowrap; }
+
+/* Servicios: selector de servicios solo con CSS */
+.selector { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 2rem; margin: 0 0 1.5rem; align-items: start; }
+.sel-radio { position: absolute; opacity: 0; pointer-events: none; }
+.sel-lista { display: flex; flex-direction: column; border-top: 1px solid var(--linea); }
+.sel-lista label { display: grid; grid-template-columns: 2.4rem 1fr; align-items: baseline; padding: 0.9rem 0.6rem 0.9rem 0; border-bottom: 1px solid var(--linea); cursor: pointer; color: var(--marino); transition: padding-left 0.2s ease, color 0.2s ease, background-color 0.2s ease; }
+.sel-lista label:hover { padding-left: 0.5rem; color: var(--azul); }
+.sel-lista .num { font-variant-numeric: tabular-nums; font-size: 0.95rem; color: var(--azul); }
+.sel-paneles { min-height: 14rem; }
+.sel-panel { display: none; animation: abrir-servicio 0.3s ease; }
+.sel-panel h3 { margin-top: 0; }
+.sel-panel .ejemplo { border-left: 2px solid var(--linea); padding-left: 0.9rem; color: var(--marino); }
+.sel-panel .ejemplo > span { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--azul); margin-bottom: 0.15rem; }
+.sel-panel .muestras { list-style: none; margin: 0.5rem 0 0; padding: 0; }
+.sel-panel .muestras li { display: flex; justify-content: space-between; gap: 1rem; padding: 0.45rem 0; border-top: 1px solid var(--linea); }
+.sel-panel .muestras .doi { font-size: 0.85rem; white-space: nowrap; }
+#sv1:checked ~ .sel-paneles .p1, #sv2:checked ~ .sel-paneles .p2, #sv3:checked ~ .sel-paneles .p3,
+#sv4:checked ~ .sel-paneles .p4, #sv5:checked ~ .sel-paneles .p5, #sv6:checked ~ .sel-paneles .p6 { display: block; }
+#sv1:checked ~ .sel-lista label[for="sv1"], #sv2:checked ~ .sel-lista label[for="sv2"], #sv3:checked ~ .sel-lista label[for="sv3"],
+#sv4:checked ~ .sel-lista label[for="sv4"], #sv5:checked ~ .sel-lista label[for="sv5"], #sv6:checked ~ .sel-lista label[for="sv6"] { color: var(--azul); font-weight: 600; box-shadow: inset 3px 0 0 var(--turquesa); padding-left: 0.9rem; }
+.sel-radio:focus-visible ~ .sel-lista label { outline: none; }
+#sv1:focus-visible ~ .sel-lista label[for="sv1"], #sv2:focus-visible ~ .sel-lista label[for="sv2"], #sv3:focus-visible ~ .sel-lista label[for="sv3"],
+#sv4:focus-visible ~ .sel-lista label[for="sv4"], #sv5:focus-visible ~ .sel-lista label[for="sv5"], #sv6:focus-visible ~ .sel-lista label[for="sv6"] { outline: 2px solid var(--azul); outline-offset: 2px; }
+
+/* Servicios: solicitud */
+.solicitud { max-width: 46rem; margin: 0 0 1.5rem; }
+.solicitud fieldset { border: 0; padding: 0; margin: 0 0 1.1rem; }
+.solicitud legend { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--azul); margin-bottom: 0.4rem; padding: 0; }
+.opciones { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.opcion { position: relative; }
+.opcion input { position: absolute; opacity: 0; }
+.opcion span { display: inline-block; padding: 0.45rem 0.85rem; border: 1px solid var(--linea); border-radius: var(--radio); cursor: pointer; transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease; }
+.opcion:hover span { border-color: var(--turquesa); }
+.opcion input:checked + span { border-color: var(--azul); background: var(--azul); color: #fff; }
+.opcion input:focus-visible + span { outline: 2px solid var(--azul); outline-offset: 2px; }
+.solicitud .detalle { display: block; margin: 0.4rem 0 0.3rem; }
+.solicitud textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 0.6rem 0.7rem; border: 1px solid var(--linea); border-radius: var(--radio); resize: vertical; }
+.solicitud textarea:focus { outline: 2px solid var(--azul); outline-offset: 1px; }
+.resumen-solicitud { margin: 0.9rem 0 0.6rem; color: var(--marino); }
+.acciones-solicitud { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.boton-solicitud { display: inline-block; padding: 0.65rem 1.1rem; border-radius: var(--radio); background: var(--azul); color: #fff; text-decoration: none; border: 1px solid var(--azul); transition: background-color 0.2s ease, transform 0.2s ease; }
+.boton-solicitud:hover { background: var(--marino); transform: translateY(-1px); }
+.boton-solicitud.secundario { background: transparent; color: var(--azul); }
+.boton-solicitud.secundario:hover { background: var(--azul); color: #fff; }
+@media (max-width: 760px) {
+  .selector { grid-template-columns: 1fr; gap: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sel-panel { animation: none; }
+  .sel-lista label, .opcion span, .boton-solicitud { transition: none; }
+}
+
+/* Servicios: muestras propias en PDF */
+.sel-panel .muestras-propias { margin-top: 1.25rem; }
+.muestras-docs { list-style: none; margin: 0.4rem 0 0; padding: 0; display: grid; gap: 0.75rem; }
+.muestra-doc { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; padding: 0.9rem 1rem; border: 1px solid var(--linea); border-radius: var(--radio); background: rgba(151, 235, 219, 0.06); transition: border-color 0.2s ease, transform 0.2s var(--ease); }
+.muestra-doc:hover { border-color: var(--turquesa); transform: translateY(-2px); }
+.muestra-doc h4 { margin: 0.2rem 0 0.35rem; font-family: var(--serif); font-size: 1.05rem; line-height: 1.3; }
+.muestra-doc p { margin: 0; font-size: 0.92rem; }
+.muestra-etq { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--azul); }
+.sel-panel .muestras-propias .muestra-etq { margin: 0; }
+.muestra-nota { margin-top: 0.5rem !important; font-size: 0.85rem !important; font-style: italic; }
+.muestra-ver { flex: none; align-self: center; padding: 0.45rem 0.9rem; border: 1px solid currentColor; border-radius: 999px; font-size: 0.88rem; text-decoration: none; white-space: nowrap; }
+.muestra-ver:hover, .muestra-ver:focus-visible { background: var(--turquesa); color: var(--marino); border-color: var(--turquesa); }
+@media (max-width: 600px) { .muestra-doc { flex-direction: column; } .muestra-ver { align-self: flex-start; } }
+@media (prefers-reduced-motion: reduce) { .muestra-doc { transition: none; } .muestra-doc:hover { transform: none; } }
+
+/* Servicios sobre el tema oscuro: textos con los colores de tinta del tema */
+.servicios-lista .tit, .servicios-lista .ejemplo, .sel-lista label, .sel-panel .ejemplo, .resumen-solicitud { color: var(--tinta); }
+.sel-lista label:hover { color: var(--aqua); }
+.sel-lista .num, .sel-panel .ejemplo > span, .muestra-etq, .solicitud legend, .pasos li::before { color: var(--aqua); }
+#sv1:checked ~ .sel-lista label[for="sv1"], #sv2:checked ~ .sel-lista label[for="sv2"], #sv3:checked ~ .sel-lista label[for="sv3"],
+#sv4:checked ~ .sel-lista label[for="sv4"], #sv5:checked ~ .sel-lista label[for="sv5"], #sv6:checked ~ .sel-lista label[for="sv6"] { color: var(--turquesa); }
+.sel-panel .ejemplo p, .muestra-doc p { color: var(--tinta-2); }
+.muestra-doc h4 { color: var(--tinta); }
+.muestra-ver { color: var(--aqua); }
+.boton-solicitud.secundario { color: var(--aqua); }
