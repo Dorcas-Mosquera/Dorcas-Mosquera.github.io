@@ -90,6 +90,77 @@
     });
   });
 
+  // Barra de progreso de lectura (la anima interaccion.css) y boton para volver arriba.
+  var barra = document.createElement("div");
+  barra.className = "progreso-lectura";
+  barra.setAttribute("aria-hidden", "true");
+  document.body.prepend(barra);
+  if (document.body.scrollHeight > window.innerHeight * 2.5) {
+    var arriba = document.createElement("a");
+    arriba.className = "arriba";
+    arriba.href = "#contenido";
+    arriba.setAttribute("aria-label", "Volver al inicio de la página");
+    document.body.appendChild(arriba);
+    var revisar = function () { arriba.classList.toggle("mostrar", window.scrollY > window.innerHeight * 1.2); };
+    window.addEventListener("scroll", revisar, { passive: true });
+    revisar();
+  }
+
+  // Botones para copiar correo, telefono y citas, con confirmacion visible y anunciada.
+  var avisador = document.createElement("p");
+  avisador.className = "saltar";
+  avisador.setAttribute("aria-live", "polite");
+  document.body.appendChild(avisador);
+  var crearCopiar = function (texto, etiqueta, rotulo) {
+    rotulo = rotulo || "Copiar";
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "copiar";
+    b.innerHTML = '<span class="marca" aria-hidden="true"></span><span class="txt">' + rotulo + '</span>';
+    b.setAttribute("aria-label", "Copiar " + etiqueta);
+    b.addEventListener("click", function () {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(texto).then(function () {
+        b.classList.add("hecho");
+        b.querySelector(".txt").textContent = "Copiado";
+        avisador.textContent = etiqueta.charAt(0).toUpperCase() + etiqueta.slice(1) + " copiado";
+        clearTimeout(b._t);
+        b._t = setTimeout(function () { b.classList.remove("hecho"); b.querySelector(".txt").textContent = rotulo; }, 1800);
+      });
+    });
+    return b;
+  };
+  if (navigator.clipboard && window.isSecureContext) {
+    document.querySelectorAll('.canales a[href^="mailto:"], .canales a[href*="wa.me/"]').forEach(function (a) {
+      var correo = a.href.indexOf("mailto:") === 0;
+      a.after(crearCopiar(correo ? a.href.slice(7) : a.textContent.trim(), correo ? "correo" : "número"));
+    });
+    document.querySelectorAll(".nota-lectura").forEach(function (p) {
+      var t = p.textContent, i = t.indexOf("Para citarlo:");
+      if (i < 0) return;
+      var cita = document.createElement("span");
+      cita.className = "cita-copiable";
+      cita.appendChild(crearCopiar(t.slice(i + 13).trim(), "cita", "Copiar cita"));
+      p.appendChild(cita);
+    });
+  }
+
+  // Filtros: cuenta los elementos reales de la pagina para cada opcion.
+  document.querySelectorAll("[data-contar]").forEach(function (n) {
+    try { n.textContent = document.querySelectorAll(n.getAttribute("data-contar")).length; } catch (e) { n.textContent = ""; }
+  });
+
+  // Titulos de seccion: anota que estados contiene su lista, para que el filtro oculte las secciones vacias.
+  if (document.querySelector(".chip-filtro #fe-todos")) {
+    document.querySelectorAll("main h2 + .trabajos").forEach(function (ul) {
+      var t = [];
+      if (ul.querySelector('use[href="#s-prep"]')) t.push("prep");
+      if (ul.querySelector('use[href="#s-listo"], use[href="#s-final"]')) t.push("avance");
+      if (ul.querySelector('use[href="#s-publicado"]')) t.push("doi");
+      ul.previousElementSibling.setAttribute("data-tiene", t.join(" "));
+    });
+  }
+
   var reducir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var sel = "main h2, .cabeza-pagina, .lineas li, .trabajo, .grafico, .graf-indice li, .hitos li, .glosario div, .leyenda, .contacto, .galeria img, .perfil-largo, .herramientas span, .cifras div, .metodos li, .vitrina li, .agenda li";
   var els = document.querySelectorAll(sel);

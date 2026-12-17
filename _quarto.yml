@@ -15,10 +15,13 @@ project:
     - amazonia-doi/
     - insular-doi/
     - regiones-doi/
-    - presentaciones/
     - fonts/
     - movimiento.js
     - estilos.css
+    - interaccion.css
+    - iconos/
+    - muestras/
+    - LICENCIAS-ICONOS.txt
     - .nojekyll
     - googlefdfcd627e827fd92.html
 

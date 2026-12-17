@@ -1,0 +1,208 @@
+/* Interaccion. Patrones adaptados de la biblioteca abierta uiverse.io (licencia MIT),
+   reescritos con la paleta y la sobriedad del sitio. Todo es mejora progresiva:
+   sin soporte del navegador o con movimiento reducido, la pagina funciona igual. */
+
+/* 1. Barra de progreso de lectura (CSS con linea de tiempo de desplazamiento) */
+.progreso-lectura { display: none; }
+@supports (animation-timeline: scroll()) {
+  body:has(.visor-informe, .ficha, .nota-lectura) .progreso-lectura {
+    display: block; position: fixed; inset: 0 0 auto 0; height: 3px; z-index: 20;
+    background: var(--turquesa); transform-origin: 0 50%; transform: scaleX(0);
+    animation: avance-lectura linear both; animation-timeline: scroll(root);
+    pointer-events: none;
+  }
+}
+@keyframes avance-lectura { to { transform: scaleX(1); } }
+
+/* 2. Subrayado que se dibuja en el menu principal */
+.nav a { position: relative; border-bottom-color: transparent !important; }
+.nav a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border-radius: 2px;
+  background: var(--aqua); transform: scaleX(0); transform-origin: 100% 50%;
+  transition: transform 260ms var(--ease);
+}
+@media (hover: hover) { .nav a:hover::after { transform: scaleX(1); transform-origin: 0 50%; opacity: 0.55; } }
+.nav a[aria-current="page"]::after { transform: scaleX(1); background: var(--coral); opacity: 1; }
+
+/* 3. Tarjetas: indicador de "abrir" que se desliza al pasar el cursor */
+.lineas li:has(h3 a) { position: relative; }
+.trabajo::after, .lineas li:has(h3 a)::after {
+  content: ""; position: absolute; right: 1.4rem; top: 1.55rem; width: 0.5rem; height: 0.5rem;
+  border-top: 2px solid var(--aqua); border-right: 2px solid var(--aqua);
+  transform: translateX(-6px) rotate(45deg); opacity: 0; pointer-events: none;
+  transition: transform 240ms var(--ease), opacity 200ms var(--ease);
+}
+@media (hover: hover) {
+  .trabajo:hover::after, .lineas li:has(h3 a):hover::after { transform: translateX(0) rotate(45deg); opacity: 1; }
+}
+.trabajo:focus-within::after, .lineas li:has(h3 a):focus-within::after { transform: translateX(0) rotate(45deg); opacity: 1; }
+.trabajo h3, .lineas h3 { padding-right: 1.4rem; }
+
+/* 4. Boton copiar (correo, telefono, cita) con confirmacion */
+.copiar {
+  display: inline-flex; align-items: center; gap: 0.4rem; margin-left: 0.6rem; vertical-align: 0.1em;
+  min-height: 32px; padding: 0 0.7rem; border-radius: 999px; border: 1px solid var(--linea);
+  background: transparent; color: var(--aqua); font: 500 0.8rem/1 var(--sans); cursor: pointer;
+  transition: border-color 180ms var(--ease), background-color 180ms var(--ease), color 180ms var(--ease), transform 120ms var(--ease);
+}
+.copiar:hover { border-color: var(--aqua); background: rgba(151, 235, 219, 0.08); }
+.copiar:active { transform: scale(0.96); }
+.copiar:focus-visible { outline: 2px solid var(--aqua); outline-offset: 2px; }
+.copiar .marca { width: 0.75em; height: 0.75em; position: relative; flex: none; }
+.copiar .marca::before, .copiar .marca::after {
+  content: ""; position: absolute; border: 1.5px solid currentColor; border-radius: 2px; transition: opacity 160ms var(--ease), transform 220ms var(--ease);
+}
+.copiar .marca::before { inset: 0 0.18em 0.18em 0; }
+.copiar .marca::after { inset: 0.18em 0 0 0.18em; background: var(--superficie, #003049); }
+.copiar.hecho { color: var(--marino); background: var(--turquesa); border-color: var(--turquesa); }
+.copiar.hecho .marca::before { inset: 0.05em 0.1em 0.3em 0.15em; border-width: 0 0 2px 2px; border-radius: 0; transform: rotate(-45deg); }
+.copiar.hecho .marca::after { opacity: 0; transform: scale(0.6); }
+.cita-copiable { display: block; margin-top: 0.75rem; }
+.cita-copiable .copiar { margin-left: 0; }
+
+/* 5. Desplegables que se abren con altura animada */
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  details::details-content {
+    block-size: 0; overflow: clip;
+    transition: block-size 320ms var(--ease), content-visibility 320ms allow-discrete;
+  }
+  details[open]::details-content { block-size: auto; }
+}
+
+/* 6. Volver arriba: aparece al bajar, con linea de tiempo de desplazamiento */
+.arriba {
+  position: fixed; right: var(--margen); bottom: 1.25rem; z-index: 15;
+  display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px;
+  border-radius: 50%; border: 1px solid var(--linea); background: var(--superficie, #003049); color: var(--aqua);
+  text-decoration: none; box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.6);
+  opacity: 0; transform: translateY(12px); pointer-events: none;
+  transition: opacity 220ms var(--ease), transform 220ms var(--ease), border-color 180ms var(--ease);
+}
+.arriba::before { content: ""; width: 0.55rem; height: 0.55rem; border-top: 2px solid currentColor; border-left: 2px solid currentColor; transform: translateY(0.15rem) rotate(45deg); }
+.arriba.mostrar { opacity: 1; transform: none; pointer-events: auto; }
+.arriba:hover { border-color: var(--aqua); }
+.arriba:focus-visible { outline: 2px solid var(--aqua); outline-offset: 3px; }
+
+/* 7. Destino de un ancla: se marca un instante al llegar */
+:target { scroll-margin-top: 1.5rem; }
+.grafico:target, section:target > h2, h2:target, h3:target { animation: llegar 1400ms var(--ease); }
+@keyframes llegar { 0%, 35% { box-shadow: 0 0 0 2px var(--turquesa); } 100% { box-shadow: 0 0 0 2px transparent; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .nav a::after, .trabajo::after, .lineas li::after, .copiar, .copiar .marca::before, .copiar .marca::after, .arriba { transition: none; }
+  details::details-content { transition: none; }
+  .grafico:target, section:target > h2, h2:target, h3:target { animation: none; }
+  .progreso-lectura { display: none !important; }
+}
+@media print { .progreso-lectura, .arriba, .copiar { display: none !important; } }
+
+/* Ajuste del boton copiar dentro de las tarjetas de contacto */
+.canales .copiar { align-self: flex-start; margin: 0.25rem 0 0; }
+.canales .copiar span { font: inherit; letter-spacing: normal; text-transform: none; color: inherit; }
+@media (min-width: 761px) { body:has(.arriba) .pie { padding-right: 3.5rem; } }
+
+/* Contacto: tarjetas de canal con respuesta al cursor */
+.canales li { transition: border-color 200ms var(--ease), background-color 200ms var(--ease), transform 200ms var(--ease); }
+@media (hover: hover) { .canales li:hover { border-color: rgba(151, 235, 219, 0.45); background: rgba(151, 235, 219, 0.1); transform: translateY(-2px); } }
+
+/* Agenda: los temas se resaltan al pasar el cursor */
+.agenda > ul li { transition: padding-left 220ms var(--ease), color 200ms var(--ease); }
+.agenda > ul li::before { transition: transform 220ms var(--ease), background-color 200ms var(--ease); }
+@media (hover: hover) { .agenda > ul li:hover { padding-left: 1.8rem; color: var(--aqua); } .agenda > ul li:hover::before { transform: scale(1.4); background: var(--coral); } }
+
+/* Graficos destacados: la imagen se acerca levemente */
+.vitrina img { transition: transform 400ms var(--ease); }
+@media (hover: hover) { .vitrina a:hover img { transform: scale(1.03); } }
+
+/* Biblioteca: botones con respuesta al toque y portada que se levanta */
+.biblio-leer, .biblio-pdf, .visor-descarga { transition: background-color 180ms var(--ease), filter 180ms var(--ease), transform 120ms var(--ease); }
+.biblio-leer:active, .biblio-pdf:active, .visor-descarga:active { transform: scale(0.97); }
+.biblio-portada { overflow: visible; }
+.biblio-portada img { transition: transform 320ms var(--ease), box-shadow 320ms var(--ease); }
+@media (hover: hover) { .biblio-tarjeta:hover .biblio-portada img { transform: translateY(-4px) rotate(-1.5deg); box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45); } }
+
+/* Menos vacio: trabajos en dos columnas en las paginas de listado */
+.cabeza-pagina { padding-bottom: 1.25rem; }
+.cabeza-pagina ~ .trabajos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 27rem), 1fr)); gap: 0.9rem; }
+.cabeza-pagina ~ .trabajos .trabajo { display: flex; flex-direction: column; }
+.cabeza-pagina ~ .trabajos .trabajo .estado { align-self: flex-start; }
+.cabeza-pagina ~ .trabajos .trabajo > :last-child { margin-top: auto; }
+.cabeza-pagina ~ .trabajos .trabajo:only-child, .cabeza-pagina ~ .trabajos .trabajo:has(> p:not([class])) { grid-column: 1 / -1; }
+.trabajo { transition: transform 200ms var(--ease), border-color 200ms var(--ease), background-color 200ms var(--ease), opacity 300ms var(--ease); }
+@media (hover: hover) { .trabajo:hover { background: #04395a; } }
+
+/* Filtros solo con CSS (:has). Sin soporte, se ven todos los trabajos. */
+.chip-filtro { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin: 0 0 0.5rem; }
+.chip-filtro > span { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--aqua); margin-right: 0.35rem; }
+.chip-filtro input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.chip-filtro label { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 40px; padding: 0 0.95rem; border-radius: 999px; border: 1px solid var(--linea); color: var(--menta); font-size: 0.9rem; font-weight: 500; cursor: pointer; user-select: none;
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease), color 180ms var(--ease), transform 120ms var(--ease); }
+.chip-filtro label .n { font-variant-numeric: tabular-nums; color: var(--tinta-2); font-size: 0.85em; }
+.chip-filtro label:hover { border-color: var(--aqua); }
+.chip-filtro label:active { transform: scale(0.97); }
+.chip-filtro input:checked + label { background: var(--turquesa); border-color: var(--turquesa); color: var(--marino); font-weight: 600; }
+.chip-filtro input:checked + label .n { color: var(--marino); }
+.chip-filtro input:focus-visible + label { outline: 2px solid var(--aqua); outline-offset: 3px; }
+@starting-style { .trabajo, .biblio-item { opacity: 0; } }
+
+/* Investigacion: filtro por estado. Cada regla va sola: un selector no valido no anula a los demas. */
+main:has(#fe-prep:checked) .trabajo:not(:has(use[href="#s-prep"])) { display: none; }
+main:has(#fe-prep:checked) .trabajos:not(:has(use[href="#s-prep"])) { display: none; }
+main:has(#fe-prep:checked) h2[data-tiene]:not([data-tiene~="prep"]) { display: none; }
+main:has(#fe-avance:checked) .trabajo:not(:has(use[href="#s-listo"], use[href="#s-final"])) { display: none; }
+main:has(#fe-avance:checked) .trabajos:not(:has(use[href="#s-listo"], use[href="#s-final"])) { display: none; }
+main:has(#fe-avance:checked) h2[data-tiene]:not([data-tiene~="avance"]) { display: none; }
+main:has(#fe-doi:checked) .trabajo:not(:has(use[href="#s-publicado"])) { display: none; }
+main:has(#fe-doi:checked) .trabajos:not(:has(use[href="#s-publicado"])) { display: none; }
+main:has(#fe-doi:checked) h2[data-tiene]:not([data-tiene~="doi"]) { display: none; }
+
+/* Biblioteca: filtro por tipo de documento */
+main:has(#fb-trabajo:checked) .biblio:not([data-grupo="trabajo"]) { display: none; }
+main:has(#fb-trabajo:checked) .biblio-seccion:has(+ .biblio:not([data-grupo="trabajo"])) { display: none; }
+main:has(#fb-depto:checked) .biblio:not([data-grupo="depto"]) { display: none; }
+main:has(#fb-depto:checked) .biblio-seccion:has(+ .biblio:not([data-grupo="depto"])) { display: none; }
+main:has(#fb-region:checked) .biblio:not([data-grupo="region"]) { display: none; }
+main:has(#fb-region:checked) .biblio-seccion:has(+ .biblio:not([data-grupo="region"])) { display: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .canales li, .agenda > ul li, .agenda > ul li::before, .vitrina img,
+  .biblio-portada img, .biblio-leer, .biblio-pdf, .chip-filtro label, .trabajo { transition: none; }
+  @starting-style { .trabajo, .biblio-item { opacity: 1; } }
+}
+@supports not selector(:has(a)) { .chip-filtro { display: none; } }
+
+/* Iconos Lucide (ISC, ver LICENCIAS-ICONOS.txt). Solo donde ayudan a entender una accion o un canal.
+   Se pintan como mascara: toman el color del texto y son decorativos (el texto dice lo mismo). */
+.enlace-sutil::before, .canales li > span:first-child::before, .biblio-leer::before, .biblio-pdf::before,
+.visor-descarga::before, .biblio-doi::before, .copiar .marca, .arriba::before {
+  content: ""; display: inline-block; flex: none; width: 1.15em; height: 1.15em; background: currentColor;
+  -webkit-mask: var(--ico) center / contain no-repeat; mask: var(--ico) center / contain no-repeat;
+}
+.enlace-sutil[href*="linkedin"] { --ico: url("iconos/briefcase.svg"); }
+.enlace-sutil[href*="orcid"] { --ico: url("iconos/id-card.svg"); }
+.enlace-sutil[href*="github"] { --ico: url("iconos/git-branch.svg"); }
+@media (min-width: 761px) { .enlace-sutil { display: inline-flex; align-items: center; gap: 0.4em; } }
+
+.canales li > span:first-child { display: inline-flex; align-items: center; gap: 0.45em; }
+.canales li > span:first-child::before { width: 1.25em; height: 1.25em; }
+.canales li:has(a[href^="mailto:"]) { --ico: url("iconos/mail.svg"); }
+.canales li:has(a[href*="wa.me"]) { --ico: url("iconos/message-circle.svg"); }
+.canales li:has(a[href*="linkedin"]) { --ico: url("iconos/briefcase.svg"); }
+.canales li:has(a[href*="orcid"]) { --ico: url("iconos/id-card.svg"); }
+.canales li:has(a[href*="github"]) { --ico: url("iconos/git-branch.svg"); }
+
+.biblio-leer, .biblio-pdf, .visor-descarga { gap: 0.45em; }
+.biblio-leer { --ico: url("iconos/book-open.svg"); }
+.biblio-pdf, .visor-descarga { --ico: url("iconos/download.svg"); }
+.biblio-doi { display: flex; align-items: center; gap: 0.35em; --ico: url("iconos/link.svg"); }
+.biblio-doi::before { width: 1em; height: 1em; color: var(--aqua); }
+
+.copiar { --ico: url("iconos/copy.svg"); }
+.copiar.hecho { --ico: url("iconos/check.svg"); }
+.copiar .marca { width: 1.05em; height: 1.05em; position: static; }
+.copiar .marca::before, .copiar .marca::after { content: none; }
+
+.arriba { --ico: url("iconos/arrow-up.svg"); }
+.arriba::before { width: 1.2rem; height: 1.2rem; border: 0; transform: none; }
+.biblio-doi { flex-wrap: wrap; min-width: 0; } .biblio-doi a { overflow-wrap: anywhere; min-width: 0; }

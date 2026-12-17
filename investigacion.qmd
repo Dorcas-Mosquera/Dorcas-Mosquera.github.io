@@ -10,7 +10,14 @@ pagetitle: "Investigación. Dorcas Caicedo"
     <h1>Investigación</h1>
     <p class="columna">Todos mis trabajos, agrupados por línea de investigación. Cada uno muestra su estado editorial según la evidencia disponible; al final se explica qué significa cada estado. Los documentos con DOI se pueden leer completos en la <a href="biblioteca.html">Biblioteca</a>.</p>
   </div>
-  <h2>Economía pública y finanzas territoriales</h2>
+  <div class="chip-filtro" role="group" aria-label="Filtrar trabajos por estado">
+    <span>Filtrar</span>
+    <input type="radio" name="fe" id="fe-todos" checked><label for="fe-todos">Todos <span class="n" data-contar=".trabajo"></span></label>
+    <input type="radio" name="fe" id="fe-prep"><label for="fe-prep">En preparación <span class="n" data-contar='.trabajo:has(use[href="#s-prep"])'></span></label>
+    <input type="radio" name="fe" id="fe-avance"><label for="fe-avance">Listos y finalizados <span class="n" data-contar='.trabajo:has(use[href="#s-listo"], use[href="#s-final"])'></span></label>
+    <input type="radio" name="fe" id="fe-doi"><label for="fe-doi">Con DOI <span class="n" data-contar='.trabajo:has(use[href="#s-publicado"])'></span></label>
+  </div>
+  <h2 class="h-ico ico-publica">Economía pública y finanzas territoriales</h2>
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg>Listo para envío</p>
@@ -18,7 +25,7 @@ pagetitle: "Investigación. Dorcas Caicedo"
       <p class="autores">Dorcas Saray Caicedo Mosquera y Andrea Danitza Alfonso</p>
     </li>
   </ul>
-  <h2>Conflicto, construcción de paz y desarrollo territorial</h2>
+  <h2 class="h-ico ico-paz">Conflicto, construcción de paz y desarrollo territorial</h2>
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
@@ -46,7 +53,7 @@ pagetitle: "Investigación. Dorcas Caicedo"
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
   </ul>
-  <h2>Recursos naturales y sustentabilidad</h2>
+  <h2 class="h-ico ico-recursos">Recursos naturales y sustentabilidad</h2>
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg>Investigación finalizada</p>
@@ -61,7 +68,7 @@ pagetitle: "Investigación. Dorcas Caicedo"
       <p class="autores">Adriana Patricia Gaitán Mosquera y Dorcas Saray Caicedo Mosquera</p>
     </li>
   </ul>
-  <h2>Métodos cuantitativos</h2>
+  <h2 class="h-ico ico-metodos">Métodos cuantitativos</h2>
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
@@ -70,7 +77,7 @@ pagetitle: "Investigación. Dorcas Caicedo"
     </li>
   </ul>
 
-  <h2>Informes técnicos</h2>
+  <h2 class="h-ico ico-informes">Informes técnicos</h2>
   <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
