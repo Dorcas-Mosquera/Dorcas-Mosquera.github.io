@@ -14,7 +14,7 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
       <p class="bajada">Además de investigar, elaboro informes técnicos, económicos y de coyuntura, análisis de datos y documentos para instituciones y organizaciones.</p>
       <p class="enlaces"><a href="investigacion.html">Ver investigación</a><a href="graficos.html">Ver gráficos</a><a href="cv.html">CV</a><a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></p>
     </div>
-    <figure class="retrato retrato-acento"><img src="img/retrato.webp" width="900" height="900" alt="Retrato de Dorcas Caicedo"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
+    <figure class="retrato retrato-acento"><img src="img/retrato.webp?v=2" width="900" height="900" alt="Retrato de Dorcas Caicedo"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
   </section>
 
   <section class="agenda">
