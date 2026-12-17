@@ -34,10 +34,22 @@ pagetitle: "Servicios: UNIVERSA. Dorcas Caicedo"
               <div class="ejemplo muestras-propias"><span>Muestras propias</span>
         <ul class="muestras-docs">
           <li class="muestra-doc">
-            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 9 páginas</span>
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 10 páginas</span>
             <h4>Estadística descriptiva con datos reales</h4>
             <p>Guía didáctica de medidas de tendencia central, dispersión y posición, con un ejercicio resuelto paso a paso sobre la inflación mensual de Colombia en 2025 (IPC del DANE) y un ejercicio de práctica.</p></div>
             <a class="muestra-ver" href="muestras/estadistica-descriptiva.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. Guía resuelta de repaso. 2026. 20 páginas</span>
+            <h4>Repaso del corte I, macroeconomía I</h4>
+            <p>Enunciado y solución de siete puntos: estructuras de mercado, calificación de la deuda soberana de Colombia, conceptos del Banco de la República, PIB según el DANE, demanda de dinero, trampa de liquidez y curvas IS-LM.</p></div>
+            <a class="muestra-ver" href="muestras/taller-macroeconomia-repaso-corte-1.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. Guía resuelta de repaso. 2026. 29 páginas</span>
+            <h4>Macroeconomía 2</h4>
+            <p>Enunciado y solución con datos de Colombia de 2017 a 2022 sobre variables estructurales, mercado laboral, sector externo y políticas fiscal y monetaria, y cinco escenarios de política con Mundell-Fleming, curva de Phillips y ley de Okun.</p></div>
+            <a class="muestra-ver" href="muestras/taller-macroeconomia-2.pdf" target="_blank" rel="noopener">Ver PDF</a>
           </li>
         </ul></div>
       </section>
@@ -48,7 +60,7 @@ pagetitle: "Servicios: UNIVERSA. Dorcas Caicedo"
               <div class="ejemplo muestras-propias"><span>Muestras propias</span>
         <ul class="muestras-docs">
           <li class="muestra-doc">
-            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 7 páginas</span>
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 8 páginas</span>
             <h4>Educación media en el Meta: brechas de cobertura, permanencia y calidad entre municipios</h4>
             <p>Esquema de proyecto de investigación sobre las brechas en educación media entre los 29 municipios del Meta, 2005-2024: problema, preguntas, hipótesis, metodología, fuentes de TerriData y cronograma.</p></div>
             <a class="muestra-ver" href="muestras/educacion-media-meta.pdf" target="_blank" rel="noopener">Ver PDF</a>
@@ -76,13 +88,13 @@ pagetitle: "Servicios: UNIVERSA. Dorcas Caicedo"
               <div class="ejemplo muestras-propias"><span>Muestras propias</span>
         <ul class="muestras-docs">
           <li class="muestra-doc">
-            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 7 páginas</span>
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 8 páginas</span>
             <h4>Economía y bienestar del Meta, 2005 a 2025</h4>
             <p>Informe ejecutivo sobre PIB real, estructura productiva, pobreza, informalidad y desigualdad del Meta, con conclusiones y recomendaciones. Datos del DANE y TerriData (DNP).</p></div>
             <a class="muestra-ver" href="muestras/economia-bienestar-meta.pdf" target="_blank" rel="noopener">Ver PDF</a>
           </li>
           <li class="muestra-doc">
-            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 15 páginas</span>
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 16 páginas</span>
             <h4>Análisis económico y financiero de Bavaria, 2023 y 2024</h4>
             <p>Informe empresarial sobre posición, rentabilidad, descomposición DuPont, endeudamiento y escenarios, frente al resto de la manufactura.</p><p class="muestra-nota">Ejercicio propio con datos públicos de la Superintendencia de Sociedades y el DANE; no fue encargado por Bavaria ni realizado para esa empresa.</p></div>
             <a class="muestra-ver" href="muestras/analisis-financiero-bavaria.pdf" target="_blank" rel="noopener">Ver PDF</a>
@@ -93,6 +105,15 @@ pagetitle: "Servicios: UNIVERSA. Dorcas Caicedo"
         <h3>Análisis de datos y estadística</h3>
         <p>Limpieza y depuración de bases de datos, estadística descriptiva e inferencial, análisis exploratorio, modelos econométricos y estadísticos, construcción de indicadores, análisis de información territorial, visualización de datos, tableros y reportes cuantitativos.</p>
         <p class="ejemplo"><span>Ejemplo</span>Procesamiento de una base de datos, elaboración de tablas y gráficos, interpretación de resultados y construcción de un informe analítico.</p>
+              <div class="ejemplo muestras-propias"><span>Muestras propias</span>
+        <ul class="muestras-docs">
+          <li class="muestra-doc">
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 10 páginas</span>
+            <h4>Ingresos y regalías de los municipios del Meta, 2003 a 2024</h4>
+            <p>Reporte cuantitativo con depuración de la base, evolución de ingresos y regalías, concentración territorial en mapas y comparación entre municipios PDET y no PDET.</p></div>
+            <a class="muestra-ver" href="muestras/ingresos-regalias-meta.pdf" target="_blank" rel="noopener">Ver PDF</a>
+          </li>
+        </ul></div>
             </section>
       <section class="sel-panel p6" aria-label="Redacción, edición y presentación de documentos">
         <h3>Redacción, edición y presentación de documentos</h3>
@@ -100,7 +121,7 @@ pagetitle: "Servicios: UNIVERSA. Dorcas Caicedo"
               <div class="ejemplo muestras-propias"><span>Muestras propias</span>
         <ul class="muestras-docs">
           <li class="muestra-doc">
-            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 9 páginas</span>
+            <div class="muestra-texto"><span class="muestra-etq">Muestra propia. 2026. 10 páginas</span>
             <h4>Redacción y edición de un texto corto</h4>
             <p>Versión original y versión corregida de un párrafo, cuadro de correcciones, criterios de edición con normas APA 7, lista de control y ejercicio.</p></div>
             <a class="muestra-ver" href="muestras/redaccion-edicion-texto.pdf" target="_blank" rel="noopener">Ver PDF</a>
