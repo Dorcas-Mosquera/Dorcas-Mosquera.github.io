@@ -38,7 +38,7 @@ pagetitle: "Biblioteca. Dorcas Caicedo"
     <li class="biblio-item">
       <div class="biblio-acciones"><a class="biblio-leer" href="informe-meta.html">Leer documento</a><a class="biblio-pdf" href="https://zenodo.org/records/25137478/files/Coyuntura%20economica%20del%20Meta%202023-2026%20Caicedo%20v1.pdf?download=1">Descargar PDF</a></div>
       <div class="biblio-tarjeta">
-      <a class="biblio-portada" href="informe-meta.html" tabindex="-1" aria-hidden="true"><img src="img/portada-informe-meta.webp" width="520" height="673" alt="" loading="lazy"></a>
+      <a class="biblio-portada" href="informe-meta.html" tabindex="-1" aria-hidden="true"><img src="img/portada-informe-meta.webp" width="520" height="693" alt="" loading="lazy"></a>
       <div class="biblio-cuerpo">
         <p class="biblio-tipo">Informe técnico. 113 páginas</p>
         <h3><a href="informe-meta.html">Coyuntura económica del Meta 2023-2026</a></h3>
