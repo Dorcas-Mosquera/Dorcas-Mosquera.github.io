@@ -45,7 +45,7 @@ pagetitle: "Datos y código. Dorcas Caicedo"
     <li class="repo">
       <p class="repo-lenguaje">CSV, PNG</p>
       <h3><a href="https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026">Coyuntura económica del Meta 2023-2026: tablas y figuras</a></h3>
-      <p>Tablas procesadas y figuras del informe del Meta, para consultar las cifras de cada gráfico y reutilizarlas citando la fuente.</p>
+      <p>Contiene las tablas procesadas y las figuras del informe del Meta, de modo que las cifras de cada gráfico pueden consultarse y reutilizarse siempre que se cite la fuente.</p>
       <p class="repo-enlaces"><a href="https://github.com/Dorcas-Mosquera/coyuntura-meta-2023-2026">Ver en GitHub</a>. <a href="informe-meta.html">Leer el informe</a></p>
     </li>
   </ul>

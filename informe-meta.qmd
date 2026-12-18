@@ -1,6 +1,6 @@
 ---
 title: "Informe de coyuntura económica del Meta 2023-2026"
-description: "Informe de coyuntura económica del Meta 2023-2026 de Dorcas Caicedo: PIB, inflación, comercio exterior, finanzas públicas, mercado laboral, pobreza, educación, salud, seguridad, género y conflicto armado en el departamento del Meta."
+description: "Informe de coyuntura económica del Meta 2023-2026, elaborado por Dorcas Caicedo, que analiza el PIB, la inflación, el comercio exterior, las finanzas públicas, el mercado laboral, la pobreza, la educación, la salud y la seguridad del departamento, así como las brechas de género y el conflicto armado."
 pagetitle: "Informe de coyuntura económica del Meta 2023-2026. Dorcas Caicedo"
 format:
   html:
@@ -26,7 +26,7 @@ format:
   <div class="cabeza-pagina">
     <p class="antetitulo">Informe técnico publicado</p>
     <h1>Informe de coyuntura económica del Meta 2023-2026</h1>
-    <p class="columna">Principales indicadores económicos, sociales, de género y de conflicto armado del departamento del Meta. Actualiza el diagnóstico de coyuntura que la Gobernación del Meta publicó en 2023, conserva su estructura para que las cifras sean comparables y suma cuatro capítulos nuevos: turismo y tejido empresarial, seguridad y convivencia, brechas de género y conflicto armado.</p>
+    <p class="columna">Este informe reúne los principales indicadores económicos, sociales, de género y de conflicto armado del departamento del Meta y, de esta manera, actualiza el diagnóstico de coyuntura que la Gobernación del Meta publicó en 2023. Con el fin de que las cifras sigan siendo comparables con ese documento, conserva su estructura original, aunque además incorpora cuatro capítulos nuevos dedicados al turismo y el tejido empresarial, la seguridad y la convivencia, las brechas de género y el conflicto armado.</p>
   </div>
   <div class="informe-datos">
     <dl>
@@ -37,7 +37,7 @@ format:
       <div><dt>Repositorio</dt><dd><a href="https://zenodo.org/records/25137478">Zenodo</a>, versión 1.0, 12 de diciembre de 2026</dd></div>
       <div><dt>Fuentes</dt><dd>DANE, DNP (TerriData), MinCIT, Banco de la República, ANH, Policía Nacional y UARIV, entre otras</dd></div>
     </dl>
-    <p class="nota-lectura">El informe se puede leer completo en esta página o descargar en PDF desde Zenodo. Para citarlo: Caicedo Mosquera, D. S. (2026). <em>Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</em> (Versión 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25137478">https://doi.org/10.5281/zenodo.25137478</a></p>
+    <p class="nota-lectura">El informe puede leerse completo en esta página o, si se prefiere, descargarse en PDF desde Zenodo, y para citarlo se sugiere la siguiente referencia: Caicedo Mosquera, D. S. (2026). <em>Coyuntura económica del Meta 2023-2026: enfoque de género y conflicto armado</em> (Versión 1.0). Zenodo. <a href="https://doi.org/10.5281/zenodo.25137478">https://doi.org/10.5281/zenodo.25137478</a></p>
   </div>
   <div class="visor-informe" data-total="113">
     <div class="visor-barra" role="toolbar" aria-label="Navegación del informe">
