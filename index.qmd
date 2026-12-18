@@ -17,6 +17,14 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
     <figure class="retrato retrato-acento"><img src="img/retrato.webp?v=2" width="900" height="900" alt="Retrato de Dorcas Caicedo"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
   </section>
 
+  <h2>Documentos para leer</h2>
+  <ul class="estante">
+    <li><a href="biblioteca.html"><img src="img/portada-herencia.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Documento de trabajo</span><span class="estante-titulo">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-informe-meta.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe departamental</span><span class="estante-titulo">Coyuntura económica del Meta 2023-2026</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-regiones.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe regional</span><span class="estante-titulo">Coyuntura económica de las regiones de Colombia 2023-2026</span></span></a></li>
+  </ul>
+  <p><a class="enlace-mas" href="biblioteca.html">Ver los 12 documentos en la Biblioteca</a></p>
+
   <section class="agenda">
     <div>
       <h2>Una agenda con hilo conductor</h2>
@@ -39,23 +47,6 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
       <li>Relaciones espaciales entre territorios</li>
     </ul>
   </section>
-
-  <h2>Cómo investigo</h2>
-  <ul class="metodos">
-    <li><h3>Econometría espacial</h3><p>Índices de Moran, mapas LISA y agrupamientos bivariados para ver cómo se concentran los fenómenos en el territorio.</p></li>
-    <li><h3>Evaluación de impacto</h3><p>Estudios de eventos, diferencias en diferencias con tratamiento continuo y el estimador doblemente robusto de Callaway y Sant'Anna.</p></li>
-    <li><h3>Regímenes y redes</h3><p>Modelos de cambio de régimen, redes de sincronización y detección de comunidades para seguir la dinámica de la coca municipal.</p></li>
-    <li><h3>Análisis de políticas públicas</h3><p>Evalúo si las reformas y los programas públicos, como las regalías o los PDET, producen resultados observables en los datos.</p></li>
-    <li><h3>Índices y simulación</h3><p>Índices compuestos de vulnerabilidad con pruebas de robustez de Monte Carlo y escenarios de producción a 2035.</p></li>
-  </ul>
-
-  <h2>Documentos para leer</h2>
-  <ul class="estante">
-    <li><a href="biblioteca.html"><img src="img/portada-herencia.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Documento de trabajo</span><span class="estante-titulo">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</span></span></a></li>
-    <li><a href="biblioteca.html"><img src="img/portada-informe-meta.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe departamental</span><span class="estante-titulo">Coyuntura económica del Meta 2023-2026</span></span></a></li>
-    <li><a href="biblioteca.html"><img src="img/portada-regiones.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe regional</span><span class="estante-titulo">Coyuntura económica de las regiones de Colombia 2023-2026</span></span></a></li>
-  </ul>
-  <p><a class="enlace-mas" href="biblioteca.html">Ver los 12 documentos en la Biblioteca</a></p>
 
   <h2>Gráficos destacados</h2>
   <ul class="vitrina">
