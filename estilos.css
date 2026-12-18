@@ -742,3 +742,15 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .muestra-doc h4 { color: var(--tinta); }
 .muestra-ver { color: var(--aqua); }
 .boton-solicitud.secundario { color: var(--aqua); }
+
+/* Inicio: documentos destacados que llevan a la Biblioteca */
+.estante { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.estante a { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: 1rem; align-items: center; height: 100%; padding: 0.9rem; box-sizing: border-box; background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radio); color: var(--blanco); text-decoration: none; transition: transform 200ms var(--ease), border-color 200ms var(--ease); }
+.estante img { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35); }
+.estante-texto { display: flex; flex-direction: column; gap: 0.4rem; min-width: 0; }
+.estante-tipo { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--aqua); }
+.estante-titulo { font: 500 1.05rem/1.3 var(--serif); }
+@media (hover: hover) { .estante a:hover { transform: translateY(-3px); border-color: rgba(151, 235, 219, 0.45); } }
+.estante a:active { transform: scale(0.98); }
+@media (max-width: 980px) { .estante { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .estante a { transition: none; } .estante a:hover, .estante a:active { transform: none; } }

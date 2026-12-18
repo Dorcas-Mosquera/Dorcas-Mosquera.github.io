@@ -49,6 +49,14 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
     <li><h3>Índices y simulación</h3><p>Índices compuestos de vulnerabilidad con pruebas de robustez de Monte Carlo y escenarios de producción a 2035.</p></li>
   </ul>
 
+  <h2>Documentos para leer</h2>
+  <ul class="estante">
+    <li><a href="biblioteca.html"><img src="img/portada-herencia.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Documento de trabajo</span><span class="estante-titulo">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-informe-meta.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe departamental</span><span class="estante-titulo">Coyuntura económica del Meta 2023-2026</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-regiones.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe regional</span><span class="estante-titulo">Coyuntura económica de las regiones de Colombia 2023-2026</span></span></a></li>
+  </ul>
+  <p><a class="enlace-mas" href="biblioteca.html">Ver los 12 documentos en la Biblioteca</a></p>
+
   <h2>Gráficos destacados</h2>
   <ul class="vitrina">
     <li><a href="graficos.html#vulnerabilidad"><img src="img/g-vulnerabilidad.webp" width="1120" height="1400" alt="" loading="lazy"><span>¿Qué municipios son más vulnerables a la caída de las regalías?</span></a></li>
