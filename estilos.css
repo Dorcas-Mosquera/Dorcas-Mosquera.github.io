@@ -754,3 +754,7 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .estante a:active { transform: scale(0.98); }
 @media (max-width: 980px) { .estante { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .estante a { transition: none; } .estante a:hover, .estante a:active { transform: none; } }
+
+/* Inicio: foto de la ponencia como foto principal; Contacto sin foto */
+.retrato img.foto-ponencia { object-position: 55% 40%; }
+.contacto-amplio.contacto-sin-foto { grid-template-columns: minmax(0, 1fr); }

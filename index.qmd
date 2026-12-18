@@ -14,7 +14,7 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
       <p class="bajada">Además de investigar, elaboro informes técnicos, económicos y de coyuntura, análisis de datos y documentos para instituciones y organizaciones.</p>
       <p class="enlaces"><a href="investigacion.html">Ver investigación</a><a href="graficos.html">Ver gráficos</a><a href="cv.html">CV</a><a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></p>
     </div>
-    <figure class="retrato retrato-acento"><img src="img/retrato.webp?v=2" width="900" height="900" alt="Retrato de Dorcas Caicedo"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
+    <figure class="retrato retrato-acento"><img class="foto-ponencia" src="img/ponencia.webp" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
   </section>
 
   <h2>Documentos para leer</h2>
@@ -101,7 +101,7 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
   <p style="margin-top:1.25rem"><a class="enlace-mas" href="investigacion.html">Ver los nueve trabajos</a></p>
 
   <h2 id="contacto">Contacto</h2>
-  <section class="contacto contacto-amplio">
+  <section class="contacto contacto-amplio contacto-sin-foto">
     <div class="contacto-texto">
       <p class="contacto-titulo">Conversemos sobre investigación</p>
       <p>Estoy abierta a colaborar en proyectos de investigación, evaluaciones de políticas públicas y análisis de datos territoriales, así como a participar en seminarios, congresos y redes académicas.</p>
@@ -119,7 +119,6 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
         <li><span>GitHub</span><a href="https://github.com/Dorcas-Mosquera">Dorcas-Mosquera</a></li>
       </ul>
     </div>
-    <img src="img/ponencia.webp" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia" loading="lazy">
   </section>
 </main>
 ```
