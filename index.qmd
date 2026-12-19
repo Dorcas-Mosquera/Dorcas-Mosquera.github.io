@@ -12,7 +12,7 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
       <h1 class="perfil">Investigo cómo el Estado, las instituciones y los recursos públicos moldean el desarrollo económico de los territorios colombianos.</h1>
       <p class="bajada">Trabajo en economía aplicada, análisis de políticas públicas y métodos cuantitativos, de modo que construyo bases de datos municipales, indicadores y modelos de panel, y uso la econometría espacial y la evaluación de impacto para pasar de describir los problemas a identificar sus mecanismos.</p>
       <p class="bajada">Además de investigar, elaboro informes técnicos, económicos y de coyuntura, análisis de datos y documentos para instituciones y organizaciones.</p>
-      <p class="enlaces"><a href="investigacion.html">Ver investigación</a><a href="graficos.html">Ver gráficos</a><a href="cv.html">CV</a><a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></p>
+      <p class="enlaces"><a href="investigacion.html">Ver investigación</a><a href="graficos.html">Ver gráficos</a><a href="observatorio.html">Observatorio económico</a><a href="cv.html">CV</a><a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></p>
     </div>
     <figure class="retrato retrato-acento"><img class="foto-ponencia" src="img/ponencia.webp" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
   </section>

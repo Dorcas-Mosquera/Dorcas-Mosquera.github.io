@@ -772,3 +772,19 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 .obs-franja p { margin: 0; color: var(--tinta-2); }
 .obs-franja .enlaces { flex: none; }
 @media (max-width: 760px) { .obs-franja { grid-template-columns: 1fr; } .obs-visor { height: 80vh; } }
+
+/* Inicio, Contacto: bloque compacto y canales en una sola linea.
+   Cada canal muestra su icono y el dato; el nombre del canal queda para lectores de pantalla
+   (texto presente, tamano 0) y el boton Copiar se reduce a su icono (tiene aria-label). */
+.contacto-amplio.contacto-sin-foto { padding: 1.4rem 1.6rem; gap: 0.9rem; margin-bottom: 2.5rem; }
+.contacto-sin-foto .contacto-titulo { margin-bottom: 0.4rem; }
+.contacto-sin-foto .contacto-texto > p { margin-top: 0; margin-bottom: 0.8rem; }
+.contacto-sin-foto .temas-contacto { margin: 0 0 0.9rem; }
+.contacto-sin-foto .canales { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.contacto-sin-foto .canales li, .contacto-sin-foto .canales li:first-child { grid-column: auto; flex: 0 1 auto; flex-direction: row; align-items: center; gap: 0.35rem; padding: 0.3rem 0.6rem; border-radius: 999px; }
+.contacto-sin-foto .canales li > span:first-child { font-size: 0; letter-spacing: 0; gap: 0; color: var(--aqua); }
+.contacto-sin-foto .canales li > span:first-child::before { width: 1rem; height: 1rem; }
+.contacto-sin-foto .canales a { font-size: 0.82rem; white-space: nowrap; }
+.contacto-sin-foto .canales .copiar { align-self: center; margin: 0; min-height: 24px; min-width: 24px; padding: 0 0.3rem; justify-content: center; }
+.contacto-sin-foto .canales .copiar .txt { display: none; }
+@media (max-width: 700px) { .contacto-amplio.contacto-sin-foto { padding: 1.1rem; } }
