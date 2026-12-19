@@ -758,3 +758,17 @@ header.plancha .nav ul { gap: 0 1.9rem; }
 /* Inicio: foto de la ponencia como foto principal; Contacto sin foto */
 .retrato img.foto-ponencia { object-position: 55% 40%; }
 .contacto-amplio.contacto-sin-foto { grid-template-columns: minmax(0, 1fr); }
+
+/* Observatorio economico: visor incrustado y franja del inicio */
+.obs-acciones { margin: 1.25rem 0 1.5rem; }
+.obs-acciones .obs-cargar { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1rem; border-radius: 999px; border: 1px solid var(--turquesa); background: var(--turquesa); color: var(--marino); font: 600 0.95rem var(--sans); cursor: pointer; transition: background-color 180ms var(--ease), transform 120ms var(--ease); }
+.obs-acciones .obs-cargar:hover { background: var(--aqua); border-color: var(--aqua); }
+.obs-acciones .obs-cargar:active { transform: scale(0.97); }
+.obs-acciones .obs-cargar:focus-visible { outline: 2px solid var(--aqua); outline-offset: 3px; }
+.obs-visor { margin: 0 0 2.5rem; border: 1px solid var(--linea); border-radius: var(--radio); overflow: hidden; background: #0b4766; height: min(85vh, 920px); min-height: 28rem; }
+.obs-visor[hidden] { display: none; }
+.obs-visor iframe { display: block; width: 100%; height: 100%; border: 0; }
+.obs-franja { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 1.5rem; align-items: center; margin: 0 0 1.25rem; padding: 1.4rem 1.5rem; background: var(--superficie); border: 1px solid var(--linea); border-radius: var(--radio); }
+.obs-franja p { margin: 0; color: var(--tinta-2); }
+.obs-franja .enlaces { flex: none; }
+@media (max-width: 760px) { .obs-franja { grid-template-columns: 1fr; } .obs-visor { height: 80vh; } }

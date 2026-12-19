@@ -1,0 +1,63 @@
+---
+title: "Observatorio Económico Territorial de Colombia"
+description: "Plataforma de datos y análisis de Dorcas Caicedo con indicadores económicos y sociales del país, los departamentos y los municipios de Colombia: mapas, comparaciones, series de tiempo, fichas territoriales y descarga de bases."
+pagetitle: "Observatorio Económico Territorial de Colombia. Dorcas Caicedo"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <p class="antetitulo">Plataforma de datos y análisis</p>
+    <h1>Observatorio Económico Territorial de Colombia</h1>
+    <p class="columna">El observatorio reúne en un solo lugar indicadores económicos, sociales, fiscales y de conflicto del país, los departamentos y los municipios de Colombia y de esta manera permite consultar un territorio, compararlo con otros, seguir su evolución en el tiempo y descargar las bases que se necesiten para un trabajo de investigación. Cada indicador conserva su fuente y su periodo, y los territorios sin dato no se imputan ni se muestran con ceros.</p>
+  </div>
+
+  <div class="informe-datos">
+    <dl>
+      <div><dt>Autoría y diseño</dt><dd>Dorcas Saray Caicedo Mosquera, economista</dd></div>
+      <div><dt>Alcance</dt><dd>País, departamentos y municipios</dd></div>
+      <div><dt>Contenido</dt><dd>1.899 indicadores de 17 fuentes</dd></div>
+      <div><dt>Actualización</dt><dd>Diciembre de 2026</dd></div>
+      <div><dt>Derechos</dt><dd>Todos los derechos reservados</dd></div>
+    </dl>
+  </div>
+
+  <h2 id="abrir">Abrir el observatorio</h2>
+  <p class="columna">El observatorio funciona en esta página sin instalar nada. Para una mejor lectura de los mapas y de las tablas se recomienda abrirlo en una pestaña aparte.</p>
+  <p class="enlaces obs-acciones">
+    <button type="button" class="obs-cargar" id="obs-cargar" aria-controls="obs-visor">Abrir aquí</button>
+    <a href="observatorio-app/index.html">Abrir en una pestaña nueva</a>
+  </p>
+  <div class="obs-visor" id="obs-visor" hidden>
+    <iframe id="obs-marco" title="Observatorio Económico Territorial de Colombia" data-src="observatorio-app/index.html" loading="lazy"></iframe>
+  </div>
+  <noscript><p class="nota-lectura">Esta página necesita JavaScript para mostrar el observatorio. También puede abrirse directamente desde <a href="observatorio-app/index.html">este enlace</a>.</p></noscript>
+
+  <h2>Qué permite hacer</h2>
+  <ul class="lineas">
+    <li><h3>Explorar y comparar</h3><p>Mapas por departamento y por municipio, comparación de varios territorios a la vez y paneles de inversión pública y de indicadores sociales.</p></li>
+    <li><h3>Analizar en el tiempo</h3><p>Series de tiempo, índices compuestos con su metodología y un laboratorio para practicar el análisis con datos reales.</p></li>
+    <li><h3>Consultar un territorio</h3><p>Fichas territoriales con todos los indicadores disponibles y un asistente que indica en qué base está lo que se busca y cómo verlo.</p></li>
+    <li><h3>Descargar para investigar</h3><p>Catálogo de bases con fuente y cobertura, panel de descarga con varios indicadores a la vez y exportación en formatos abiertos.</p></li>
+  </ul>
+
+  <h2>Fuentes y uso de los datos</h2>
+  <p class="columna">Los datos pertenecen a las entidades que los producen y se reproducen en esta plataforma con fines educativos y de investigación y con su fuente citada: el panel municipal del CEDE de la Universidad de los Andes, el DANE (valor agregado municipal, PIB y pobreza departamentales, IPC y Censo 2018), el DNP (TerriData, operaciones efectivas de caja con regalías e índice municipal de riesgo de desastres), la Fiscalía General de la Nación (feminicidio), el Ministerio de Agricultura (Evaluaciones Agropecuarias Municipales), el ICA (censo pecuario), la UPRA (frontera agrícola), el Ministerio de Educación Nacional (educación básica) y la ANH (producción de crudo y gas).</p>
+  <p class="columna">Cada indicador del catálogo señala su fuente y su periodo, y quien utilice las bases fuera del curso debe consultar las condiciones de uso de cada entidad. La plataforma, su diseño y sus indicadores propios se encuentran protegidos por derechos de autor, y para citarla se sugiere la siguiente referencia.</p>
+  <p class="nota-lectura">Caicedo Mosquera, D. S. (2026). <em>Observatorio Económico Territorial de Colombia</em> [Plataforma de datos y análisis]. Universidad de los Llanos. https://dorcas-mosquera.github.io/observatorio.html</p>
+</main>
+<script>
+(function () {
+  var boton = document.getElementById("obs-cargar");
+  var visor = document.getElementById("obs-visor");
+  var marco = document.getElementById("obs-marco");
+  if (!boton || !visor || !marco) return;
+  boton.addEventListener("click", function () {
+    if (!marco.getAttribute("src")) marco.setAttribute("src", marco.getAttribute("data-src"));
+    visor.hidden = false;
+    boton.hidden = true;
+    visor.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+})();
+</script>
+```

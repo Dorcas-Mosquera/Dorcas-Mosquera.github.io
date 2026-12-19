@@ -3,6 +3,7 @@ project:
   output-dir: _site
   resources:
     - img/
+    - observatorio-app/
     - informe-meta/
     - herencia-doi/
     - casanare-doi/

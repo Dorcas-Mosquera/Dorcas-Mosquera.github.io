@@ -56,6 +56,12 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
   </ul>
   <p><a class="enlace-mas" href="graficos.html">Ver los 25 gráficos</a></p>
 
+  <h2>Observatorio económico</h2>
+  <div class="obs-franja">
+    <p>Plataforma de datos con 1.899 indicadores económicos y sociales del país, los departamentos y los municipios de Colombia, con mapas, comparaciones, series de tiempo, fichas territoriales y descarga de bases.</p>
+    <p class="enlaces"><a href="observatorio.html">Abrir el observatorio</a></p>
+  </div>
+
   <h2 id="lineas">Líneas de investigación</h2>
   <ul class="lineas">
     <li><h3><a href="investigacion.html">Economía pública y finanzas territoriales</a></h3><p>Regalías, recaudo propio y vulnerabilidad fiscal de los municipios frente a la transición energética.</p></li>

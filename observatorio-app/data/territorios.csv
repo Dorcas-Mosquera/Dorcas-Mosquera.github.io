@@ -1,0 +1,1159 @@
+cod_territorio,nombre,nivel,cod_depto,depto,es_pdet,es_zomac
+00,Colombia,pais,00,Colombia,0,0
+05,Antioquia,depto,05,Antioquia,0,0
+05001,Medellín,mpio,05,Antioquia,0,0
+05002,Abejorral,mpio,05,Antioquia,0,1
+05004,Abriaquí,mpio,05,Antioquia,0,1
+05021,Alejandría,mpio,05,Antioquia,0,1
+05030,Amagá,mpio,05,Antioquia,0,0
+05031,Amalfi,mpio,05,Antioquia,1,1
+05034,Andes,mpio,05,Antioquia,0,0
+05036,Angelópolis,mpio,05,Antioquia,0,0
+05038,Angostura,mpio,05,Antioquia,0,1
+05040,Anorí,mpio,05,Antioquia,1,1
+05042,Santa Fe De Antioquia,mpio,05,Antioquia,0,1
+05044,Anzá,mpio,05,Antioquia,0,0
+05045,Apartadó,mpio,05,Antioquia,1,1
+05051,Arboletes,mpio,05,Antioquia,0,0
+05055,Argelia,mpio,05,Antioquia,0,1
+05059,Armenia,mpio,05,Antioquia,0,0
+05079,Barbosa,mpio,05,Antioquia,0,0
+05086,Belmira,mpio,05,Antioquia,0,0
+05088,Bello,mpio,05,Antioquia,0,0
+05091,Betania,mpio,05,Antioquia,0,0
+05093,Betulia,mpio,05,Antioquia,0,0
+05101,Ciudad Bolívar,mpio,05,Antioquia,0,0
+05107,Briceño,mpio,05,Antioquia,1,1
+05113,Buriticá,mpio,05,Antioquia,0,0
+05120,Cáceres,mpio,05,Antioquia,1,1
+05125,Caicedo,mpio,05,Antioquia,0,1
+05129,Caldas,mpio,05,Antioquia,0,0
+05134,Campamento,mpio,05,Antioquia,0,1
+05138,Cañasgordas,mpio,05,Antioquia,0,0
+05142,Caracolí,mpio,05,Antioquia,0,0
+05145,Caramanta,mpio,05,Antioquia,0,0
+05147,Carepa,mpio,05,Antioquia,1,1
+05148,Carmen De Viboral,mpio,05,Antioquia,0,0
+05150,Carolina,mpio,05,Antioquia,0,0
+05154,Caucasia,mpio,05,Antioquia,1,1
+05172,Chigorodó,mpio,05,Antioquia,1,1
+05190,Cisneros,mpio,05,Antioquia,0,0
+05197,Cocorná,mpio,05,Antioquia,0,1
+05206,Concepción,mpio,05,Antioquia,0,1
+05209,Concordia,mpio,05,Antioquia,0,0
+05212,Copacabana,mpio,05,Antioquia,0,0
+05234,Dabeiba,mpio,05,Antioquia,1,1
+05237,Donmatías,mpio,05,Antioquia,0,0
+05240,Ebéjico,mpio,05,Antioquia,0,0
+05250,El Bagre,mpio,05,Antioquia,1,1
+05264,Entrerrios,mpio,05,Antioquia,0,0
+05266,Envigado,mpio,05,Antioquia,0,0
+05282,Fredonia,mpio,05,Antioquia,0,0
+05284,Frontino,mpio,05,Antioquia,0,1
+05306,Giraldo,mpio,05,Antioquia,0,0
+05308,Girardota,mpio,05,Antioquia,0,0
+05310,Gómez Plata,mpio,05,Antioquia,0,0
+05313,Granada,mpio,05,Antioquia,0,1
+05315,Guadalupe,mpio,05,Antioquia,0,1
+05318,Guarne,mpio,05,Antioquia,0,0
+05321,Guatapé,mpio,05,Antioquia,0,0
+05347,Heliconia,mpio,05,Antioquia,0,0
+05353,Hispania,mpio,05,Antioquia,0,0
+05360,Itagüí,mpio,05,Antioquia,0,0
+05361,Ituango,mpio,05,Antioquia,1,1
+05364,Jardín,mpio,05,Antioquia,0,0
+05368,Jericó,mpio,05,Antioquia,0,0
+05376,La Ceja,mpio,05,Antioquia,0,0
+05380,La Estrella,mpio,05,Antioquia,0,0
+05390,La Pintada,mpio,05,Antioquia,0,0
+05400,La Unión,mpio,05,Antioquia,0,0
+05411,Liborina,mpio,05,Antioquia,0,0
+05425,Maceo,mpio,05,Antioquia,0,0
+05440,Marinilla,mpio,05,Antioquia,0,0
+05467,Montebello,mpio,05,Antioquia,0,1
+05475,Murindó,mpio,05,Antioquia,1,1
+05480,Mutatá,mpio,05,Antioquia,1,1
+05483,Nariño,mpio,05,Antioquia,0,1
+05490,Necoclí,mpio,05,Antioquia,1,1
+05495,Nechí,mpio,05,Antioquia,1,1
+05501,Olaya,mpio,05,Antioquia,0,0
+05541,Peñol,mpio,05,Antioquia,0,0
+05543,Peque,mpio,05,Antioquia,0,0
+05576,Pueblorrico,mpio,05,Antioquia,0,0
+05579,Puerto Berrío,mpio,05,Antioquia,0,1
+05585,Puerto Nare,mpio,05,Antioquia,0,0
+05591,Puerto Triunfo,mpio,05,Antioquia,0,0
+05604,Remedios,mpio,05,Antioquia,1,1
+05607,El Retiro,mpio,05,Antioquia,0,0
+05615,Rionegro,mpio,05,Antioquia,0,0
+05628,Sabanalarga,mpio,05,Antioquia,0,0
+05631,Sabaneta,mpio,05,Antioquia,0,0
+05642,Salgar,mpio,05,Antioquia,0,1
+05647,San Andrés de Cuerquia,mpio,05,Antioquia,0,1
+05649,San Carlos,mpio,05,Antioquia,0,1
+05652,San Francisco,mpio,05,Antioquia,0,1
+05656,San Jerónimo,mpio,05,Antioquia,0,0
+05658,San José De La Montaña,mpio,05,Antioquia,0,0
+05659,San Juan De Urabá,mpio,05,Antioquia,0,0
+05660,San Luis,mpio,05,Antioquia,0,1
+05664,San Pedro De Los Milagros,mpio,05,Antioquia,0,0
+05665,San Pedro De Urabá,mpio,05,Antioquia,1,1
+05667,San Rafael,mpio,05,Antioquia,0,1
+05670,San Roque,mpio,05,Antioquia,0,0
+05674,San Vicente,mpio,05,Antioquia,0,0
+05679,Santa Bárbara,mpio,05,Antioquia,0,0
+05686,Santa Rosa De Osos,mpio,05,Antioquia,0,0
+05690,Santo Domingo,mpio,05,Antioquia,0,1
+05697,Santuario,mpio,05,Antioquia,0,0
+05736,Segovia,mpio,05,Antioquia,1,1
+05756,Sonsón,mpio,05,Antioquia,0,1
+05761,Sopetrán,mpio,05,Antioquia,0,0
+05789,Támesis,mpio,05,Antioquia,0,0
+05790,Tarazá,mpio,05,Antioquia,1,1
+05792,Tarso,mpio,05,Antioquia,0,0
+05809,Titiribí,mpio,05,Antioquia,0,0
+05819,Toledo,mpio,05,Antioquia,0,1
+05837,Turbo,mpio,05,Antioquia,1,1
+05842,Uramita,mpio,05,Antioquia,0,1
+05847,Urrao,mpio,05,Antioquia,0,1
+05854,Valdivia,mpio,05,Antioquia,1,1
+05856,Valparaiso,mpio,05,Antioquia,0,0
+05858,Vegachí,mpio,05,Antioquia,0,1
+05861,Venecia,mpio,05,Antioquia,0,0
+05873,Vigía Del Fuerte,mpio,05,Antioquia,1,1
+05885,Yalí,mpio,05,Antioquia,0,1
+05887,Yarumal,mpio,05,Antioquia,0,1
+05890,Yolombó,mpio,05,Antioquia,0,1
+05893,Yondó,mpio,05,Antioquia,1,1
+05895,Zaragoza,mpio,05,Antioquia,1,1
+08,Atlántico,depto,08,Atlántico,0,0
+08001,Barranquilla,mpio,08,Atlántico,0,0
+08078,Baranoa,mpio,08,Atlántico,0,0
+08137,Campo De La Cruz,mpio,08,Atlántico,0,0
+08141,Candelaria,mpio,08,Atlántico,0,0
+08296,Galapa,mpio,08,Atlántico,0,0
+08372,Juan De Acosta,mpio,08,Atlántico,0,0
+08421,Luruaco,mpio,08,Atlántico,0,0
+08433,Malambo,mpio,08,Atlántico,0,0
+08436,Manatí,mpio,08,Atlántico,0,0
+08520,Palmar De Varela,mpio,08,Atlántico,0,0
+08549,Piojó,mpio,08,Atlántico,0,0
+08558,Polonuevo,mpio,08,Atlántico,0,0
+08560,Ponedera,mpio,08,Atlántico,0,0
+08573,Puerto Colombia,mpio,08,Atlántico,0,0
+08606,Repelón,mpio,08,Atlántico,0,0
+08634,Sabanagrande,mpio,08,Atlántico,0,0
+08638,Sabanalarga,mpio,08,Atlántico,0,0
+08675,Santa Lucía,mpio,08,Atlántico,0,0
+08685,Santo Tomás,mpio,08,Atlántico,0,0
+08758,Soledad,mpio,08,Atlántico,0,0
+08770,Suan,mpio,08,Atlántico,0,0
+08832,Tubará,mpio,08,Atlántico,0,0
+08849,Usiacurí,mpio,08,Atlántico,0,0
+11,Bogotá D.C.,depto,11,Bogotá D.C.,0,0
+11001,"Bogotá, D.C.",mpio,11,Bogotá D.C.,0,0
+13,Bolívar,depto,13,Bolívar,0,0
+13001,Cartagena De Indias,mpio,13,Bolívar,0,0
+13006,Achí,mpio,13,Bolívar,0,0
+13030,Altos Del Rosario,mpio,13,Bolívar,0,0
+13042,Arenal,mpio,13,Bolívar,1,1
+13052,Arjona,mpio,13,Bolívar,0,0
+13062,Arroyohondo,mpio,13,Bolívar,0,0
+13074,Barranco De Loba,mpio,13,Bolívar,0,0
+13140,Calamar,mpio,13,Bolívar,0,0
+13160,Cantagallo,mpio,13,Bolívar,1,1
+13188,Cicuco,mpio,13,Bolívar,0,0
+13212,Córdoba,mpio,13,Bolívar,1,1
+13222,Clemencia,mpio,13,Bolívar,0,0
+13244,El Carmen De Bolívar,mpio,13,Bolívar,1,1
+13248,El Guamo,mpio,13,Bolívar,1,1
+13268,El Peñón,mpio,13,Bolívar,0,0
+13300,Hatillo De Loba,mpio,13,Bolívar,0,0
+13430,Magangué,mpio,13,Bolívar,0,0
+13433,Mahates,mpio,13,Bolívar,0,0
+13440,Margarita,mpio,13,Bolívar,0,0
+13442,María La Baja,mpio,13,Bolívar,1,1
+13458,Montecristo,mpio,13,Bolívar,0,1
+13468,Mompós,mpio,13,Bolívar,0,0
+13473,Morales,mpio,13,Bolívar,1,1
+13490,Norosí,mpio,13,Bolívar,0,0
+13549,Pinillos,mpio,13,Bolívar,0,0
+13580,Regidor,mpio,13,Bolívar,0,0
+13600,Rioviejo,mpio,13,Bolívar,0,1
+13620,San Cristóbal,mpio,13,Bolívar,0,0
+13647,San Estanislao,mpio,13,Bolívar,0,0
+13650,San Fernando,mpio,13,Bolívar,0,0
+13654,San Jacinto,mpio,13,Bolívar,1,1
+13655,San Jacinto Del Cauca,mpio,13,Bolívar,0,0
+13657,San Juan Nepomuceno,mpio,13,Bolívar,1,1
+13667,San Martín De Loba,mpio,13,Bolívar,0,0
+13670,San Pablo,mpio,13,Bolívar,1,1
+13673,Santa Catalina,mpio,13,Bolívar,0,0
+13683,Santa Rosa,mpio,13,Bolívar,0,0
+13688,Santa Rosa Del Sur,mpio,13,Bolívar,1,1
+13744,Simití,mpio,13,Bolívar,1,1
+13760,Soplaviento,mpio,13,Bolívar,0,0
+13780,Talaigua Nuevo,mpio,13,Bolívar,0,0
+13810,Tiquisio,mpio,13,Bolívar,0,1
+13836,Turbaco,mpio,13,Bolívar,0,0
+13838,Turbana,mpio,13,Bolívar,0,0
+13873,Villanueva,mpio,13,Bolívar,0,0
+13894,Zambrano,mpio,13,Bolívar,1,1
+15,Boyacá,depto,15,Boyacá,0,0
+15001,Tunja,mpio,15,Boyacá,0,0
+15022,Almeida,mpio,15,Boyacá,0,0
+15047,Aquitania,mpio,15,Boyacá,0,0
+15051,Arcabuco,mpio,15,Boyacá,0,0
+15087,Belén,mpio,15,Boyacá,0,0
+15090,Berbeo,mpio,15,Boyacá,0,0
+15092,Betéitiva,mpio,15,Boyacá,0,0
+15097,Boavita,mpio,15,Boyacá,0,0
+15104,Boyacá,mpio,15,Boyacá,0,0
+15106,Briceño,mpio,15,Boyacá,0,0
+15109,Buenavista,mpio,15,Boyacá,0,0
+15114,Busbanzá,mpio,15,Boyacá,0,0
+15131,Caldas,mpio,15,Boyacá,0,0
+15135,Campohermoso,mpio,15,Boyacá,0,0
+15162,Cerinza,mpio,15,Boyacá,0,0
+15172,Chinavita,mpio,15,Boyacá,0,0
+15176,Chiquinquirá,mpio,15,Boyacá,0,0
+15180,Chiscas,mpio,15,Boyacá,0,0
+15183,Chita,mpio,15,Boyacá,0,0
+15185,Chitaraque,mpio,15,Boyacá,0,0
+15187,Chivatá,mpio,15,Boyacá,0,0
+15189,Ciénega,mpio,15,Boyacá,0,0
+15204,Cómbita,mpio,15,Boyacá,0,0
+15212,Coper,mpio,15,Boyacá,0,0
+15215,Corrales,mpio,15,Boyacá,0,0
+15218,Covarachía,mpio,15,Boyacá,0,0
+15223,Cubará,mpio,15,Boyacá,0,0
+15224,Cucaita,mpio,15,Boyacá,0,0
+15226,Cuítiva,mpio,15,Boyacá,0,0
+15232,Chíquiza,mpio,15,Boyacá,0,0
+15236,Chivor,mpio,15,Boyacá,0,1
+15238,Duitama,mpio,15,Boyacá,0,0
+15244,El Cocuy,mpio,15,Boyacá,0,0
+15248,El Espino,mpio,15,Boyacá,0,0
+15272,Firavitoba,mpio,15,Boyacá,0,0
+15276,Floresta,mpio,15,Boyacá,0,0
+15293,Gachantivá,mpio,15,Boyacá,0,0
+15296,Gámeza,mpio,15,Boyacá,0,0
+15299,Garagoa,mpio,15,Boyacá,0,0
+15317,Guacamayas,mpio,15,Boyacá,0,0
+15322,Guateque,mpio,15,Boyacá,0,0
+15325,Guayatá,mpio,15,Boyacá,0,0
+15332,Güicán De La Sierra,mpio,15,Boyacá,0,0
+15362,Iza,mpio,15,Boyacá,0,0
+15367,Jenesano,mpio,15,Boyacá,0,0
+15368,Jericó,mpio,15,Boyacá,0,0
+15377,Labranzagrande,mpio,15,Boyacá,0,1
+15380,La Capilla,mpio,15,Boyacá,0,0
+15401,La Victoria,mpio,15,Boyacá,0,0
+15403,La Uvita,mpio,15,Boyacá,0,0
+15407,Villa De Leiva,mpio,15,Boyacá,0,0
+15425,Macanal,mpio,15,Boyacá,0,0
+15442,Maripí,mpio,15,Boyacá,0,0
+15455,Miraflores,mpio,15,Boyacá,0,0
+15464,Mongua,mpio,15,Boyacá,0,0
+15466,Monguí,mpio,15,Boyacá,0,0
+15469,Moniquirá,mpio,15,Boyacá,0,0
+15476,Motavita,mpio,15,Boyacá,0,0
+15480,Muzo,mpio,15,Boyacá,0,0
+15491,Nobsa,mpio,15,Boyacá,0,0
+15494,Nuevo Colón,mpio,15,Boyacá,0,0
+15500,Oicatá,mpio,15,Boyacá,0,0
+15507,Otanche,mpio,15,Boyacá,0,0
+15511,Pachavita,mpio,15,Boyacá,0,0
+15514,Páez,mpio,15,Boyacá,0,0
+15516,Paipa,mpio,15,Boyacá,0,0
+15518,Pajarito,mpio,15,Boyacá,0,1
+15522,Panqueba,mpio,15,Boyacá,0,0
+15531,Pauna,mpio,15,Boyacá,0,0
+15533,Paya,mpio,15,Boyacá,0,1
+15537,Paz De Rio,mpio,15,Boyacá,0,0
+15542,Pesca,mpio,15,Boyacá,0,0
+15550,Pisba,mpio,15,Boyacá,0,1
+15572,Puerto Boyacá,mpio,15,Boyacá,0,0
+15580,Quípama,mpio,15,Boyacá,0,0
+15599,Ramiriquí,mpio,15,Boyacá,0,0
+15600,Ráquira,mpio,15,Boyacá,0,0
+15621,Rondón,mpio,15,Boyacá,0,0
+15632,Saboyá,mpio,15,Boyacá,0,0
+15638,Sáchica,mpio,15,Boyacá,0,0
+15646,Samacá,mpio,15,Boyacá,0,0
+15660,San Eduardo,mpio,15,Boyacá,0,0
+15664,San José De Pare,mpio,15,Boyacá,0,0
+15667,San Luis De Gaceno,mpio,15,Boyacá,0,0
+15673,San Mateo,mpio,15,Boyacá,0,0
+15676,San Miguel De Sema,mpio,15,Boyacá,0,0
+15681,San Pablo De Borbur,mpio,15,Boyacá,0,0
+15686,Santana,mpio,15,Boyacá,0,0
+15690,Santa María,mpio,15,Boyacá,0,0
+15693,Santa Rosa De Viterbo,mpio,15,Boyacá,0,0
+15696,Santa Sofía,mpio,15,Boyacá,0,0
+15720,Sativanorte,mpio,15,Boyacá,0,0
+15723,Sativasur,mpio,15,Boyacá,0,0
+15740,Siachoque,mpio,15,Boyacá,0,0
+15753,Soatá,mpio,15,Boyacá,0,0
+15755,Socotá,mpio,15,Boyacá,0,0
+15757,Socha,mpio,15,Boyacá,0,0
+15759,Sogamoso,mpio,15,Boyacá,0,0
+15761,Somondoco,mpio,15,Boyacá,0,0
+15762,Sora,mpio,15,Boyacá,0,0
+15763,Sotaquirá,mpio,15,Boyacá,0,0
+15764,Soracá,mpio,15,Boyacá,0,0
+15774,Susacón,mpio,15,Boyacá,0,0
+15776,Sutamarchán,mpio,15,Boyacá,0,0
+15778,Sutatenza,mpio,15,Boyacá,0,0
+15790,Tasco,mpio,15,Boyacá,0,0
+15798,Tenza,mpio,15,Boyacá,0,0
+15804,Tibaná,mpio,15,Boyacá,0,0
+15806,Tibasosa,mpio,15,Boyacá,0,0
+15808,Tinjacá,mpio,15,Boyacá,0,0
+15810,Tipacoque,mpio,15,Boyacá,0,0
+15814,Toca,mpio,15,Boyacá,0,0
+15816,Togüí,mpio,15,Boyacá,0,0
+15820,Tópaga,mpio,15,Boyacá,0,0
+15822,Tota,mpio,15,Boyacá,0,0
+15832,Tununguá,mpio,15,Boyacá,0,0
+15835,Turmequé,mpio,15,Boyacá,0,0
+15837,Tuta,mpio,15,Boyacá,0,0
+15839,Tutazá,mpio,15,Boyacá,0,0
+15842,Úmbita,mpio,15,Boyacá,0,0
+15861,Ventaquemada,mpio,15,Boyacá,0,0
+15879,Viracachá,mpio,15,Boyacá,0,0
+15897,Zetaquirá,mpio,15,Boyacá,0,0
+17,Caldas,depto,17,Caldas,0,0
+17001,Manizales,mpio,17,Caldas,0,0
+17013,Aguadas,mpio,17,Caldas,0,0
+17042,Anserma,mpio,17,Caldas,0,1
+17050,Aranzazu,mpio,17,Caldas,0,0
+17088,Belalcázar,mpio,17,Caldas,0,1
+17174,Chinchiná,mpio,17,Caldas,0,0
+17272,Filadelfia,mpio,17,Caldas,0,0
+17380,La Dorada,mpio,17,Caldas,0,0
+17388,La Merced,mpio,17,Caldas,0,0
+17433,Manzanares,mpio,17,Caldas,0,0
+17442,Marmato,mpio,17,Caldas,0,0
+17444,Marquetalia,mpio,17,Caldas,0,0
+17446,Marulanda,mpio,17,Caldas,0,1
+17486,Neira,mpio,17,Caldas,0,0
+17495,Norcasia,mpio,17,Caldas,0,1
+17513,Pácora,mpio,17,Caldas,0,0
+17524,Palestina,mpio,17,Caldas,0,1
+17541,Pensilvania,mpio,17,Caldas,0,1
+17614,Riosucio,mpio,17,Caldas,0,1
+17616,Risaralda,mpio,17,Caldas,0,1
+17653,Salamina,mpio,17,Caldas,0,0
+17662,Samaná,mpio,17,Caldas,0,1
+17665,San José,mpio,17,Caldas,0,0
+17777,Supia,mpio,17,Caldas,0,0
+17867,Victoria,mpio,17,Caldas,0,0
+17873,Villamaria,mpio,17,Caldas,0,0
+17877,Viterbo,mpio,17,Caldas,0,0
+18,Caquetá,depto,18,Caquetá,0,0
+18001,Florencia,mpio,18,Caquetá,1,1
+18029,Albania,mpio,18,Caquetá,1,1
+18094,Belén De Los Andaquíes,mpio,18,Caquetá,1,1
+18150,Cartagena Del Chairá,mpio,18,Caquetá,1,1
+18205,Curillo,mpio,18,Caquetá,1,1
+18247,El Doncello,mpio,18,Caquetá,1,1
+18256,El Paujil,mpio,18,Caquetá,1,1
+18410,Montañita,mpio,18,Caquetá,1,1
+18460,Milán,mpio,18,Caquetá,1,1
+18479,Morelia,mpio,18,Caquetá,1,1
+18592,Puerto Rico,mpio,18,Caquetá,1,1
+18610,San José Del Fragua,mpio,18,Caquetá,1,1
+18753,San Vicente Del Caguán,mpio,18,Caquetá,1,1
+18756,Solano,mpio,18,Caquetá,1,1
+18785,Solita,mpio,18,Caquetá,1,1
+18860,Valparaíso,mpio,18,Caquetá,1,1
+19,Cauca,depto,19,Cauca,0,0
+19001,Popayán,mpio,19,Cauca,0,0
+19022,Almaguer,mpio,19,Cauca,0,0
+19050,Argelia,mpio,19,Cauca,1,1
+19075,Balboa,mpio,19,Cauca,1,1
+19100,Bolívar,mpio,19,Cauca,0,0
+19110,Buenos Aires,mpio,19,Cauca,1,1
+19130,Cajibío,mpio,19,Cauca,1,1
+19137,Caldono,mpio,19,Cauca,1,1
+19142,Caloto,mpio,19,Cauca,1,1
+19212,Corinto,mpio,19,Cauca,1,1
+19256,El Tambo,mpio,19,Cauca,1,1
+19290,Florencia,mpio,19,Cauca,0,1
+19300,Guachené,mpio,19,Cauca,0,0
+19318,Guapi,mpio,19,Cauca,1,1
+19355,Inzá,mpio,19,Cauca,0,0
+19364,Jambaló,mpio,19,Cauca,1,1
+19392,La Sierra,mpio,19,Cauca,0,0
+19397,La Vega,mpio,19,Cauca,0,0
+19418,López,mpio,19,Cauca,1,1
+19450,Mercaderes,mpio,19,Cauca,1,1
+19455,Miranda,mpio,19,Cauca,1,1
+19473,Morales,mpio,19,Cauca,1,1
+19513,Padilla,mpio,19,Cauca,0,0
+19517,Páez,mpio,19,Cauca,0,0
+19532,Patía,mpio,19,Cauca,1,1
+19533,Piamonte,mpio,19,Cauca,0,1
+19548,Piendamó Tunia,mpio,19,Cauca,1,1
+19573,Puerto Tejada,mpio,19,Cauca,0,0
+19585,Puracé,mpio,19,Cauca,0,0
+19622,Rosas,mpio,19,Cauca,0,0
+19693,San Sebastián,mpio,19,Cauca,0,0
+19698,Santander De Quilichao,mpio,19,Cauca,1,1
+19701,Santa Rosa,mpio,19,Cauca,0,1
+19743,Silvia,mpio,19,Cauca,0,0
+19760,Sotará,mpio,19,Cauca,0,0
+19780,Suárez,mpio,19,Cauca,1,1
+19785,Sucre,mpio,19,Cauca,0,0
+19807,Timbío,mpio,19,Cauca,0,0
+19809,Timbiquí,mpio,19,Cauca,1,1
+19821,Toribío,mpio,19,Cauca,1,1
+19824,Totoró,mpio,19,Cauca,0,0
+19845,Villa Rica,mpio,19,Cauca,0,0
+20,Cesar,depto,20,Cesar,0,0
+20001,Valledupar,mpio,20,Cesar,1,0
+20011,Aguachica,mpio,20,Cesar,0,1
+20013,Agustín Codazzi,mpio,20,Cesar,1,1
+20032,Astrea,mpio,20,Cesar,0,0
+20045,Becerrill,mpio,20,Cesar,1,1
+20060,Bosconia,mpio,20,Cesar,0,1
+20175,Chimichagua,mpio,20,Cesar,0,0
+20178,Chiriguaná,mpio,20,Cesar,0,1
+20228,Curumaní,mpio,20,Cesar,0,1
+20238,El Copey,mpio,20,Cesar,0,1
+20250,El Paso,mpio,20,Cesar,0,0
+20295,Gamarra,mpio,20,Cesar,0,0
+20310,González,mpio,20,Cesar,0,0
+20383,La Gloria,mpio,20,Cesar,0,1
+20400,La Jagua De Ibirico,mpio,20,Cesar,1,1
+20443,Manaure Balcón Del Cesar,mpio,20,Cesar,1,1
+20517,Pailitas,mpio,20,Cesar,0,1
+20550,Pelaya,mpio,20,Cesar,0,1
+20570,Pueblo Bello,mpio,20,Cesar,1,1
+20614,Río De Oro,mpio,20,Cesar,0,0
+20621,La Paz,mpio,20,Cesar,1,1
+20710,San Alberto,mpio,20,Cesar,0,0
+20750,San Diego,mpio,20,Cesar,1,1
+20770,San Martín,mpio,20,Cesar,0,0
+20787,Tamalameque,mpio,20,Cesar,0,0
+23,Córdoba,depto,23,Córdoba,0,0
+23001,Montería,mpio,23,Córdoba,0,0
+23068,Ayapel,mpio,23,Córdoba,0,0
+23079,Buenavista,mpio,23,Córdoba,0,0
+23090,Canalete,mpio,23,Córdoba,0,0
+23162,Cereté,mpio,23,Córdoba,0,0
+23168,Chima,mpio,23,Córdoba,0,0
+23182,Chinú,mpio,23,Córdoba,0,0
+23189,Ciénaga De Oro,mpio,23,Córdoba,0,0
+23300,Cotorra,mpio,23,Córdoba,0,0
+23350,La Apartada,mpio,23,Córdoba,0,0
+23417,Lorica,mpio,23,Córdoba,0,0
+23419,Los Córdobas,mpio,23,Córdoba,0,0
+23464,Momil,mpio,23,Córdoba,0,0
+23466,Montelíbano,mpio,23,Córdoba,1,1
+23500,Moñitos,mpio,23,Córdoba,0,0
+23555,Planeta Rica,mpio,23,Córdoba,0,0
+23570,Pueblo Nuevo,mpio,23,Córdoba,0,0
+23574,Puerto Escondido,mpio,23,Córdoba,0,0
+23580,Puerto Libertador,mpio,23,Córdoba,1,1
+23586,Purísima,mpio,23,Córdoba,0,0
+23660,Sahagún,mpio,23,Córdoba,0,0
+23670,San Andrés De Sotavento,mpio,23,Córdoba,0,0
+23672,San Antero,mpio,23,Córdoba,0,0
+23675,San Bernardo Del Viento,mpio,23,Córdoba,0,0
+23678,San Carlos,mpio,23,Córdoba,0,0
+23682,San José De Uré,mpio,23,Córdoba,1,1
+23686,San Pelayo,mpio,23,Córdoba,0,0
+23807,Tierralta,mpio,23,Córdoba,1,1
+23815,Tuchín,mpio,23,Córdoba,0,0
+23855,Valencia,mpio,23,Córdoba,1,1
+25,Cundinamarca,depto,25,Cundinamarca,0,0
+25001,Agua De Dios,mpio,25,Cundinamarca,0,0
+25019,Albán,mpio,25,Cundinamarca,0,0
+25035,Anapoima,mpio,25,Cundinamarca,0,0
+25040,Anolaima,mpio,25,Cundinamarca,0,0
+25053,Arbeláez,mpio,25,Cundinamarca,0,0
+25086,Beltrán,mpio,25,Cundinamarca,0,0
+25095,Bituima,mpio,25,Cundinamarca,0,0
+25099,Bojacá,mpio,25,Cundinamarca,0,0
+25120,Cabrera,mpio,25,Cundinamarca,0,1
+25123,Cachipay,mpio,25,Cundinamarca,0,0
+25126,Cajicá,mpio,25,Cundinamarca,0,0
+25148,Caparrapí,mpio,25,Cundinamarca,0,0
+25151,Cáqueza,mpio,25,Cundinamarca,0,0
+25154,Carmen De Carupa,mpio,25,Cundinamarca,0,0
+25168,Chaguaní,mpio,25,Cundinamarca,0,1
+25175,Chía,mpio,25,Cundinamarca,0,0
+25178,Chipaque,mpio,25,Cundinamarca,0,0
+25181,Choachí,mpio,25,Cundinamarca,0,0
+25183,Chocontá,mpio,25,Cundinamarca,0,0
+25200,Cogua,mpio,25,Cundinamarca,0,0
+25214,Cota,mpio,25,Cundinamarca,0,0
+25224,Cucunubá,mpio,25,Cundinamarca,0,0
+25245,El Colegio,mpio,25,Cundinamarca,0,0
+25258,El Peñón,mpio,25,Cundinamarca,0,1
+25260,El Rosal,mpio,25,Cundinamarca,0,0
+25269,Facatativá,mpio,25,Cundinamarca,0,0
+25279,Fómeque,mpio,25,Cundinamarca,0,0
+25281,Fosca,mpio,25,Cundinamarca,0,0
+25286,Funza,mpio,25,Cundinamarca,0,0
+25288,Fúquene,mpio,25,Cundinamarca,0,0
+25290,Fusagasugá,mpio,25,Cundinamarca,0,0
+25293,Gachalá,mpio,25,Cundinamarca,0,0
+25295,Gachancipá,mpio,25,Cundinamarca,0,0
+25297,Gachetá,mpio,25,Cundinamarca,0,0
+25299,Gama,mpio,25,Cundinamarca,0,0
+25307,Girardot,mpio,25,Cundinamarca,0,0
+25312,Granada,mpio,25,Cundinamarca,0,0
+25317,Guachetá,mpio,25,Cundinamarca,0,0
+25320,Guaduas,mpio,25,Cundinamarca,0,0
+25322,Guasca,mpio,25,Cundinamarca,0,0
+25324,Guataquí,mpio,25,Cundinamarca,0,0
+25326,Guatavita,mpio,25,Cundinamarca,0,0
+25328,Guayabal De Síquima,mpio,25,Cundinamarca,0,1
+25335,Guayabetal,mpio,25,Cundinamarca,0,1
+25339,Gutiérrez,mpio,25,Cundinamarca,0,0
+25368,Jerusalén,mpio,25,Cundinamarca,0,0
+25372,Junín,mpio,25,Cundinamarca,0,0
+25377,La Calera,mpio,25,Cundinamarca,0,0
+25386,La Mesa,mpio,25,Cundinamarca,0,0
+25394,La Palma,mpio,25,Cundinamarca,0,1
+25398,La Peña,mpio,25,Cundinamarca,0,0
+25402,La Vega,mpio,25,Cundinamarca,0,0
+25407,Lenguazaque,mpio,25,Cundinamarca,0,0
+25426,Machetá,mpio,25,Cundinamarca,0,0
+25430,Madrid,mpio,25,Cundinamarca,0,0
+25436,Manta,mpio,25,Cundinamarca,0,0
+25438,Medina,mpio,25,Cundinamarca,0,1
+25473,Mosquera,mpio,25,Cundinamarca,0,0
+25483,Nariño,mpio,25,Cundinamarca,0,0
+25486,Nemocón,mpio,25,Cundinamarca,0,0
+25488,Nilo,mpio,25,Cundinamarca,0,0
+25489,Nimaima,mpio,25,Cundinamarca,0,0
+25491,Nocaima,mpio,25,Cundinamarca,0,0
+25506,Venecia,mpio,25,Cundinamarca,0,0
+25513,Pacho,mpio,25,Cundinamarca,0,0
+25518,Paime,mpio,25,Cundinamarca,0,0
+25524,Pandi,mpio,25,Cundinamarca,0,0
+25530,Paratebueno,mpio,25,Cundinamarca,0,1
+25535,Pasca,mpio,25,Cundinamarca,0,0
+25572,Puerto Salgar,mpio,25,Cundinamarca,0,0
+25580,Pulí,mpio,25,Cundinamarca,0,1
+25592,Quebradanegra,mpio,25,Cundinamarca,0,0
+25594,Quetame,mpio,25,Cundinamarca,0,0
+25596,Quipile,mpio,25,Cundinamarca,0,0
+25599,Apulo,mpio,25,Cundinamarca,0,0
+25612,Ricaurte,mpio,25,Cundinamarca,0,0
+25645,San Antonio Del Tequendama,mpio,25,Cundinamarca,0,0
+25649,San Bernardo,mpio,25,Cundinamarca,0,0
+25653,San Cayetano,mpio,25,Cundinamarca,0,0
+25658,San Francisco,mpio,25,Cundinamarca,0,0
+25662,San Juan De Rioseco,mpio,25,Cundinamarca,0,0
+25718,Sasaima,mpio,25,Cundinamarca,0,0
+25736,Sesquilé,mpio,25,Cundinamarca,0,0
+25740,Sibaté,mpio,25,Cundinamarca,0,0
+25743,Silvania,mpio,25,Cundinamarca,0,1
+25745,Simijaca,mpio,25,Cundinamarca,0,0
+25754,Soacha,mpio,25,Cundinamarca,0,0
+25758,Sopó,mpio,25,Cundinamarca,0,0
+25769,Subachoque,mpio,25,Cundinamarca,0,0
+25772,Suesca,mpio,25,Cundinamarca,0,0
+25777,Supatá,mpio,25,Cundinamarca,0,0
+25779,Susa,mpio,25,Cundinamarca,0,0
+25781,Sutatausa,mpio,25,Cundinamarca,0,0
+25785,Tabio,mpio,25,Cundinamarca,0,0
+25793,Tausa,mpio,25,Cundinamarca,0,0
+25797,Tena,mpio,25,Cundinamarca,0,0
+25799,Tenjo,mpio,25,Cundinamarca,0,0
+25805,Tibacuy,mpio,25,Cundinamarca,0,0
+25807,Tibirita,mpio,25,Cundinamarca,0,0
+25815,Tocaima,mpio,25,Cundinamarca,0,0
+25817,Tocancipá,mpio,25,Cundinamarca,0,0
+25823,Topaipí,mpio,25,Cundinamarca,0,1
+25839,Ubalá,mpio,25,Cundinamarca,0,0
+25841,Ubaque,mpio,25,Cundinamarca,0,0
+25843,Ubaté,mpio,25,Cundinamarca,0,0
+25845,Une,mpio,25,Cundinamarca,0,0
+25851,Útica,mpio,25,Cundinamarca,0,0
+25862,Vergara,mpio,25,Cundinamarca,0,0
+25867,Vianí,mpio,25,Cundinamarca,0,0
+25871,Villagómez,mpio,25,Cundinamarca,0,0
+25873,Villapinzón,mpio,25,Cundinamarca,0,0
+25875,Villeta,mpio,25,Cundinamarca,0,0
+25878,Viotá,mpio,25,Cundinamarca,0,1
+25885,Yacopí,mpio,25,Cundinamarca,0,0
+25898,Zipacón,mpio,25,Cundinamarca,0,0
+25899,Zipaquirá,mpio,25,Cundinamarca,0,0
+27,Chocó,depto,27,Chocó,0,0
+27001,Quibdó,mpio,27,Chocó,0,1
+27006,Acandí,mpio,27,Chocó,1,1
+27025,Alto Baudó,mpio,27,Chocó,0,0
+27050,Atrato (Yuto),mpio,27,Chocó,0,0
+27073,Bagadó,mpio,27,Chocó,0,1
+27075,Bahía Solano,mpio,27,Chocó,0,0
+27077,Bajo Baudó,mpio,27,Chocó,0,1
+27099,Bojayá,mpio,27,Chocó,1,1
+27135,El Cantón Del San Pablo,mpio,27,Chocó,0,0
+27150,Carmen Del Darién,mpio,27,Chocó,1,1
+27160,Cértegui,mpio,27,Chocó,0,0
+27205,Condoto,mpio,27,Chocó,1,1
+27245,El Carmen,mpio,27,Chocó,0,1
+27250,El Litoral Del San Juán,mpio,27,Chocó,1,1
+27361,Istmina,mpio,27,Chocó,1,1
+27372,Juradó,mpio,27,Chocó,0,0
+27413,Lloró,mpio,27,Chocó,0,0
+27425,Medio Atrato,mpio,27,Chocó,1,1
+27430,Medio Baudó,mpio,27,Chocó,0,0
+27450,Medio San Juan,mpio,27,Chocó,1,1
+27491,Nóvita,mpio,27,Chocó,1,1
+27493,Nuevo Belén de Bajirá,mpio,27,Chocó,0,0
+27495,Nuquí,mpio,27,Chocó,0,0
+27580,Rio Iró,mpio,27,Chocó,0,0
+27600,Rio Quito,mpio,27,Chocó,0,0
+27615,Riosucio,mpio,27,Chocó,1,1
+27660,San José Del Palmar,mpio,27,Chocó,0,1
+27745,Sipí,mpio,27,Chocó,1,1
+27787,Tadó,mpio,27,Chocó,0,1
+27800,Unguía,mpio,27,Chocó,1,1
+27810,Unión Panamericana,mpio,27,Chocó,0,0
+41,Huila,depto,41,Huila,0,0
+41001,Neiva,mpio,41,Huila,0,0
+41006,Acevedo,mpio,41,Huila,0,1
+41013,Agrado,mpio,41,Huila,0,0
+41016,Aipe,mpio,41,Huila,0,0
+41020,Algeciras,mpio,41,Huila,1,1
+41026,Altamira,mpio,41,Huila,0,0
+41078,Baraya,mpio,41,Huila,0,1
+41132,Campoalegre,mpio,41,Huila,0,0
+41206,Colombia,mpio,41,Huila,0,1
+41244,Elías,mpio,41,Huila,0,0
+41298,Garzón,mpio,41,Huila,0,0
+41306,Gigante,mpio,41,Huila,0,0
+41319,Guadalupe,mpio,41,Huila,0,0
+41349,Hobo,mpio,41,Huila,0,1
+41357,Íquira,mpio,41,Huila,0,0
+41359,Isnos,mpio,41,Huila,0,1
+41378,La Argentina,mpio,41,Huila,0,0
+41396,La Plata,mpio,41,Huila,0,0
+41483,Nátaga,mpio,41,Huila,0,0
+41503,Oporapa,mpio,41,Huila,0,0
+41518,Paicol,mpio,41,Huila,0,0
+41524,Palermo,mpio,41,Huila,0,0
+41530,Palestina,mpio,41,Huila,0,0
+41548,Pital,mpio,41,Huila,0,0
+41551,Pitalito,mpio,41,Huila,0,0
+41615,Rivera,mpio,41,Huila,0,0
+41660,Saladoblanco,mpio,41,Huila,0,0
+41668,San Agustín,mpio,41,Huila,0,0
+41676,Santa María,mpio,41,Huila,0,0
+41770,Suaza,mpio,41,Huila,0,0
+41791,Tarqui,mpio,41,Huila,0,0
+41797,Tesalia,mpio,41,Huila,0,0
+41799,Tello,mpio,41,Huila,0,1
+41801,Teruel,mpio,41,Huila,0,0
+41807,Timaná,mpio,41,Huila,0,0
+41872,Villavieja,mpio,41,Huila,0,0
+41885,Yaguará,mpio,41,Huila,0,0
+44,La Guajira,depto,44,La Guajira,0,0
+44001,Riohacha,mpio,44,La Guajira,0,1
+44035,Albania,mpio,44,La Guajira,0,0
+44078,Barrancas,mpio,44,La Guajira,0,0
+44090,Dibulla,mpio,44,La Guajira,1,1
+44098,Distracción,mpio,44,La Guajira,0,0
+44110,El Molino,mpio,44,La Guajira,0,1
+44279,Fonseca,mpio,44,La Guajira,1,1
+44378,Hatonuevo,mpio,44,La Guajira,0,0
+44420,La Jagua Del Pilar,mpio,44,La Guajira,0,1
+44430,Maicao,mpio,44,La Guajira,0,1
+44560,Manaure,mpio,44,La Guajira,0,0
+44650,San Juan Del Cesar,mpio,44,La Guajira,1,1
+44847,Uribia,mpio,44,La Guajira,0,0
+44855,Urumita,mpio,44,La Guajira,0,1
+44874,Villanueva,mpio,44,La Guajira,0,1
+47,Magdalena,depto,47,Magdalena,0,0
+47001,Santa Marta,mpio,47,Magdalena,1,0
+47030,Algarrobo,mpio,47,Magdalena,0,0
+47053,Aracataca,mpio,47,Magdalena,1,1
+47058,Ariguaní,mpio,47,Magdalena,0,0
+47161,Cerro De San Antonio,mpio,47,Magdalena,0,0
+47170,Chivolo,mpio,47,Magdalena,0,0
+47189,Ciénaga,mpio,47,Magdalena,1,0
+47205,Concordia,mpio,47,Magdalena,0,0
+47245,El Banco,mpio,47,Magdalena,0,0
+47258,El Piñón,mpio,47,Magdalena,0,0
+47268,El Retén,mpio,47,Magdalena,0,0
+47288,Fundación,mpio,47,Magdalena,1,1
+47318,Guamal,mpio,47,Magdalena,0,0
+47460,Nueva Granada,mpio,47,Magdalena,0,0
+47541,Pedraza,mpio,47,Magdalena,0,0
+47545,Pijiño Del Carmen,mpio,47,Magdalena,0,0
+47551,Pivijay,mpio,47,Magdalena,0,0
+47555,Plato,mpio,47,Magdalena,0,0
+47570,Puebloviejo,mpio,47,Magdalena,0,0
+47605,Remolino,mpio,47,Magdalena,0,0
+47660,Sabanas De San Ángel,mpio,47,Magdalena,0,0
+47675,Salamina,mpio,47,Magdalena,0,0
+47692,San Sebastián De Buenavista,mpio,47,Magdalena,0,0
+47703,San Zenón,mpio,47,Magdalena,0,0
+47707,Santa Ana,mpio,47,Magdalena,0,0
+47720,Santa Bárbara De Pinto,mpio,47,Magdalena,0,0
+47745,Sitionuevo,mpio,47,Magdalena,0,0
+47798,Tenerife,mpio,47,Magdalena,0,0
+47960,Zapayán,mpio,47,Magdalena,0,0
+47980,Zona Bananera,mpio,47,Magdalena,0,0
+50,Meta,depto,50,Meta,0,0
+50001,Villavicencio,mpio,50,Meta,0,0
+50006,Acacías,mpio,50,Meta,0,0
+50110,Barranca De Upía,mpio,50,Meta,0,1
+50124,Cabuyaro,mpio,50,Meta,0,0
+50150,Castilla La Nueva,mpio,50,Meta,0,0
+50223,Cubarral,mpio,50,Meta,0,1
+50226,Cumaral,mpio,50,Meta,0,0
+50245,El Calvario,mpio,50,Meta,0,1
+50251,El Castillo,mpio,50,Meta,0,1
+50270,El Dorado,mpio,50,Meta,0,1
+50287,Fuente De Oro,mpio,50,Meta,0,1
+50313,Granada,mpio,50,Meta,0,1
+50318,Guamal,mpio,50,Meta,0,0
+50325,Mapiripán,mpio,50,Meta,1,1
+50330,Mesetas,mpio,50,Meta,1,1
+50350,La Macarena,mpio,50,Meta,1,1
+50370,Uribe,mpio,50,Meta,1,1
+50400,Lejanías,mpio,50,Meta,0,1
+50450,Puerto Concordia,mpio,50,Meta,1,1
+50568,Puerto Gaitán,mpio,50,Meta,0,1
+50573,Puerto López,mpio,50,Meta,0,0
+50577,Puerto Lleras,mpio,50,Meta,1,1
+50590,Puerto Rico,mpio,50,Meta,1,1
+50606,Restrepo,mpio,50,Meta,0,0
+50680,San Carlos De Guaroa,mpio,50,Meta,0,0
+50683,San Juan De Arama,mpio,50,Meta,0,1
+50686,San Juanito,mpio,50,Meta,0,1
+50689,San Martín,mpio,50,Meta,0,1
+50711,Vistahermosa,mpio,50,Meta,1,1
+52,Nariño,depto,52,Nariño,0,0
+52001,Pasto,mpio,52,Nariño,0,0
+52019,Albán,mpio,52,Nariño,0,0
+52022,Aldana,mpio,52,Nariño,0,0
+52036,Ancuya,mpio,52,Nariño,0,0
+52051,Arboleda,mpio,52,Nariño,0,0
+52079,Barbacoas,mpio,52,Nariño,1,1
+52083,Belén,mpio,52,Nariño,0,0
+52110,Buesaco,mpio,52,Nariño,0,0
+52203,Colón,mpio,52,Nariño,0,0
+52207,Consacá,mpio,52,Nariño,0,0
+52210,Contadero,mpio,52,Nariño,0,0
+52215,Córdoba,mpio,52,Nariño,0,0
+52224,Cuaspud,mpio,52,Nariño,0,0
+52227,Cumbal,mpio,52,Nariño,0,0
+52233,Cumbitara,mpio,52,Nariño,1,1
+52240,Chachagüí,mpio,52,Nariño,0,0
+52250,El Charco,mpio,52,Nariño,1,1
+52254,El Peñol,mpio,52,Nariño,0,1
+52256,El Rosario,mpio,52,Nariño,1,1
+52258,El Tablón,mpio,52,Nariño,0,0
+52260,El Tambo,mpio,52,Nariño,0,0
+52287,Funes,mpio,52,Nariño,0,0
+52317,Guachucal,mpio,52,Nariño,0,0
+52320,Guaitarilla,mpio,52,Nariño,0,0
+52323,Gualmatán,mpio,52,Nariño,0,0
+52352,Iles,mpio,52,Nariño,0,0
+52354,Imués,mpio,52,Nariño,0,0
+52356,Ipiales,mpio,52,Nariño,0,1
+52378,La Cruz,mpio,52,Nariño,0,0
+52381,La Florida,mpio,52,Nariño,0,0
+52385,La Llanada,mpio,52,Nariño,0,1
+52390,La Tola,mpio,52,Nariño,1,1
+52399,La Unión,mpio,52,Nariño,0,0
+52405,Leiva,mpio,52,Nariño,1,1
+52411,Linares,mpio,52,Nariño,0,1
+52418,Los Andes,mpio,52,Nariño,1,1
+52427,Magüí,mpio,52,Nariño,1,1
+52435,Mallama,mpio,52,Nariño,0,1
+52473,Mosquera,mpio,52,Nariño,1,1
+52480,Nariño,mpio,52,Nariño,0,0
+52490,Olaya Herrera,mpio,52,Nariño,1,1
+52506,Ospina,mpio,52,Nariño,0,0
+52520,Francisco Pizarro,mpio,52,Nariño,1,1
+52540,Policarpa,mpio,52,Nariño,1,1
+52560,Potosí,mpio,52,Nariño,0,0
+52565,Providencia,mpio,52,Nariño,0,0
+52573,Puerres,mpio,52,Nariño,0,1
+52585,Pupiales,mpio,52,Nariño,0,0
+52612,Ricaurte,mpio,52,Nariño,1,1
+52621,Roberto Payán,mpio,52,Nariño,1,1
+52678,Samaniego,mpio,52,Nariño,0,1
+52683,Sandoná,mpio,52,Nariño,0,0
+52685,San Bernardo,mpio,52,Nariño,0,0
+52687,San Lorenzo,mpio,52,Nariño,0,0
+52693,San Pablo,mpio,52,Nariño,0,0
+52694,San Pedro De Cartago,mpio,52,Nariño,0,0
+52696,Santa Bárbara,mpio,52,Nariño,1,1
+52699,Santa Cruz,mpio,52,Nariño,0,0
+52720,Sapuyes,mpio,52,Nariño,0,0
+52786,Taminango,mpio,52,Nariño,0,0
+52788,Tangua,mpio,52,Nariño,0,0
+52835,Tumaco,mpio,52,Nariño,1,1
+52838,Túquerres,mpio,52,Nariño,0,0
+52885,Yacuanquer,mpio,52,Nariño,0,0
+54,Norte de Santander,depto,54,Norte de Santander,0,0
+54001,Cúcuta,mpio,54,Norte de Santander,0,0
+54003,Ábrego,mpio,54,Norte de Santander,0,0
+54051,Arboledas,mpio,54,Norte de Santander,0,0
+54099,Bochalema,mpio,54,Norte de Santander,0,0
+54109,Bucarasica,mpio,54,Norte de Santander,0,1
+54125,Cácota,mpio,54,Norte de Santander,0,0
+54128,Cáchira,mpio,54,Norte de Santander,0,0
+54172,Chinácota,mpio,54,Norte de Santander,0,0
+54174,Chitagá,mpio,54,Norte de Santander,0,0
+54206,Convención,mpio,54,Norte de Santander,1,1
+54223,Cucutilla,mpio,54,Norte de Santander,0,0
+54239,Durania,mpio,54,Norte de Santander,0,0
+54245,El Carmen,mpio,54,Norte de Santander,1,1
+54250,El Tarra,mpio,54,Norte de Santander,1,1
+54261,El Zulia,mpio,54,Norte de Santander,0,1
+54313,Gramalote,mpio,54,Norte de Santander,0,0
+54344,Hacarí,mpio,54,Norte de Santander,1,1
+54347,Herrán,mpio,54,Norte de Santander,0,0
+54377,Labateca,mpio,54,Norte de Santander,0,0
+54385,La Esperanza,mpio,54,Norte de Santander,0,0
+54398,La Playa,mpio,54,Norte de Santander,0,1
+54405,Los Patios,mpio,54,Norte de Santander,0,0
+54418,Lourdes,mpio,54,Norte de Santander,0,0
+54480,Mutiscua,mpio,54,Norte de Santander,0,0
+54498,Ocaña,mpio,54,Norte de Santander,0,0
+54518,Pamplona,mpio,54,Norte de Santander,0,0
+54520,Pamplonita,mpio,54,Norte de Santander,0,0
+54553,Puerto Santander,mpio,54,Norte de Santander,0,0
+54599,Ragonvalia,mpio,54,Norte de Santander,0,0
+54660,Salazar,mpio,54,Norte de Santander,0,0
+54670,San Calixto,mpio,54,Norte de Santander,1,1
+54673,San Cayetano,mpio,54,Norte de Santander,0,0
+54680,Santiago,mpio,54,Norte de Santander,0,1
+54720,Sardinata,mpio,54,Norte de Santander,1,1
+54743,Silos,mpio,54,Norte de Santander,0,0
+54800,Teorama,mpio,54,Norte de Santander,1,1
+54810,Tibú,mpio,54,Norte de Santander,1,1
+54820,Toledo,mpio,54,Norte de Santander,0,0
+54871,Villa Caro,mpio,54,Norte de Santander,0,0
+54874,Villa Del Rosario,mpio,54,Norte de Santander,0,0
+63,Quindío,depto,63,Quindío,0,0
+63001,Armenia,mpio,63,Quindío,0,0
+63111,Buenavista,mpio,63,Quindío,0,0
+63130,Calarcá,mpio,63,Quindío,0,0
+63190,Circasia,mpio,63,Quindío,0,0
+63212,Córdoba,mpio,63,Quindío,0,0
+63272,Filandia,mpio,63,Quindío,0,0
+63302,Génova,mpio,63,Quindío,0,1
+63401,La Tebaida,mpio,63,Quindío,0,0
+63470,Montenegro,mpio,63,Quindío,0,0
+63548,Pijao,mpio,63,Quindío,0,1
+63594,Quimbaya,mpio,63,Quindío,0,0
+63690,Salento,mpio,63,Quindío,0,1
+66,Risaralda,depto,66,Risaralda,0,0
+66001,Pereira,mpio,66,Risaralda,0,0
+66045,Apía,mpio,66,Risaralda,0,0
+66075,Balboa,mpio,66,Risaralda,0,1
+66088,Belén De Umbría,mpio,66,Risaralda,0,0
+66170,Dosquebradas,mpio,66,Risaralda,0,0
+66318,Guática,mpio,66,Risaralda,0,0
+66383,La Celia,mpio,66,Risaralda,0,0
+66400,La Virginia,mpio,66,Risaralda,0,0
+66440,Marsella,mpio,66,Risaralda,0,0
+66456,Mistrató,mpio,66,Risaralda,0,1
+66572,Pueblo Rico,mpio,66,Risaralda,0,1
+66594,Quinchía,mpio,66,Risaralda,0,1
+66682,Santa Rosa De Cabal,mpio,66,Risaralda,0,0
+66687,Santuario,mpio,66,Risaralda,0,0
+68,Santander,depto,68,Santander,0,0
+68001,Bucaramanga,mpio,68,Santander,0,0
+68013,Aguada,mpio,68,Santander,0,0
+68020,Albania,mpio,68,Santander,0,0
+68051,Aratoca,mpio,68,Santander,0,0
+68077,Barbosa,mpio,68,Santander,0,0
+68079,Barichara,mpio,68,Santander,0,0
+68081,Barrancabermeja,mpio,68,Santander,0,0
+68092,Betulia,mpio,68,Santander,0,0
+68101,Bolívar,mpio,68,Santander,0,1
+68121,Cabrera,mpio,68,Santander,0,0
+68132,California,mpio,68,Santander,0,0
+68147,Capitanejo,mpio,68,Santander,0,0
+68152,Carcasí,mpio,68,Santander,0,0
+68160,Cepitá,mpio,68,Santander,0,0
+68162,Cerrito,mpio,68,Santander,0,0
+68167,Charalá,mpio,68,Santander,0,0
+68169,Charta,mpio,68,Santander,0,1
+68176,Chima,mpio,68,Santander,0,0
+68179,Chipatá,mpio,68,Santander,0,0
+68190,Cimitarra,mpio,68,Santander,0,0
+68207,Concepción,mpio,68,Santander,0,0
+68209,Confines,mpio,68,Santander,0,0
+68211,Contratación,mpio,68,Santander,0,0
+68217,Coromoro,mpio,68,Santander,0,0
+68229,Curití,mpio,68,Santander,0,0
+68235,El Carmen,mpio,68,Santander,0,0
+68245,El Guacamayo,mpio,68,Santander,0,0
+68250,El Peñón,mpio,68,Santander,0,0
+68255,El Playón,mpio,68,Santander,0,1
+68264,Encino,mpio,68,Santander,0,0
+68266,Enciso,mpio,68,Santander,0,0
+68271,Florián,mpio,68,Santander,0,0
+68276,Floridablanca,mpio,68,Santander,0,0
+68296,Galán,mpio,68,Santander,0,0
+68298,Gámbita,mpio,68,Santander,0,0
+68307,Girón,mpio,68,Santander,0,0
+68318,Guaca,mpio,68,Santander,0,0
+68320,Guadalupe,mpio,68,Santander,0,0
+68322,Guapotá,mpio,68,Santander,0,0
+68324,Guavatá,mpio,68,Santander,0,0
+68327,Guepsa,mpio,68,Santander,0,0
+68344,Hato,mpio,68,Santander,0,0
+68368,Jesús María,mpio,68,Santander,0,0
+68370,Jordán,mpio,68,Santander,0,0
+68377,La Belleza,mpio,68,Santander,0,1
+68385,Landázuri,mpio,68,Santander,0,1
+68397,La Paz,mpio,68,Santander,0,0
+68406,Lebrija,mpio,68,Santander,0,0
+68418,Los Santos,mpio,68,Santander,0,0
+68425,Macaravita,mpio,68,Santander,0,0
+68432,Málaga,mpio,68,Santander,0,0
+68444,Matanza,mpio,68,Santander,0,1
+68464,Mogotes,mpio,68,Santander,0,0
+68468,Molagavita,mpio,68,Santander,0,0
+68498,Ocamonte,mpio,68,Santander,0,0
+68500,Oiba,mpio,68,Santander,0,0
+68502,Onzaga,mpio,68,Santander,0,0
+68522,Palmar,mpio,68,Santander,0,0
+68524,Palmas Del Socorro,mpio,68,Santander,0,0
+68533,Páramo,mpio,68,Santander,0,0
+68547,Piedecuesta,mpio,68,Santander,0,0
+68549,Pinchote,mpio,68,Santander,0,0
+68572,Puente Nacional,mpio,68,Santander,0,0
+68573,Puerto Parra,mpio,68,Santander,0,0
+68575,Puerto Wilches,mpio,68,Santander,0,0
+68615,Rionegro,mpio,68,Santander,0,1
+68655,Sabana De Torres,mpio,68,Santander,0,1
+68669,San Andrés,mpio,68,Santander,0,0
+68673,San Benito,mpio,68,Santander,0,0
+68679,San Gil,mpio,68,Santander,0,0
+68682,San Joaquín,mpio,68,Santander,0,0
+68684,San José De Miranda,mpio,68,Santander,0,0
+68686,San Miguel,mpio,68,Santander,0,0
+68689,San Vicente De Chucurí,mpio,68,Santander,0,0
+68705,Santa Bárbara,mpio,68,Santander,0,0
+68720,Santa Helena Del Opón,mpio,68,Santander,0,0
+68745,Simacota,mpio,68,Santander,0,0
+68755,Socorro,mpio,68,Santander,0,0
+68770,Suaita,mpio,68,Santander,0,0
+68773,Sucre,mpio,68,Santander,0,1
+68780,Suratá,mpio,68,Santander,0,1
+68820,Tona,mpio,68,Santander,0,0
+68855,Valle De San José,mpio,68,Santander,0,0
+68861,Vélez,mpio,68,Santander,0,0
+68867,Vetas,mpio,68,Santander,0,0
+68872,Villanueva,mpio,68,Santander,0,0
+68895,Zapatoca,mpio,68,Santander,0,0
+70,Sucre,depto,70,Sucre,0,0
+70001,Sincelejo,mpio,70,Sucre,0,0
+70110,Buenavista,mpio,70,Sucre,0,0
+70124,Caimito,mpio,70,Sucre,0,0
+70204,Colosó,mpio,70,Sucre,1,1
+70215,Corozal,mpio,70,Sucre,0,0
+70221,Coveñas,mpio,70,Sucre,0,0
+70230,Chalán,mpio,70,Sucre,1,1
+70233,El Roble,mpio,70,Sucre,0,0
+70235,Galeras,mpio,70,Sucre,0,0
+70265,Guaranda,mpio,70,Sucre,0,0
+70400,La Unión,mpio,70,Sucre,0,0
+70418,Los Palmitos,mpio,70,Sucre,1,1
+70429,Majagual,mpio,70,Sucre,0,0
+70473,Morroa,mpio,70,Sucre,1,1
+70508,Ovejas,mpio,70,Sucre,1,1
+70523,Palmito,mpio,70,Sucre,1,1
+70670,Sampués,mpio,70,Sucre,0,0
+70678,San Benito Abad,mpio,70,Sucre,0,0
+70702,San Juan De Betulia,mpio,70,Sucre,0,0
+70708,San Marcos,mpio,70,Sucre,0,0
+70713,San Onofre,mpio,70,Sucre,1,1
+70717,San Pedro,mpio,70,Sucre,0,0
+70742,Sincé,mpio,70,Sucre,0,0
+70771,Sucre,mpio,70,Sucre,0,0
+70820,Tolú,mpio,70,Sucre,0,0
+70823,Toluviejo,mpio,70,Sucre,1,1
+73,Tolima,depto,73,Tolima,0,0
+73001,Ibagué,mpio,73,Tolima,0,0
+73024,Alpujarra,mpio,73,Tolima,0,0
+73026,Alvarado,mpio,73,Tolima,0,1
+73030,Ambalema,mpio,73,Tolima,0,0
+73043,Anzoátegui,mpio,73,Tolima,0,1
+73055,Armero,mpio,73,Tolima,0,0
+73067,Ataco,mpio,73,Tolima,1,1
+73124,Cajamarca,mpio,73,Tolima,0,1
+73148,Carmen De Apicalá,mpio,73,Tolima,0,0
+73152,Casabianca,mpio,73,Tolima,0,1
+73168,Chaparral,mpio,73,Tolima,1,1
+73200,Coello,mpio,73,Tolima,0,0
+73217,Coyaima,mpio,73,Tolima,0,0
+73226,Cunday,mpio,73,Tolima,0,0
+73236,Dolores,mpio,73,Tolima,0,1
+73268,Espinal,mpio,73,Tolima,0,0
+73270,Falan,mpio,73,Tolima,0,0
+73275,Flandes,mpio,73,Tolima,0,0
+73283,Fresno,mpio,73,Tolima,0,0
+73319,Guamo,mpio,73,Tolima,0,0
+73347,Herveo,mpio,73,Tolima,0,1
+73349,Honda,mpio,73,Tolima,0,0
+73352,Icononzo,mpio,73,Tolima,0,0
+73408,Lérida,mpio,73,Tolima,0,1
+73411,Líbano,mpio,73,Tolima,0,0
+73443,Mariquita,mpio,73,Tolima,0,0
+73449,Melgar,mpio,73,Tolima,0,0
+73461,Murillo,mpio,73,Tolima,0,1
+73483,Natagaima,mpio,73,Tolima,0,0
+73504,Ortega,mpio,73,Tolima,0,1
+73520,Palocabildo,mpio,73,Tolima,0,0
+73547,Piedras,mpio,73,Tolima,0,0
+73555,Planadas,mpio,73,Tolima,1,1
+73563,Prado,mpio,73,Tolima,0,1
+73585,Purificación,mpio,73,Tolima,0,0
+73616,Rioblanco,mpio,73,Tolima,1,1
+73622,Roncesvalles,mpio,73,Tolima,0,1
+73624,Rovira,mpio,73,Tolima,0,1
+73671,Saldaña,mpio,73,Tolima,0,0
+73675,San Antonio,mpio,73,Tolima,0,1
+73678,San Luis,mpio,73,Tolima,0,0
+73686,Santa Isabel,mpio,73,Tolima,0,1
+73770,Suárez,mpio,73,Tolima,0,0
+73854,Valle De San Juan,mpio,73,Tolima,0,0
+73861,Venadillo,mpio,73,Tolima,0,1
+73870,Villahermosa,mpio,73,Tolima,0,1
+73873,Villarrica,mpio,73,Tolima,0,1
+76,Valle del Cauca,depto,76,Valle del Cauca,0,0
+76001,Cali,mpio,76,Valle del Cauca,0,0
+76020,Alcalá,mpio,76,Valle del Cauca,0,0
+76036,Andalucía,mpio,76,Valle del Cauca,0,0
+76041,Ansermanuevo,mpio,76,Valle del Cauca,0,1
+76054,Argelia,mpio,76,Valle del Cauca,0,1
+76100,Bolívar,mpio,76,Valle del Cauca,0,1
+76109,Buenaventura,mpio,76,Valle del Cauca,1,1
+76111,Buga,mpio,76,Valle del Cauca,0,0
+76113,Bugalagrande,mpio,76,Valle del Cauca,0,0
+76122,Caicedonia,mpio,76,Valle del Cauca,0,1
+76126,Calima,mpio,76,Valle del Cauca,0,1
+76130,Candelaria,mpio,76,Valle del Cauca,0,0
+76147,Cartago,mpio,76,Valle del Cauca,0,0
+76233,Dagua,mpio,76,Valle del Cauca,0,1
+76243,El Águila,mpio,76,Valle del Cauca,0,1
+76246,El Cairo,mpio,76,Valle del Cauca,0,1
+76248,El Cerrito,mpio,76,Valle del Cauca,0,0
+76250,El Dovio,mpio,76,Valle del Cauca,0,1
+76275,Florida,mpio,76,Valle del Cauca,1,1
+76306,Ginebra,mpio,76,Valle del Cauca,0,0
+76318,Guacarí,mpio,76,Valle del Cauca,0,0
+76364,Jamundí,mpio,76,Valle del Cauca,0,0
+76377,La Cumbre,mpio,76,Valle del Cauca,0,0
+76400,La Unión,mpio,76,Valle del Cauca,0,0
+76403,La Victoria,mpio,76,Valle del Cauca,0,0
+76497,Obando,mpio,76,Valle del Cauca,0,0
+76520,Palmira,mpio,76,Valle del Cauca,0,0
+76563,Pradera,mpio,76,Valle del Cauca,1,1
+76606,Restrepo,mpio,76,Valle del Cauca,0,0
+76616,Riofrío,mpio,76,Valle del Cauca,0,1
+76622,Roldanillo,mpio,76,Valle del Cauca,0,1
+76670,San Pedro,mpio,76,Valle del Cauca,0,0
+76736,Sevilla,mpio,76,Valle del Cauca,0,0
+76823,Toro,mpio,76,Valle del Cauca,0,0
+76828,Trujillo,mpio,76,Valle del Cauca,0,0
+76834,Tuluá,mpio,76,Valle del Cauca,0,0
+76845,Ulloa,mpio,76,Valle del Cauca,0,0
+76863,Versalles,mpio,76,Valle del Cauca,0,0
+76869,Vijes,mpio,76,Valle del Cauca,0,0
+76890,Yotoco,mpio,76,Valle del Cauca,0,1
+76892,Yumbo,mpio,76,Valle del Cauca,0,0
+76895,Zarzal,mpio,76,Valle del Cauca,0,0
+81,Arauca,depto,81,Arauca,0,0
+81001,Arauca,mpio,81,Arauca,0,1
+81065,Arauquita,mpio,81,Arauca,1,1
+81220,Cravo Norte,mpio,81,Arauca,0,1
+81300,Fortul,mpio,81,Arauca,1,1
+81591,Puerto Rondón,mpio,81,Arauca,0,1
+81736,Saravena,mpio,81,Arauca,1,1
+81794,Tame,mpio,81,Arauca,1,1
+85,Casanare,depto,85,Casanare,0,0
+85001,Yopal,mpio,85,Casanare,0,0
+85010,Aguazul,mpio,85,Casanare,0,1
+85015,Chámeza,mpio,85,Casanare,0,1
+85125,Hato Corozal,mpio,85,Casanare,0,1
+85136,La Salina,mpio,85,Casanare,0,1
+85139,Maní,mpio,85,Casanare,0,1
+85162,Monterrey,mpio,85,Casanare,0,1
+85225,Nunchía,mpio,85,Casanare,0,0
+85230,Orocué,mpio,85,Casanare,0,0
+85250,Paz De Ariporo,mpio,85,Casanare,0,1
+85263,Pore,mpio,85,Casanare,0,1
+85279,Recetor,mpio,85,Casanare,0,1
+85300,Sabanalarga,mpio,85,Casanare,0,1
+85315,Sácama,mpio,85,Casanare,0,1
+85325,San Luis De Palenque,mpio,85,Casanare,0,0
+85400,Támara,mpio,85,Casanare,0,1
+85410,Tauramena,mpio,85,Casanare,0,1
+85430,Trinidad,mpio,85,Casanare,0,0
+85440,Villanueva,mpio,85,Casanare,0,1
+86,Putumayo,depto,86,Putumayo,0,0
+86001,Mocoa,mpio,86,Putumayo,1,1
+86219,Colón,mpio,86,Putumayo,0,0
+86320,Orito,mpio,86,Putumayo,1,1
+86568,Puerto Asís,mpio,86,Putumayo,1,1
+86569,Puerto Caicedo,mpio,86,Putumayo,1,1
+86571,Puerto Guzmán,mpio,86,Putumayo,1,1
+86573,Leguízamo,mpio,86,Putumayo,1,1
+86749,Sibundoy,mpio,86,Putumayo,0,0
+86755,San Francisco,mpio,86,Putumayo,0,0
+86757,San Miguel,mpio,86,Putumayo,1,1
+86760,Santiago,mpio,86,Putumayo,0,0
+86865,Valle Del Guamuez,mpio,86,Putumayo,1,1
+86885,Villagarzón,mpio,86,Putumayo,1,1
+88,San Andrés y Providencia,depto,88,San Andrés y Providencia,0,0
+88001,San Andrés,mpio,88,San Andrés y Providencia,0,0
+88564,Providencia y Santa Catalina,mpio,88,San Andrés y Providencia,0,0
+90,Colombia,depto,90,Colombia,0,0
+91,Amazonas,depto,91,Amazonas,0,0
+91001,Leticia,mpio,91,Amazonas,0,0
+91263,El Encanto,mpio,91,Amazonas,0,0
+91405,La Chorrera,mpio,91,Amazonas,0,0
+91407,La Pedrera,mpio,91,Amazonas,0,0
+91430,La Victoria,mpio,91,Amazonas,0,0
+91460,Mirití - Paraná,mpio,91,Amazonas,0,0
+91530,Puerto Alegría,mpio,91,Amazonas,0,0
+91536,Puerto Arica,mpio,91,Amazonas,0,0
+91540,Puerto Nariño,mpio,91,Amazonas,0,0
+91669,Puerto Santander,mpio,91,Amazonas,0,0
+91798,Tarapacá,mpio,91,Amazonas,0,0
+94,Guainía,depto,94,Guainía,0,0
+94001,Inírida,mpio,94,Guainía,0,0
+94343,Barrancominas,mpio,94,Guainía,0,0
+94663,Mapiripana,mpio,94,Guainía,0,0
+94883,San Felipe,mpio,94,Guainía,0,0
+94884,Puerto Colombia,mpio,94,Guainía,0,0
+94885,La Guadalupe,mpio,94,Guainía,0,0
+94886,Cacahual,mpio,94,Guainía,0,0
+94887,Pana Pana,mpio,94,Guainía,0,0
+94888,Morichal,mpio,94,Guainía,0,0
+95,Guaviare,depto,95,Guaviare,0,0
+95001,San José Del Guaviare,mpio,95,Guaviare,1,1
+95015,Calamar,mpio,95,Guaviare,1,1
+95025,El Retorno,mpio,95,Guaviare,1,1
+95200,Miraflores,mpio,95,Guaviare,1,1
+97,Vaupés,depto,97,Vaupés,0,0
+97001,Mitú,mpio,97,Vaupés,0,0
+97161,Carurú,mpio,97,Vaupés,0,1
+97511,Pacoa,mpio,97,Vaupés,0,0
+97666,Taraira,mpio,97,Vaupés,0,0
+97777,Papunahua,mpio,97,Vaupés,0,0
+97889,Yavaraté,mpio,97,Vaupés,0,0
+99,Vichada,depto,99,Vichada,0,0
+99001,Puerto Carreño,mpio,99,Vichada,0,0
+99524,La Primavera,mpio,99,Vichada,0,0
+99624,Santa Rosalía,mpio,99,Vichada,0,0
+99773,Cumaribo,mpio,99,Vichada,0,1

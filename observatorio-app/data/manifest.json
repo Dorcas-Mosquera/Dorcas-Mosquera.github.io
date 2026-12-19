@@ -1,0 +1,135 @@
+{
+ "generado": "2026-12-18T19:48:11",
+ "estado_fuentes": {
+  "cede_caracteristicas": "sin cambios",
+  "dnp_oec": "sin cambios",
+  "dane_va_municipal": "sin cambios",
+  "terridata": "inactiva",
+  "terridata_nacional": "sin cambios",
+  "fiscalia_feminicidio": "sin cambios",
+  "lista_pdet": "sin cambios",
+  "lista_zomac": "sin cambios",
+  "dane_pib_departamental": "sin cambios",
+  "dane_pobreza_departamental": "procesada (750 filas, 0s)",
+  "men_educacion_depto": "sin cambios",
+  "anh_crudo": "sin cambios",
+  "anh_gas": "sin cambios",
+  "dane_microdatos_pendiente": "inactiva"
+ },
+ "n_observaciones": 1632441,
+ "n_observaciones_shards": 12625239,
+ "n_indicadores": 1815,
+ "n_territorios": 1158,
+ "alcance_municipal": "todos",
+ "fuentes": {
+  "cede_caracteristicas": {
+   "firma": "cb4a2ef2c1fcc755e83b6ad69266519b6e8f4756",
+   "archivos": [
+    "PANEL_CARACTERISTICAS_GENERALES(2024).dta"
+   ],
+   "filas": 173145,
+   "procesado": "2026-12-18T18:36:38"
+  },
+  "dnp_oec": {
+   "firma": "bdf6f509c3c745a287fe5a8bcd449380c084968d",
+   "archivos": [
+    "HistoricoOEC_Con_SGR_Para_Municipios_Periodo_2000_2025.xlsx"
+   ],
+   "filas": 944223,
+   "procesado": "2026-12-18T18:36:44"
+  },
+  "dane_va_municipal": {
+   "firma": "30906bd55e2ef0e5ac85efec02a89d8df2a4e0bf",
+   "archivos": [
+    "anex-PIBDep-ValorAgreMuni-2011-2024p.xlsx"
+   ],
+   "filas": 62834,
+   "procesado": "2026-12-18T18:40:33"
+  },
+  "terridata_nacional": {
+   "firma": "0c032f44e5de3beab00e64007beb0a19c630794b",
+   "archivos": [
+    "TerriData.txt"
+   ],
+   "filas": 428083,
+   "procesado": "2026-12-18T19:13:12"
+  },
+  "fiscalia_feminicidio": {
+   "firma": "9d38aa7bc408188b12c438135135d5fe04c029f1",
+   "archivos": [
+    "fiscalia_v3_feminicidio_municipio_mes_2015_2026.csv"
+   ],
+   "filas": 1874,
+   "procesado": "2026-12-18T18:36:45"
+  },
+  "lista_pdet": {
+   "firma": "97c523be3b2a1826b3a01fd748c302b76657ac2f",
+   "archivos": [
+    "pdet_codigos_terridata.csv"
+   ],
+   "filas": 170,
+   "procesado": "2026-12-18T18:36:45"
+  },
+  "lista_zomac": {
+   "firma": "2451504765b6dcf2326cdb3b103820e5cf03bd1b",
+   "archivos": [
+    "zomac_decreto_1650_2017_anexo2.csv"
+   ],
+   "filas": 344,
+   "procesado": "2026-12-18T18:36:45"
+  },
+  "dane_pib_departamental": {
+   "firma": "9e8e3a4a9a2e51751faee50f62551f092b849411",
+   "archivos": [
+    "anex-PIBDep-TotalDep-2025pr.xlsx"
+   ],
+   "filas": 4092,
+   "procesado": "2026-12-18T18:55:11"
+  },
+  "dane_pobreza_departamental": {
+   "firma": "47337a1ab46f5b3ee9cf846a7faec8a62c1f5a3f",
+   "archivos": [
+    "anex-PMDepartamental-2025.xlsx"
+   ],
+   "filas": 750,
+   "procesado": "2026-12-18T19:48:03"
+  },
+  "men_educacion_depto": {
+   "firma": "627a219594eacd5260f11959f702b35ac5f7858c",
+   "archivos": [
+    "MEN_ESTADISTICAS_EN_EDUCACION_EN_PREESCOLAR__B_SICA_Y_MEDIA_POR_DEPARTAMENTO.csv"
+   ],
+   "filas": 14783,
+   "procesado": "2026-12-18T18:55:12"
+  },
+  "anh_crudo": {
+   "firma": "84154f39c5574afaf89de504b990db54f0e2dd33",
+   "archivos": [
+    "Produccion_Fiscalizada_Crudo_2019.xlsx",
+    "Produccion_Fiscalizada_Crudo_2020__.xlsx",
+    "Produccion_Fiscalizada_Crudo_2021.xlsx",
+    "Produccion_Fiscalizada_Crudo_2022_g4vlhyH.xlsx",
+    "Producción_Fiscalizada_Crudo_2013_zEg0thh.xlsx",
+    "Producción_Fiscalizada_Crudo_2014.xlsx",
+    "Producción_Fiscalizada_Crudo_2015_2aXaT4z.xlsx",
+    "Producción_Fiscalizada_Crudo_2016_z16XMb1.xlsx",
+    "Producción_Fiscalizada_Crudo_2017.xlsx",
+    "Producción_Fiscalizada_Crudo_2018_uNuS8DZ.xlsx",
+    "Producción_Fiscalizada_Crudo_2023.xlsx",
+    "Producción_Fiscalizada_Crudo_2024_TIBfkeo.xlsx",
+    "Producción_Fiscalizada_Crudo_2025_QOE5T8F.xlsx",
+    "Producción_Fiscalizada_Crudo_2026_9x9dS8I.xlsx"
+   ],
+   "filas": 2980,
+   "procesado": "2026-12-18T18:58:34"
+  },
+  "anh_gas": {
+   "firma": "682b5d7d562036ca57d3531d74a7d9c0e30b8393",
+   "archivos": [
+    "Produccion_Fiscalizada_Gas_Consolidada_20261125.csv"
+   ],
+   "filas": 1690,
+   "procesado": "2026-12-18T18:55:12"
+  }
+ }
+}
