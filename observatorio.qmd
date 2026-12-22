@@ -19,6 +19,7 @@ pagetitle: "Observatorio Económico Territorial de Colombia. Dorcas Caicedo"
       <div><dt>Contenido</dt><dd>1.899 indicadores de 17 fuentes</dd></div>
       <div><dt>Actualización</dt><dd>Diciembre de 2026</dd></div>
       <div><dt>Derechos</dt><dd>Todos los derechos reservados</dd></div>
+      <div id="obs-visitas" hidden><dt>Visitas a esta página</dt><dd id="obs-visitas-total"></dd></div>
     </dl>
   </div>
 
@@ -58,6 +59,22 @@ pagetitle: "Observatorio Económico Territorial de Colombia. Dorcas Caicedo"
     boton.hidden = true;
     visor.scrollIntoView({ behavior: "smooth", block: "start" });
   });
+})();
+
+// Conteo de visitas de GoatCounter. Si el servicio no responde, la fila queda oculta.
+(function () {
+  var fila = document.getElementById("obs-visitas");
+  var total = document.getElementById("obs-visitas-total");
+  if (!fila || !total || !window.fetch) return;
+  var ruta = encodeURIComponent("/observatorio.html");
+  fetch("https://dorcascaicedo.goatcounter.com/counter/" + ruta + ".json")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (datos) {
+      if (!datos || !datos.count) return;
+      total.textContent = datos.count;
+      fila.hidden = false;
+    })
+    .catch(function () {});
 })();
 </script>
 ```
