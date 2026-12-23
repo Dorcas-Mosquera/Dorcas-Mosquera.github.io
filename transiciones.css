@@ -1,0 +1,43 @@
+/* Estilos de apoyo de transiciones.js (GSAP). Todo depende de la clase "mov", que solo
+   se agrega cuando el visitante acepta movimiento. Sin ella, la pagina queda como siempre. */
+
+/* Evita el parpadeo del titulo antes de que GSAP lo divida. _cabecera.html retira
+   "mov-espera" a los 3 segundos si los scripts no cargan. */
+.mov-espera #contenido h1 { visibility: hidden; }
+.mov .apertura > div, .mov .apertura .retrato, .mov .graf-intro > div { animation: none; }
+
+/* 1. Entrada: el logotipo se dibuja y abre la pagina */
+.intro-espera body::before { content: ""; position: fixed; inset: 0; z-index: 99; background: var(--fondo); }
+.intro { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; background: var(--fondo); overflow: hidden; cursor: pointer; }
+.intro-color { position: absolute; inset: 0; background: var(--turquesa); }
+.intro svg { position: relative; width: min(46vw, 20rem); height: auto; color: var(--turquesa); overflow: visible; }
+
+/* 2. Frase que se ilumina palabra por palabra */
+.mov .agenda .frase { font: 400 clamp(1.25rem, 1.9vw, 1.5rem)/1.45 var(--serif); color: var(--blanco); }
+
+/* 3. Lineas de investigacion en recorrido lateral (solo escritorio) */
+.panorama { padding-top: 1.5rem; }
+.panorama h2 { margin-top: 0; }
+.panorama .lineas { display: flex; gap: 0; width: max-content; }
+.panorama .lineas li { flex: none; width: min(62rem, 78vw); padding-right: 6rem; }
+
+/* 4. Cierre con el nombre en grande */
+.cierre { overflow: hidden; margin: 2.5rem calc(50% - 50vw) 0; padding: 0 var(--margen); text-align: center; white-space: nowrap; font: 500 12.6vw/1.15 var(--serif); letter-spacing: -0.03em; color: var(--turquesa); user-select: none; }
+
+/* Capas propias para lo que se mueve con el scroll: el navegador las desplaza sin volver a pintarlas */
+.mov .estante li, .mov .panorama .lineas, .mov .panorama canvas, .mov .puntos-lienzo canvas { will-change: transform; }
+
+/* GSAP controla el transform mientras anima: sin transiciones CSS encima */
+.mov .animando { transition: none !important; }
+
+@media print {
+  .cierre, .intro { display: none !important; }
+  .mov #contenido h1, .mov [data-gsap], .mov [data-gsap] * { visibility: visible !important; opacity: 1 !important; transform: none !important; clip-path: none !important; }
+}
+
+/* Aviso para quien tiene las animaciones desactivadas en su equipo (movimiento.js) */
+.aviso-movimiento { max-width: 74rem; margin: 0 auto; padding: 0.6rem var(--margen); box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.4rem 1rem; }
+.aviso-movimiento p { margin: 0; color: var(--tinta-2); font-size: 0.92rem; }
+.aviso-movimiento button { min-height: 44px; padding: 0 1.1rem; border: 1px solid var(--aqua); border-radius: 999px; background: transparent; color: var(--menta); font: 600 0.92rem var(--sans); cursor: pointer; }
+.aviso-movimiento button:hover { background: rgba(151, 235, 219, 0.12); }
+@media print { .aviso-movimiento { display: none; } }

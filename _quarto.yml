@@ -18,6 +18,18 @@ project:
     - regiones-doi/
     - fonts/
     - movimiento.js
+    - transiciones.js
+    - puntos.js
+    - inicio.css
+    - municipios.json
+    - series.json
+    - municipios.js
+    - vivos.js
+    - vivos.css
+    - menu.js
+    - menu.css
+    - transiciones.css
+    - gsap/
     - estilos.css
     - interaccion.css
     - iconos/

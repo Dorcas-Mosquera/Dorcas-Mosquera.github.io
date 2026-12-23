@@ -1,0 +1,12 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-regalias" aria-labelledby="vivo-regalias-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-regalias-t">¿En qué departamentos pesan más las regalías?</h3>
+    <p>Cada punto es un municipio. En el mapa se ve dónde están, y al ordenarlos por departamento aparece cuánto dependen de las regalías. En La Guajira el municipio mediano obtuvo de ellas el 29&nbsp;% de sus ingresos entre 2019 y 2024, seguido por Arauca con el 20&nbsp;%.</p>
+    <p>También se ve que dentro de un mismo departamento hay municipios muy dependientes y otros que casi no reciben regalías.</p>
+    <p class="grafico-obra">Relacionado con: <a href="ficha.html">¿Quién paga la transición?</a></p>
+    <p class="grafico-fuente">Elaboración propia con datos del DNP, ejecuciones presupuestales. Diez departamentos con la mediana más alta entre los que tienen cinco municipios o más.</p>
+  </div>
+  <figure class="vivo" data-vivo="regalias"><canvas role="img" aria-label="Puntos que pasan de un mapa de Colombia a filas por departamento, ordenadas por el peso de las regalías en los ingresos municipales. La Guajira tiene la mediana más alta."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

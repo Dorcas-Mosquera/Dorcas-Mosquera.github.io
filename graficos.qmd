@@ -9,11 +9,12 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
   <div class="graf-intro">
     <div>
       <h1>Gráficos y mapas</h1>
-      <p class="columna">25 visualizaciones de mis investigaciones, entre mapas, redes, estudios de eventos y distribuciones. Cada una responde una pregunta y explica lo que muestra. Los resultados de trabajos que aún no han sido publicados pueden cambiar en la versión final.</p>
+      <p class="columna">30 visualizaciones, entre gráficos en movimiento, mapas, redes, estudios de eventos y distribuciones. Cada una responde una pregunta y explica lo que muestra. Los resultados de trabajos que aún no han sido publicados pueden cambiar en la versión final.</p>
     </div>
   </div>
   <div class="filtros" role="group" aria-label="Filtrar gráficos por tema">
-    <button type="button" aria-pressed="true" data-filtro="todos">Todos <span>25</span></button>
+    <button type="button" aria-pressed="true" data-filtro="todos">Todos <span>30</span></button>
+    <button type="button" aria-pressed="false" data-filtro="movimiento">En movimiento <span>5</span></button>
     <button type="button" aria-pressed="false" data-filtro="petroleo">Petróleo, regalías y transición energética <span>5</span></button>
     <button type="button" aria-pressed="false" data-filtro="coca">Regímenes territoriales de la coca <span>5</span></button>
     <button type="button" aria-pressed="false" data-filtro="aspersion-g">Fin de la aspersión aérea <span>3</span></button>
@@ -21,6 +22,22 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
     <button type="button" aria-pressed="false" data-filtro="genero">Violencia sexual armada y embarazo en niñas <span>6</span></button>
     <button type="button" aria-pressed="false" data-filtro="territorio">Presencia estatal y economía del Meta <span>3</span></button>
   </div>
+  <section class="grupo-graficos" data-tema="movimiento" aria-labelledby="g-movimiento">
+  <h2 id="g-movimiento">Gráficos en movimiento</h2>
+```
+
+{{< include _vivos/crudo.qmd >}}
+
+{{< include _vivos/coca.qmd >}}
+
+{{< include _vivos/regalias.qmd >}}
+
+{{< include _vivos/pdet.qmd >}}
+
+{{< include _vivos/primarias.qmd >}}
+
+```{=html}
+  </section>
   <section class="grupo-graficos" data-tema="petroleo" aria-labelledby="g-petroleo">
   <h2 id="g-petroleo">Petróleo, regalías y transición energética</h2>
   <section class="grafico" id="produccion-hab" aria-labelledby="produccion-hab-t">

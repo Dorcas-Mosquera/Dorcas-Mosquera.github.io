@@ -17,26 +17,10 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
     <figure class="retrato retrato-acento"><img class="foto-ponencia" src="img/ponencia.webp" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
   </section>
 
-  <h2>Documentos para leer</h2>
-  <ul class="estante">
-    <li><a href="biblioteca.html"><img src="img/portada-herencia.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Documento de trabajo</span><span class="estante-titulo">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</span></span></a></li>
-    <li><a href="biblioteca.html"><img src="img/portada-informe-meta.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe departamental</span><span class="estante-titulo">Coyuntura económica del Meta 2023-2026</span></span></a></li>
-    <li><a href="biblioteca.html"><img src="img/portada-regiones.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe regional</span><span class="estante-titulo">Coyuntura económica de las regiones de Colombia 2023-2026</span></span></a></li>
-  </ul>
-  <p><a class="enlace-mas" href="biblioteca.html">Ver los 12 documentos en la Biblioteca</a></p>
-
   <section class="agenda">
     <div>
       <h2>Una agenda con hilo conductor</h2>
       <p>Mis investigaciones no son temas sueltos, porque todas indagan la relación entre el Estado, las instituciones, los recursos públicos y el desarrollo económico territorial, y conectan la economía pública con la economía regional para explicar por qué unos territorios desarrollan capacidades productivas y otros no.</p>
-      <div class="agenda-extra">
-        <p>Algunas de las preguntas que guían mi trabajo:</p>
-        <ul class="preguntas">
-          <li>¿Quién paga la transición energética en los municipios petroleros?</li>
-          <li>¿Se tradujo la designación PDET en más actividad económica?</li>
-          <li>¿Cómo se relaciona la presencia del Estado con el crecimiento territorial?</li>
-        </ul>
-      </div>
     </div>
     <ul>
       <li>Presencia del Estado y crecimiento económico</li>
@@ -48,13 +32,62 @@ pagetitle: "Dorcas Caicedo. Economista e investigadora"
     </ul>
   </section>
 
+  <section class="puntos" aria-labelledby="puntos-t">
+    <div class="puntos-lienzo">
+      <canvas role="img" aria-label="Mapa de Colombia en el que cada punto es un municipio. El texto de cada paso describe lo que muestra."></canvas>
+      <p class="puntos-dato" aria-hidden="true"></p>
+    </div>
+    <div class="puntos-pasos">
+      <div class="paso" data-paso="pais">
+        <h2 id="puntos-t">Cada punto es un municipio</h2>
+        <p>Mi unidad de análisis es el municipio, porque allí se ve quién recibe los recursos públicos y quién se queda sin ellos. Este es el país con el que trabajo, y cada pregunta lo ordena de una manera distinta.</p>
+      </div>
+      <div class="paso" data-paso="regalias">
+        <h3>¿Quién paga la transición energética en los municipios petroleros?</h3>
+        <p>El tamaño muestra qué parte de los ingresos de cada municipio vino de las regalías entre 2019 y 2024. En la mitad de ellos fue menos del 5&nbsp;%, mientras que en 38, en coral, fue el 30&nbsp;% o más.</p>
+        <p class="paso-fuente">Datos: DNP, ejecuciones presupuestales. <a href="ficha.html">Ver la investigación</a></p>
+      </div>
+      <div class="paso" data-paso="pdet">
+        <h3>¿Se tradujo la designación PDET en más actividad económica?</h3>
+        <p>En 2017 se designaron 170 municipios para los Programas de Desarrollo con Enfoque Territorial, que aparecen aquí en coral.</p>
+        <p class="paso-fuente">Datos: Decreto 893 de 2017.</p>
+      </div>
+      <div class="paso" data-paso="brecha">
+        <h3>La distancia que ya existía</h3>
+        <p>Al ordenarlos por valor agregado por habitante, el municipio PDET mediano produjo 13,8 millones de pesos en 2023 y el resto 19,1 millones. Esa brecha es anterior al programa, por lo que no mide su efecto, y para estimarlo comparo la evolución de los PDET con la de otros municipios afectados por el conflicto.</p>
+        <p class="paso-fuente">Datos: DANE, valor agregado municipal, pesos corrientes. <a href="trabajo-pdet.html">Ver la investigación</a></p>
+      </div>
+      <div class="paso paso-largo" data-paso="coca">
+        <div class="paso-fijo">
+        <h3>¿Cómo cambió el mapa de la coca en dos décadas?</h3>
+        <p>El área sembrada bajó hasta 2012 y después se multiplicó por cinco, mientras el número de municipios con cultivos disminuyó. Es decir, hay más coca en menos municipios.</p>
+        <p class="paso-fuente">Datos: SIMCI (UNODC), en TerriData del DNP, 2002-2023. <a href="trabajo-regimen.html">Ver la investigación</a></p>
+        </div>
+      </div>
+      <div class="paso" data-paso="fin">
+        <h3>¿Cómo se relaciona la presencia del Estado con el crecimiento territorial?</h3>
+        <p>Esta investigación está en curso.</p>
+        <p class="paso-fuente"><a href="investigacion.html">Ver todas las investigaciones</a></p>
+      </div>
+    </div>
+  </section>
+
+  <h2>Documentos para leer</h2>
+  <ul class="estante">
+    <li><a href="biblioteca.html"><img src="img/portada-herencia.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Documento de trabajo</span><span class="estante-titulo">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-informe-meta.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe departamental</span><span class="estante-titulo">Coyuntura económica del Meta 2023-2026</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-regiones.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe regional</span><span class="estante-titulo">Coyuntura económica de las regiones de Colombia 2023-2026</span></span></a></li>
+  </ul>
+  <p><a class="enlace-mas" href="biblioteca.html">Ver los 12 documentos en la Biblioteca</a></p>
+
+
   <h2>Gráficos destacados</h2>
   <ul class="vitrina">
     <li><a href="graficos.html#vulnerabilidad"><img src="img/g-vulnerabilidad.webp" width="1120" height="1400" alt="" loading="lazy"><span>¿Qué municipios son más vulnerables a la caída de las regalías?</span></a></li>
     <li><a href="graficos.html#cuerdas"><img src="img/g-cuerdas.webp" width="1445" height="1600" alt="" loading="lazy"><span>¿Entre qué regiones se sincronizan los cultivos de coca?</span></a></li>
     <li><a href="graficos.html#bivariado"><img src="img/g-bivariado.webp" width="1600" height="1269" alt="" loading="lazy"><span>¿Dónde coinciden el legado de la guerra, el embarazo en niñas y el silencio?</span></a></li>
   </ul>
-  <p><a class="enlace-mas" href="graficos.html">Ver los 25 gráficos</a></p>
+  <p><a class="enlace-mas" href="graficos.html">Ver los 30 gráficos</a></p>
 
   <h2>Observatorio económico</h2>
   <div class="obs-franja">

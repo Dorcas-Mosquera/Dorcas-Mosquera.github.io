@@ -1,0 +1,12 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-pdet" aria-labelledby="vivo-pdet-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-pdet-t">¿Se ha acercado la economía de los municipios PDET a la del resto?</h3>
+    <p>Los municipios se ordenan según su valor agregado por habitante, donde 100 es el municipio mediano del país en cada año. El municipio PDET mediano estaba en 73 en 2011 y en 76 en 2023, de modo que la distancia casi no cambió en doce años.</p>
+    <p>Esta comparación describe a los dos grupos, pero no mide el efecto del programa, porque los PDET se eligieron por ser distintos.</p>
+    <p class="grafico-obra">Relacionado con: <a href="trabajo-pdet.html">Designación sin ejecución</a></p>
+    <p class="grafico-fuente">Elaboración propia con datos del DANE, valor agregado municipal, y la lista del Decreto 893 de 2017.</p>
+  </div>
+  <figure class="vivo" data-vivo="pdet"><canvas role="img" aria-label="Dos nubes de puntos animadas entre 2011 y 2023, una con los municipios PDET y otra con el resto. La mediana PDET se mantiene cerca de 75 y la del resto cerca de 105."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

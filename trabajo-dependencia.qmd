@@ -35,5 +35,12 @@ pagetitle: "Dependencia extractiva y resiliencia territorial. Dorcas Caicedo"
       </dl>
     </aside>
   </div>
+  <h2>Los datos en movimiento</h2>
+  <p class="columna nota">Contexto elaborado con datos públicos. No son los resultados del trabajo.</p>
+```
+
+{{< include _vivos/primarias.qmd >}}
+
+```{=html}
 </main>
 ```

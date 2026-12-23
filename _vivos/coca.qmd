@@ -1,0 +1,12 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-coca" aria-labelledby="vivo-coca-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-coca-t">¿Dónde se ha concentrado la coca desde 2002?</h3>
+    <p>El tamaño de cada círculo es el área sembrada en el municipio. El total llegó a su punto más bajo en 2012 y desde entonces se multiplicó por cinco, mientras el número de municipios con cultivos pasaba de 200 en 2012 a 179 en 2023.</p>
+    <p class="destacado"><strong>253 mil</strong> hectáreas sembradas en 2023.</p>
+    <p class="grafico-obra">Relacionado con: <a href="trabajo-regimen.html">Del régimen al territorio</a></p>
+    <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC), publicados en TerriData del DNP, 2002-2023.</p>
+  </div>
+  <figure class="vivo" data-vivo="coca"><canvas role="img" aria-label="Mapa animado de Colombia con las hectáreas de coca por municipio entre 2002 y 2023. En los últimos años los círculos más grandes están en el Catatumbo, el Pacífico sur y Putumayo."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

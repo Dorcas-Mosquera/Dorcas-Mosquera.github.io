@@ -1,0 +1,84 @@
+/* Composicion de Inicio. Cada seccion tiene su propia forma: menos cajas iguales, mas escala. */
+
+.apertura ~ h2, .apertura ~ section > h2, .agenda h2, .paso h2, #contenido #lineas { font-size: clamp(2rem, 4.2vw, 3.3rem); line-height: 1.05; letter-spacing: -0.02em; }
+.apertura ~ h2 { margin-top: 4rem; margin-bottom: 1.5rem; }
+
+/* Escena de municipios: texto que avanza junto a un lienzo fijo */
+.puntos { margin: 3rem calc(50% - 50vw) 0; padding: 0 max(var(--margen), calc(50vw - 37rem + var(--margen))); }
+.puntos-lienzo { display: none; }
+.paso { max-width: 34rem; padding: 1rem 0; }
+.paso h2 { margin: 0 0 1rem; }
+.paso h3 { font-size: clamp(1.6rem, 2.7vw, 2.2rem); line-height: 1.12; letter-spacing: -0.015em; margin: 0 0 0.9rem; }
+.paso p { color: var(--tinta); font-size: 1.05rem; }
+.paso .paso-fuente { color: var(--tinta-2); font-size: 0.88rem; }
+.con-puntos .puntos { display: grid; grid-template-columns: minmax(0, 24rem) minmax(0, 1fr); gap: 2rem; }
+.con-puntos .puntos-lienzo { display: block; position: sticky; top: 0; height: 100vh; order: 2; margin-right: calc(-1 * max(0px, 50vw - 37rem)); }
+.puntos-lienzo canvas { display: block; width: 100%; height: 100%; }
+.puntos-dato { position: absolute; left: 0; top: 0; margin: 0; padding: 0.4rem 0.65rem; background: var(--menta); color: var(--marino); border-radius: 4px; font: 500 0.85rem/1.3 var(--sans); pointer-events: none; opacity: 0; max-width: 15rem; width: max-content; }
+.con-puntos .paso { min-height: 78vh; display: flex; flex-direction: column; justify-content: center; }
+.con-puntos .paso-largo { min-height: 170vh; justify-content: flex-start; }
+.con-puntos .paso-fijo { position: sticky; top: 28vh; }
+
+@media (max-width: 980px) {
+  .con-puntos .puntos { display: block; padding: 0; }
+  .con-puntos .puntos-lienzo { top: 6.4rem; height: 48vh; margin: 0; background: var(--fondo); z-index: 2; border-bottom: 1px solid var(--linea); }
+  .con-puntos .paso { min-height: 56vh; padding: 1.5rem var(--margen); max-width: none; justify-content: flex-start; }
+  .con-puntos .paso-largo { min-height: 120vh; }
+  .con-puntos .paso-fijo { top: calc(48vh + 8rem); }
+}
+
+/* Documentos: las portadas mandan, en escalera y sin caja */
+.estante { gap: 2.5rem; margin-bottom: 2rem; }
+.estante a { display: block; height: auto; padding: 0; background: none; border: 0; border-radius: 0; }
+.estante img { border-radius: 2px; box-shadow: 0 24px 50px -22px rgba(0, 0, 0, 0.75); }
+.estante-texto { padding-top: 1rem; }
+.estante-titulo { font-size: 1.25rem; line-height: 1.25; text-wrap: balance; }
+@media (min-width: 981px) {
+  .estante { grid-template-columns: 1.25fr 1fr 0.8fr; align-items: end; }
+}
+@media (max-width: 980px) {
+  .estante a { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1.25rem; align-items: end; }
+}
+
+/* Efecto espejo: las portadas y el nombre del cierre se reflejan en el piso.
+   Es solo decorativo y no agrega elementos. Firefox no lo admite y muestra la version sin reflejo. */
+.estante a { display: flex; flex-direction: column-reverse; }
+.estante-texto { padding: 0 0 1.1rem; }
+.estante img { box-shadow: none; -webkit-box-reflect: below 5px linear-gradient(transparent 68%, rgba(0, 0, 0, 0.42)); }
+.estante { margin-bottom: 8rem; }
+.cierre { -webkit-box-reflect: below -3.4vw linear-gradient(transparent 35%, rgba(0, 0, 0, 0.38)); margin-bottom: 4.5vw !important; }
+@media (max-width: 980px) {
+  .estante { gap: 5.2rem; margin-bottom: 5.5rem; }
+  .estante a { display: grid; }
+  .estante-texto { padding: 0; }
+  .estante img { -webkit-box-reflect: below 4px linear-gradient(transparent 70%, rgba(0, 0, 0, 0.42)); }
+}
+@media print { .estante img, .cierre { -webkit-box-reflect: unset; } }
+
+/* Graficos destacados: uno principal y dos de apoyo */
+@media (min-width: 981px) {
+  .vitrina { grid-template-columns: 1.55fr 1fr; grid-template-rows: 1fr 1fr; gap: 1.25rem; }
+  .vitrina li:first-child { grid-row: 1 / 3; }
+  .vitrina li:first-child img { height: 38rem; }
+  .vitrina li:first-child span { font-size: 1.6rem; line-height: 1.2; padding: 1.3rem 1.5rem 1.5rem; }
+}
+.vitrina a { border: 0; border-radius: 4px; }
+
+/* Lineas de investigacion: mapa real y titulo grande, sin tarjeta */
+#contenido .apertura ~ .lineas, #contenido .apertura ~ section > .lineas { gap: 2.5rem; }
+.linea-mapa { min-height: 13rem; }
+.lineas li:has(.linea-mapa) { background: none; border: 0; box-shadow: none; border-radius: 0; padding: 0; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.5rem; align-items: center; }
+.lineas li:has(.linea-mapa):hover { transform: none; box-shadow: none; }
+.lineas li:has(.linea-mapa)::after, .lineas li:has(.linea-mapa) h3::before { content: none; }
+.lineas li:has(.linea-mapa) h3 { display: block; padding: 0; font-size: clamp(1.45rem, 2.9vw, 2.5rem); line-height: 1.08; letter-spacing: -0.015em; margin-bottom: 0.8rem; }
+.lineas li:has(.linea-mapa) p { padding: 0; font-size: 1.05rem; }
+.linea-mapa { margin: 0; overflow: hidden; }
+.linea-mapa canvas { display: block; width: 100%; height: clamp(13rem, 52vh, 27rem); }
+.lineas .linea-pie { margin-top: 0.8rem; font-size: 0.88rem !important; }
+.linea-pie::before { content: ""; display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 50%; background: var(--punto); margin-right: 0.45rem; }
+@media (max-width: 980px) {
+  .lineas:has(.linea-mapa) { grid-template-columns: 1fr; }
+  .linea-mapa canvas { height: 13rem; }
+  .lineas li:has(.linea-mapa) { grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.1rem; }
+}
+@media print { .puntos-lienzo, .linea-mapa { display: none !important; } .con-puntos .paso { min-height: 0; } }

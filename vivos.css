@@ -1,0 +1,15 @@
+/* Graficos en movimiento (vivos.js) */
+.grafico-vivo { background: none; border: 0; border-top: 1px solid var(--linea); border-radius: 0; padding: 2rem 0; }
+.vivo { margin: 0; min-width: 0; }
+.vivo canvas { display: block; width: 100%; height: min(74vh, 38rem); touch-action: pan-y; }
+.vivo-caja { position: relative; }
+.vivo-dato { position: absolute; left: 0; top: 0; margin: 0; padding: 0.4rem 0.65rem; background: var(--menta); color: var(--marino); border-radius: 4px; font: 500 0.85rem/1.3 var(--sans); pointer-events: none; opacity: 0; max-width: 15rem; width: max-content; }
+.vivo-mandos { display: flex; align-items: center; gap: 0.9rem; margin-top: 0.75rem; }
+.vivo-mandos button { flex: none; min-height: 44px; padding: 0 1.1rem; border-radius: 999px; border: 1px solid var(--aqua); background: transparent; color: var(--menta); font: 600 0.92rem var(--sans); cursor: pointer; transition: background-color 180ms var(--ease), color 180ms var(--ease); }
+.vivo-mandos button:hover { background: rgba(151, 235, 219, 0.12); }
+.vivo-mandos button[aria-pressed="true"] { background: var(--turquesa); border-color: var(--turquesa); color: var(--marino); }
+.vivo-mandos .vivo-reproducir { min-width: 7.6rem; }
+.vivo-mandos input { flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--turquesa); cursor: pointer; }
+.vivo-mandos output { flex: none; min-width: 3rem; font: 500 1.15rem var(--serif); color: var(--blanco); text-align: right; }
+@media (max-width: 980px) { .vivo canvas { height: 27rem; } }
+@media print { .vivo { display: none; } }

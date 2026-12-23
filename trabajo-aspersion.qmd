@@ -40,5 +40,12 @@ pagetitle: "Fin de la aspersión aérea y consolidación de núcleos cocaleros e
       </dl>
     </aside>
   </div>
+  <h2>Los datos en movimiento</h2>
+  <p class="columna nota">Contexto elaborado con datos públicos. No son los resultados del trabajo.</p>
+```
+
+{{< include _vivos/coca.qmd >}}
+
+```{=html}
 </main>
 ```

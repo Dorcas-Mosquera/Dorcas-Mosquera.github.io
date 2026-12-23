@@ -27,6 +27,24 @@
     cab.querySelectorAll(".nav a").forEach(function (a) { a.addEventListener("click", cerrar); });
   }
 
+  // Si el equipo pide menos movimiento el sitio se queda quieto, pero la persona puede decidir otra cosa.
+  // La eleccion se guarda en su navegador y la lee _cabecera.html al cargar cada pagina.
+  var raiz = document.documentElement;
+  if (raiz.classList.contains("pide-calma")) {
+    var activas = raiz.classList.contains("mov"), aviso = document.createElement("div"), cambiar = document.createElement("button");
+    aviso.className = "aviso-movimiento";
+    if (!activas) aviso.innerHTML = "<p>Tu equipo tiene desactivadas las animaciones, por eso el sitio se ve quieto.</p>";
+    cambiar.type = "button";
+    cambiar.textContent = activas ? "Quitar animaciones" : "Ver con animaciones";
+    cambiar.addEventListener("click", function () {
+      try { localStorage.setItem("animaciones", activas ? "no" : "si"); sessionStorage.removeItem("entrada"); } catch (e) {}
+      window.scrollTo(0, 0);
+      location.reload();
+    });
+    aviso.appendChild(cambiar);
+    document.querySelector("header.plancha").after(aviso);
+  }
+
   // Fotos y graficos: al tocarlos se abren ampliados como tarjeta, sin mover la pagina.
   var fotos = document.querySelectorAll(".galeria img, .grafico img");
   if (fotos.length && typeof HTMLDialogElement === "function") {
@@ -161,9 +179,10 @@
     });
   }
 
-  var reducir = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reducir = raiz.classList.contains("pide-calma") && !raiz.classList.contains("mov");
   var sel = "main h2, .cabeza-pagina, .lineas li, .trabajo, .grafico, .graf-indice li, .hitos li, .glosario div, .leyenda, .contacto, .galeria img, .perfil-largo, .herramientas span, .cifras div, .metodos li, .vitrina li, .agenda li";
-  var els = document.querySelectorAll(sel);
+  // Lo marcado con data-gsap lo anima transiciones.js.
+  var els = Array.prototype.filter.call(document.querySelectorAll(sel), function (el) { return !el.closest("[data-gsap]"); });
   if (reducir || !("IntersectionObserver" in window)) return;
   document.documentElement.classList.add("anima");
   var grupos = new Map();

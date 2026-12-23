@@ -1,0 +1,12 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-primarias" aria-labelledby="vivo-primarias-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-primarias-t">¿Cómo es la economía de los municipios petroleros?</h3>
+    <p>Cada círculo es un municipio y su tamaño es la población. Hacia la derecha están los que dependen más de las actividades primarias, que incluyen el agro y la minería, y hacia arriba los de mayor valor agregado por habitante. En coral aparecen los que produjeron crudo entre 2013 y 2025.</p>
+    <p>En 2011 el municipio petrolero mediano tenía un valor agregado por habitante 76&nbsp;% mayor que el municipio mediano del país, y en 2023 esa ventaja se había reducido al 44&nbsp;%.</p>
+    <p class="grafico-obra">Relacionado con: <a href="trabajo-dependencia.html">Dependencia extractiva y resiliencia territorial</a></p>
+    <p class="grafico-fuente">Elaboración propia con datos del DANE, valor agregado municipal, de la ANH y del DNP.</p>
+  </div>
+  <figure class="vivo" data-vivo="primarias"><canvas role="img" aria-label="Círculos animados entre 2011 y 2023 que cruzan el peso de las actividades primarias con el valor agregado por habitante. Los municipios petroleros están arriba y a la derecha, y con los años se acercan al resto."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```
