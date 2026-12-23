@@ -40,20 +40,20 @@
   .estante a { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 1.25rem; align-items: end; }
 }
 
-/* Efecto espejo: las portadas y el nombre del cierre se reflejan en el piso.
+/* Efecto espejo: las portadas se reflejan en el piso.
    Es solo decorativo y no agrega elementos. Firefox no lo admite y muestra la version sin reflejo. */
 .estante a { display: flex; flex-direction: column-reverse; }
 .estante-texto { padding: 0 0 1.1rem; }
 .estante img { box-shadow: none; -webkit-box-reflect: below 5px linear-gradient(transparent 68%, rgba(0, 0, 0, 0.42)); }
 .estante { margin-bottom: 8rem; }
-.cierre { -webkit-box-reflect: below -3.4vw linear-gradient(transparent 35%, rgba(0, 0, 0, 0.38)); margin-bottom: 4.5vw !important; }
+.cierre { margin-bottom: 1rem !important; }
 @media (max-width: 980px) {
   .estante { gap: 5.2rem; margin-bottom: 5.5rem; }
   .estante a { display: grid; }
   .estante-texto { padding: 0; }
   .estante img { -webkit-box-reflect: below 4px linear-gradient(transparent 70%, rgba(0, 0, 0, 0.42)); }
 }
-@media print { .estante img, .cierre { -webkit-box-reflect: unset; } }
+@media print { .estante img { -webkit-box-reflect: unset; } }
 
 /* Graficos destacados: uno principal y dos de apoyo */
 @media (min-width: 981px) {

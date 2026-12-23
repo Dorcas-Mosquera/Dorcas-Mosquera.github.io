@@ -21,8 +21,9 @@
 .panorama .lineas { display: flex; gap: 0; width: max-content; }
 .panorama .lineas li { flex: none; width: min(62rem, 78vw); padding-right: 6rem; }
 
-/* 4. Cierre con el nombre en grande */
-.cierre { overflow: hidden; margin: 2.5rem calc(50% - 50vw) 0; padding: 0 var(--margen); text-align: center; white-space: nowrap; font: 500 12.6vw/1.15 var(--serif); letter-spacing: -0.03em; color: var(--turquesa); user-select: none; }
+/* 4. Cierre: el nombre como firma, en letra ligera y alineado con el contenido */
+@font-face { font-family: "Spectral"; font-weight: 300; font-style: normal; font-display: swap; src: url("fonts/spectral-300-latin.woff2") format("woff2"); unicode-range: U+0000-00FF; }
+.cierre { overflow: hidden; margin: 2rem 0 0; white-space: nowrap; font: 300 clamp(1.9rem, 3.6vw, 2.9rem)/1.2 var(--serif); letter-spacing: -0.01em; color: var(--aqua); user-select: none; }
 
 /* Capas propias para lo que se mueve con el scroll: el navegador las desplaza sin volver a pintarlas */
 .mov .estante li, .mov .panorama .lineas, .mov .panorama canvas, .mov .puntos-lienzo canvas { will-change: transform; }
