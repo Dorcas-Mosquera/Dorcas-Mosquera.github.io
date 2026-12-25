@@ -71,6 +71,62 @@
       } };
     },
 
+    /* Rosa de Nightingale: un petalo por anio. El area de cada franja es proporcional a las hectareas,
+       por eso el radio crece con la raiz cuadrada del acumulado. "capas" permite ver una region sola. */
+    rosa: function (d) {
+      var capas = [
+        { n: "Meta y Guaviare", c: CORAL, dep: ["Meta", "Guaviare"] },
+        { n: "Putumayo y Caquetá", c: [0, 134, 173], dep: ["Putumayo", "Caquetá"] },
+        { n: "Norte de Santander", c: [218, 248, 227], dep: ["Norte de Santander"] },
+        { n: "Pacífico", c: TURQUESA, dep: ["Nariño", "Cauca", "Chocó", "Valle del Cauca"] },
+        { n: "Resto del país", c: APAGADO, dep: [] }
+      ], N = d.anios.length, paso = 2 * Math.PI / N, tope = Math.max.apply(null, d.totales);
+      capas.forEach(function (k) {
+        k.v = d.anios.map(function (_, a) { return d.lista.reduce(function (s, m) { return s + (m.coca && k.dep.indexOf(m.depto) >= 0 ? m.coca[a] || 0 : 0); }, 0); });
+      });
+      // El resto sale del total nacional, asi incluye las areas que no pertenecen a un municipio.
+      capas[4].v = d.totales.map(function (t, a) { return t - capas.slice(0, 4).reduce(function (s, k) { return s + k.v[a]; }, 0); });
+      var G = { anios: d.anios, ritmo: 0.42, capas: capas, pesos: capas.map(function () { return 1; }), tabla: function () {
+        return [["Año"].concat(capas.map(function (k) { return k.n; }), "Total")].concat(d.anios.map(function (a, i) {
+          return [String(a)].concat(capas.map(function (k) { return es(k.v[i]); }), es(d.totales[i]));
+        }));
+      }, dibujar: function (g, w, h, t) {
+        var chico = w < 520, aire = chico ? 20 : 26, lado = chico ? 36 : 42, actual = Math.round(t), zonas = [];
+        // Radios que ocupa la rosa: 1 arriba, 0,82 a la izquierda y 0,63 a la derecha y abajo. El anio va en la esquina libre.
+        var R = Math.min((w - 2 * lado) / 1.45, (h - 2 * aire) / 1.63), cx = (w - R * 1.45) / 2 + R * 0.82, cy = (h - R * 1.63) / 2 + R, radio = function (v) { return R * Math.sqrt(v / tope); };
+        g.lineWidth = 1; g.strokeStyle = "rgba(151,235,219,.28)";
+        g.beginPath(); g.arc(cx, cy, radio(100000), 0, 6.2832); g.stroke();
+        d.anios.forEach(function (anio, i) {
+          var crece = U.suave(t - i + 1); if (!crece) return;
+          var a0 = -Math.PI / 2 + i * paso, a1 = a0 + paso, medio = a0 + paso / 2, suma = 0, r0 = 0;
+          capas.forEach(function (k, j) {
+            var v = k.v[i] * G.pesos[j] * crece; if (v <= 0) return;
+            suma += v;
+            var r1 = radio(suma), b0 = r0;
+            g.beginPath(); g.arc(cx, cy, r1, a0, a1); if (b0) g.arc(cx, cy, b0, a1, a0, true); else g.lineTo(cx, cy); g.closePath();
+            g.fillStyle = rgb(k.c); g.fill(); g.strokeStyle = "#00253a"; g.lineWidth = chico ? 1 : 1.5; g.stroke();
+            zonas.push({ x: cx + Math.cos(medio) * (b0 + r1) / 2, y: cy + Math.sin(medio) * (b0 + r1) / 2, r: (r1 - b0) / 2,
+              dentro: function (x, y) { var q = Math.hypot(x - cx, y - cy), f = (Math.atan2(y - cy, x - cx) + Math.PI / 2 + 2 * Math.PI) % (2 * Math.PI); return q >= b0 && q < r1 && Math.floor(f / paso) === i; },
+              t: function () { return k.n + ", " + anio + ": " + es(k.v[i]) + " hectáreas, " + es(100 * k.v[i] / d.totales[i], 1) + " % del país"; } });
+            r0 = r1;
+          });
+          if (i === actual) { g.beginPath(); g.arc(cx, cy, r0 + 3, a0 + 0.02, a1 - 0.02); g.strokeStyle = "#fff"; g.lineWidth = 2; g.stroke(); }
+          if (chico && i % 5 && i !== N - 1 && i !== actual) return;
+          if (chico && i === N - 2 && actual === i) return;
+          var rt = Math.max(r0, R * 0.36) + (chico ? 13 : 18);
+          g.globalAlpha = crece;
+          texto(g, String(anio), cx + Math.cos(medio) * rt, cy + Math.sin(medio) * rt + 4, (i === actual ? "700 " : "500 ") + (chico ? 11 : 12.5) + "px " + U.SANS, i === actual ? "#fff" : GRIS, "center");
+          g.globalAlpha = 1;
+        });
+        var visto = capas.reduce(function (s, k, j) { return s + k.v[actual] * G.pesos[j]; }, 0), y = chico ? 36 : 76;
+        texto(g, String(d.anios[actual]), w - 8, y, "500 " + (chico ? 44 : 84) + "px " + U.SERIF, "#fff", "right");
+        texto(g, es(visto / 1000, visto < 10000 ? 1 : 0) + " mil hectáreas", w - 8, y + (chico ? 20 : 28), "500 " + (chico ? 13 : 16) + "px " + U.SANS, "#e3f1ee", "right");
+        texto(g, "Círculo: 100 mil hectáreas", cx, cy + radio(100000) + 16, "400 " + (chico ? 11 : 12) + "px " + U.SANS, GRIS, "center");
+        return zonas;
+      } };
+      return G;
+    },
+
     regalias: function (d) {
       var grupos = {};
       d.lista.forEach(function (m) { if (m.regalias !== null) (grupos[m.depto] = grupos[m.depto] || []).push(m.regalias); });
@@ -178,6 +234,38 @@
       repro.addEventListener("click", function () { if (reloj) parar(); else { if (t >= fin) t = 0; correr(fin); } });
       barra.addEventListener("input", function () { parar(); t = Number(barra.value); pintar(); });
     }
+    // Capas: la leyenda son botones que dejan una sola region, medida desde el centro.
+    if (G.capas) {
+      var leyenda = document.createElement("div"), todas = boton("Todas"), animo = 0;
+      leyenda.className = "vivo-capas"; leyenda.setAttribute("role", "group"); leyenda.setAttribute("aria-label", "Ver una región: " + titulo);
+      var filtros = [todas].concat(G.capas.map(function (k) { var b = boton(k.n), m = document.createElement("i"); m.style.background = rgb(k.c); b.prepend(m); return b; }));
+      filtros.forEach(function (b, n) {
+        b.setAttribute("aria-pressed", String(!n));
+        b.addEventListener("click", function () {
+          filtros.forEach(function (o) { o.setAttribute("aria-pressed", String(o === b)); });
+          var de = G.pesos.slice(), a = G.capas.map(function (_, j) { return !n || j === n - 1 ? 1 : 0; }), inicio = performance.now();
+          dato.style.opacity = 0; cancelAnimationFrame(animo);
+          (function mover(ahora) {
+            var k = U.animar ? U.suave((ahora - inicio) / 600) : 1;
+            G.pesos = a.map(function (v, j) { return mezclar(de[j], v, k); });
+            pintar();
+            if (k < 1) animo = requestAnimationFrame(mover);
+          })(inicio);
+        });
+        leyenda.append(b);
+      });
+      caja.before(leyenda);
+    }
+    if (G.tabla) {
+      var det = document.createElement("details"), res = document.createElement("summary"), marco = document.createElement("div"), tabla = document.createElement("table");
+      det.className = "vivo-tabla"; res.textContent = "Ver los datos en una tabla (hectáreas)";
+      marco.tabIndex = 0; marco.setAttribute("role", "region"); marco.setAttribute("aria-label", "Datos: " + titulo);
+      G.tabla().forEach(function (f, i) {
+        var tr = (i ? tabla.tBodies[0] || tabla.createTBody() : tabla.createTHead()).insertRow();
+        f.forEach(function (v, j) { var c = document.createElement(i && j ? "td" : "th"); if (!i || !j) c.scope = i ? "row" : "col"; c.textContent = v; tr.append(c); });
+      });
+      marco.append(tabla); det.append(res, marco); fig.append(det);
+    }
     function pintar() {
       if (!w) return;
       g.clearRect(0, 0, w, h);
@@ -202,12 +290,12 @@
       if (reloj) return;
       var r = c.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, mejor = null, dist = 16;
       zonas.forEach(function (z) {
-        var q = z.r === undefined ? (Math.abs(z.x - x) < z.w && Math.abs(z.y - y) < z.h ? 0 : 99) : Math.hypot(z.x - x, z.y - y) - z.r;
+        var q = z.dentro ? (z.dentro(x, y) ? 0 : 99) : z.r === undefined ? (Math.abs(z.x - x) < z.w && Math.abs(z.y - y) < z.h ? 0 : 99) : Math.hypot(z.x - x, z.y - y) - z.r;
         if (q < dist) { dist = q; mejor = z; }
       });
       if (!mejor) { dato.style.opacity = 0; return; }
       dato.textContent = mejor.t();
-      dato.style.transform = "translate(" + Math.max(4, Math.min(w - dato.offsetWidth - 4, mejor.x - dato.offsetWidth / 2)) + "px," + Math.max(4, mejor.y - (mejor.r || mejor.h) - dato.offsetHeight - 6) + "px)";
+      dato.style.transform = "translate(" + Math.max(4, Math.min(w - dato.offsetWidth - 4, mejor.x - dato.offsetWidth / 2)) + "px," + Math.max(4, mejor.y - (mejor.dentro ? 8 : mejor.r || mejor.h) - dato.offsetHeight - 6) + "px)";
       dato.style.opacity = 1;
     }
     c.addEventListener("pointermove", consultar); c.addEventListener("pointerdown", consultar);

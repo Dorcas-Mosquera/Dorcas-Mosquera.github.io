@@ -25,6 +25,14 @@ project:
     - series.json
     - municipios.js
     - vivos.js
+    - empresa.js
+    - valoracion.js
+    - islas.js
+    - mundo.json
+    - violencias.js
+    - red.js
+    - sunburst.js
+    - departamentos.json
     - vivos.css
     - menu.js
     - menu.css

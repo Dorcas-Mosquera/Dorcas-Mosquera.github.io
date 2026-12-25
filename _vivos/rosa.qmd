@@ -1,0 +1,13 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-rosa" aria-labelledby="vivo-rosa-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-rosa-t">¿Cómo cambió de región la coca en dos décadas?</h3>
+    <p>Cada pétalo es un año y su área representa las hectáreas sembradas en el país. Los pétalos se encogen hasta 2012 y después vuelven a crecer, hasta que el de 2023 supera en más del doble al de 2002.</p>
+    <p>También cambió el lugar de los cultivos. Meta y Guaviare reunían el 36&nbsp;% del área en 2002 y apenas el 3&nbsp;% en 2023, mientras los cuatro departamentos del Pacífico pasaron del 17&nbsp;% al 42&nbsp;%.</p>
+    <p>La forma se inspira en el diagrama que Florence Nightingale publicó en 1858 sobre la mortalidad del ejército británico en la guerra de Crimea.</p>
+    <p class="grafico-obra">Relacionado con: <a href="trabajo-regimen.html">Del régimen al territorio</a></p>
+    <p class="grafico-fuente">Elaboración propia con datos del SIMCI (UNODC), publicados en TerriData del DNP, 2002-2023. Pacífico agrupa a Nariño, Cauca, Chocó y Valle del Cauca.</p>
+  </div>
+  <figure class="vivo" data-vivo="rosa"><canvas role="img" aria-label="Rosa de Nightingale con las hectáreas de coca por año entre 2002 y 2023, divididas por región. El área baja hasta 2012 y luego crece hasta 253 mil hectáreas en 2023, con el Pacífico como la región más grande."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

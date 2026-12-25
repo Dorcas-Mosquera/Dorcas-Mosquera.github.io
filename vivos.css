@@ -11,5 +11,47 @@
 .vivo-mandos .vivo-reproducir { min-width: 7.6rem; }
 .vivo-mandos input { flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--turquesa); cursor: pointer; }
 .vivo-mandos output { flex: none; min-width: 3rem; font: 500 1.15rem var(--serif); color: var(--blanco); text-align: right; }
+.vivo-capas { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.75rem; }
+.vivo-capas button { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 0.9rem; border-radius: 999px; border: 1px solid var(--linea); background: transparent; color: var(--tinta); font: 500 0.88rem var(--sans); cursor: pointer; transition: background-color 180ms var(--ease), border-color 180ms var(--ease); }
+.vivo-capas button:hover { background: rgba(151, 235, 219, 0.12); }
+.vivo-capas button[aria-pressed="true"] { border-color: var(--menta); background: rgba(151, 235, 219, 0.16); color: var(--blanco); }
+.vivo-capas i { width: 0.75rem; height: 0.75rem; border-radius: 2px; }
+.vivo-capas button:focus-visible, .vivo-tabla summary:focus-visible, .vivo-tabla div:focus-visible { outline: 3px solid var(--turquesa); outline-offset: 3px; }
+.vivo-tabla { margin-top: 0.75rem; font-size: 0.88rem; }
+.vivo-tabla summary { padding: 0.7rem 0; cursor: pointer; color: var(--aqua); }
+.vivo-tabla div { overflow-x: auto; }
+.vivo-tabla table { width: 100%; border-collapse: collapse; }
+.vivo-tabla th, .vivo-tabla td { padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--linea); text-align: right; font-weight: 400; }
+.vivo-tabla th:first-child { text-align: left; }
+.vivo-tabla thead th { font-weight: 600; vertical-align: bottom; }
 @media (max-width: 980px) { .vivo canvas { height: 27rem; } }
 @media print { .vivo { display: none; } }
+
+/* Graficos de valoracion (valoracion.js) */
+.vivo[data-valor] canvas { height: min(62vh, 31rem); }
+.vivo[data-valor] canvas:focus-visible { outline: 2px solid var(--aqua); outline-offset: 4px; }
+.vivo-voz { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.valor-aviso { margin: 0 0 0.9rem; padding-left: 0.7rem; font: 500 0.85rem/1.4 var(--sans); color: var(--aqua); border-left: 2px solid var(--coral); }
+.valor-panel { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; margin-top: 0.5rem; }
+.valor-panel .vivo-mandos { grid-column: 1 / -1; }
+.valor-rango { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 0.75rem; margin-top: 0.5rem; font-size: 0.9rem; color: var(--tinta-2); }
+.valor-rango input { grid-column: 1 / -1; grid-row: 2; width: 100%; height: 44px; margin: 0; accent-color: var(--turquesa); cursor: pointer; }
+.valor-rango output { font: 500 1.1rem var(--serif); color: var(--blanco); }
+.valor-opciones { flex-wrap: wrap; gap: 0.5rem; }
+.valor-opciones span { font-size: 0.9rem; color: var(--tinta-2); margin-right: 0.25rem; }
+.vivo-mandos .valor-letra { min-width: 44px; padding: 0; }
+.vivo-mandos button[aria-disabled="true"] { cursor: not-allowed; }
+.valor-lectura { margin: 1rem 0 0; padding: 0; list-style: none; min-height: 4.5em; font: 400 1.05rem/1.5 var(--serif); color: var(--tinta); }
+.valor-lectura li + li { margin-top: 0.3rem; }
+.valor-tabla { margin-top: 0.5rem; font-size: 0.88rem; color: var(--tinta-2); }
+.valor-tabla summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--aqua); cursor: pointer; text-decoration: underline; text-underline-offset: 0.2em; }
+.valor-rueda { overflow-x: auto; }
+.valor-tabla table { width: 100%; border-collapse: collapse; }
+.valor-tabla caption { text-align: left; padding-bottom: 0.4rem; }
+.valor-tabla th, .valor-tabla td { padding: 0.4rem 0.6rem 0.4rem 0; border-bottom: 1px solid var(--linea); text-align: right; font-weight: 400; color: var(--tinta); }
+.valor-tabla thead th { color: var(--tinta-2); font-weight: 600; }
+.valor-tabla th:first-child { text-align: left; }
+@media (max-width: 600px) {
+  .vivo[data-valor] canvas { height: 25rem; }
+  .valor-panel { grid-template-columns: minmax(0, 1fr); }
+}

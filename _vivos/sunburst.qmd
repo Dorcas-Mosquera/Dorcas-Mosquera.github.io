@@ -1,0 +1,12 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-sunburst" aria-labelledby="vivo-sunburst-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-sunburst-t">¿De qué región, departamento y municipio sale el petróleo?</h3>
+    <p>El anillo interior reparte la producción de crudo por región, el del medio por departamento y el exterior por municipio, de modo que el ancho de cada arco es su parte del total. Al tocar un departamento, este se abre y ocupa todo el círculo.</p>
+    <p class="destacado"><strong>79&nbsp;%</strong> del crudo del país salió de la Orinoquía en 2025.</p>
+    <p class="grafico-obra">Relacionado con: <a href="ficha.html">¿Quién paga la transición?</a></p>
+    <p class="grafico-fuente">Elaboración propia con datos de la ANH, producción fiscalizada de crudo en barriles por día, 2013-2025.</p>
+  </div>
+  <figure class="vivo" data-valor="sunburst"><canvas role="img" aria-label="Diagrama sunburst con la producción de crudo por región, departamento y municipio entre 2013 y 2025. La Orinoquía ocupa la mayor parte del círculo."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

@@ -1,0 +1,11 @@
+```{=html}
+<section class="grafico grafico-vivo" id="valor-multiplos-g" aria-labelledby="valor-multiplos-t">
+  <div class="grafico-texto">
+    <h3 id="valor-multiplos-t">¿Qué precio sugieren las empresas comparables?</h3>
+    <p>La valoración por múltiplos mira cuántas veces el EBITDA, la utilidad o las ventas vale cada empresa parecida, y aplica esa proporción a la que se quiere valorar. Cada punto es una comparable y la línea blanca marca la mediana.</p>
+    <p>Al pasar a la segunda vista, los tres métodos quedan en la misma escala junto al flujo de caja descontado. También se puede sacar una comparable para ver si el resultado depende demasiado de ella.</p>
+    <p class="grafico-fuente">Ejercicio ilustrativo de elaboración propia con una empresa ficticia. Método: mediana de seis comparables ficticias. Para pasar al patrimonio se resta la deuda neta cuando el múltiplo valora toda la empresa.</p>
+  </div>
+  <figure class="vivo" data-valor="multiplos"><canvas role="img" aria-label="Tres filas de puntos con los múltiplos de seis empresas comparables, que se convierten en rangos del valor del patrimonio junto al flujo de caja descontado."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

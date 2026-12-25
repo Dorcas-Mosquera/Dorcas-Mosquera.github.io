@@ -1,0 +1,11 @@
+```{=html}
+<section class="grafico grafico-vivo" id="valor-desvios-g" aria-labelledby="valor-desvios-t">
+  <div class="grafico-texto">
+    <h3 id="valor-desvios-t">¿Por qué el resultado no fue el presupuestado?</h3>
+    <p>La cascada parte del EBITDA presupuestado y separa la desviación en cuatro causas, que son el volumen vendido, el precio, el costo variable y los gastos fijos. Así se distingue lo que vino del mercado de lo que vino de la operación.</p>
+    <p>El total de la empresa esconde diferencias grandes, porque dos unidades superaron su meta mientras la tercera quedó 24&nbsp;% por debajo.</p>
+    <p class="grafico-fuente">Ejercicio ilustrativo de elaboración propia con una empresa ficticia. Método: análisis de variaciones con volumen valorado al margen presupuestado, y precio y costo valorados al volumen real.</p>
+  </div>
+  <figure class="vivo" data-valor="desvios"><canvas role="img" aria-label="Barras en cascada que van del EBITDA presupuestado al obtenido, con los efectos de volumen, precio, costo variable y gastos fijos."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

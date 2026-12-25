@@ -1,0 +1,11 @@
+```{=html}
+<section class="grafico grafico-vivo" id="valor-dcf-g" aria-labelledby="valor-dcf-t">
+  <div class="grafico-texto">
+    <h3 id="valor-dcf-t">¿Cuánto vale una empresa según el dinero que va a generar?</h3>
+    <p>El flujo de caja descontado proyecta el dinero que la empresa dejaría libre cada año y lo trae a pesos de hoy con el costo de capital. A esa suma se le agrega el valor terminal, que resume los años siguientes, y se le resta la deuda para llegar al valor del patrimonio.</p>
+    <p>Al mover los supuestos se ve cuánto cambia el resultado. En el caso base, siete de cada diez pesos del valor vienen del valor terminal, y por eso ese supuesto necesita más sustento que los demás.</p>
+    <p class="grafico-fuente">Ejercicio ilustrativo de elaboración propia con una empresa ficticia. Método: flujo de caja libre para la firma, impuesto de renta supuesto del 35&nbsp;% y valor terminal con crecimiento perpetuo.</p>
+  </div>
+  <figure class="vivo" data-valor="dcf"><canvas role="img" aria-label="Barras en cascada con el valor presente de los flujos de cinco años, el valor terminal, el valor de la empresa, la deuda y el valor del patrimonio."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

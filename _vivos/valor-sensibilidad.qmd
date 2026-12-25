@@ -1,0 +1,11 @@
+```{=html}
+<section class="grafico grafico-vivo" id="valor-sensibilidad-g" aria-labelledby="valor-sensibilidad-t">
+  <div class="grafico-texto">
+    <h3 id="valor-sensibilidad-t">¿Qué tanto depende el valor de los supuestos?</h3>
+    <p>Una valoración es más útil como rango que como cifra única. Cada celda recalcula el modelo completo con otro costo de capital y otro crecimiento a perpetuidad, y el color indica si el valor sube o baja frente al caso base.</p>
+    <p>La segunda vista cambia un supuesto a la vez y ordena los cinco según cuánto mueven el valor, de modo que se sabe cuáles hay que verificar primero.</p>
+    <p class="grafico-fuente">Ejercicio ilustrativo de elaboración propia con una empresa ficticia. Método: el mismo modelo de flujo de caja descontado del gráfico anterior.</p>
+  </div>
+  <figure class="vivo" data-valor="sensibilidad"><canvas role="img" aria-label="Mapa de calor de cinco por cinco con el valor del patrimonio según el costo de capital y el crecimiento perpetuo, que se convierte en barras con el efecto de cada supuesto."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

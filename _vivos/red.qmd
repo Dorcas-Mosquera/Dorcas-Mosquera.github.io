@@ -1,0 +1,13 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-red" aria-labelledby="vivo-red-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-red-t">¿Qué municipios reúnen coca, petróleo, regalías y designación PDET?</h3>
+    <p>La red une a cada municipio con las condiciones que cumple. Los que tienen una sola quedan alrededor de su círculo, y los que comparten varias, en blanco, se ubican entre ellos.</p>
+    <p class="destacado"><strong>119 de los 179</strong> municipios con coca en 2023 son también municipios PDET.</p>
+    <p>Que dos condiciones coincidan en un territorio no significa que una cause la otra.</p>
+    <p class="grafico-obra">Relacionado con: <a href="investigacion.html">Investigación</a></p>
+    <p class="grafico-fuente">Elaboración propia. PDET: Decreto 893 de 2017. Coca: al menos una hectárea en 2023, SIMCI (UNODC) en TerriData. Petróleo: producción de crudo en algún año entre 2013 y 2025, ANH. Regalías altas: 30&nbsp;% o más de los ingresos entre 2019 y 2024, DNP.</p>
+  </div>
+  <figure class="vivo" data-valor="red"><canvas role="img" aria-label="Diagrama de red con 324 municipios unidos a cuatro condiciones: PDET, coca en 2023, petróleo y regalías altas. La mayor coincidencia es entre PDET y coca."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

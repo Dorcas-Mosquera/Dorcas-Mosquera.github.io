@@ -1,6 +1,6 @@
 ---
 title: "Gráficos y mapas"
-description: "Gráficos y mapas elaborados por Dorcas Caicedo sobre petróleo y regalías, coca, construcción de paz, género y economía territorial en Colombia."
+description: "Gráficos y mapas elaborados por Dorcas Caicedo sobre petróleo y regalías, coca, construcción de paz, género y economía territorial en Colombia, y ejercicios de valoración financiera."
 pagetitle: "Gráficos y mapas. Dorcas Caicedo"
 ---
 
@@ -9,17 +9,18 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
   <div class="graf-intro">
     <div>
       <h1>Gráficos y mapas</h1>
-      <p class="columna">30 visualizaciones, entre gráficos en movimiento, mapas, redes, estudios de eventos y distribuciones. Cada una responde una pregunta y explica lo que muestra. Los resultados de trabajos que aún no han sido publicados pueden cambiar en la versión final.</p>
+      <p class="columna">41 visualizaciones, entre gráficos en movimiento, mapas, redes, estudios de eventos y distribuciones. Cada una responde una pregunta y explica lo que muestra. Los resultados de trabajos que aún no han sido publicados pueden cambiar en la versión final.</p>
     </div>
   </div>
   <div class="filtros" role="group" aria-label="Filtrar gráficos por tema">
-    <button type="button" aria-pressed="true" data-filtro="todos">Todos <span>30</span></button>
-    <button type="button" aria-pressed="false" data-filtro="movimiento">En movimiento <span>5</span></button>
+    <button type="button" aria-pressed="true" data-filtro="todos">Todos <span>41</span></button>
+    <button type="button" aria-pressed="false" data-filtro="movimiento">En movimiento <span>9</span></button>
+    <button type="button" aria-pressed="false" data-filtro="finanzas">Valoración y desempeño financiero <span>6</span></button>
     <button type="button" aria-pressed="false" data-filtro="petroleo">Petróleo, regalías y transición energética <span>5</span></button>
     <button type="button" aria-pressed="false" data-filtro="coca">Regímenes territoriales de la coca <span>5</span></button>
     <button type="button" aria-pressed="false" data-filtro="aspersion-g">Fin de la aspersión aérea <span>3</span></button>
     <button type="button" aria-pressed="false" data-filtro="paz">Programas de Desarrollo con Enfoque Territorial <span>3</span></button>
-    <button type="button" aria-pressed="false" data-filtro="genero">Violencia sexual armada y embarazo en niñas <span>6</span></button>
+    <button type="button" aria-pressed="false" data-filtro="genero">Violencia sexual armada y embarazo en niñas <span>7</span></button>
     <button type="button" aria-pressed="false" data-filtro="territorio">Presencia estatal y economía del Meta <span>3</span></button>
   </div>
   <section class="grupo-graficos" data-tema="movimiento" aria-labelledby="g-movimiento">
@@ -28,13 +29,40 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
 
 {{< include _vivos/crudo.qmd >}}
 
+{{< include _vivos/sunburst.qmd >}}
+
 {{< include _vivos/coca.qmd >}}
+
+{{< include _vivos/rosa.qmd >}}
+
+{{< include _vivos/islas.qmd >}}
 
 {{< include _vivos/regalias.qmd >}}
 
 {{< include _vivos/pdet.qmd >}}
 
+{{< include _vivos/red.qmd >}}
+
 {{< include _vivos/primarias.qmd >}}
+
+```{=html}
+  </section>
+  <section class="grupo-graficos" data-tema="finanzas" aria-labelledby="g-finanzas">
+  <h2 id="g-finanzas">Valoración y desempeño financiero</h2>
+  <p class="columna">Seis gráficos sobre una misma empresa ficticia con tres unidades de negocio. Las cifras son simuladas y sirven para mostrar los métodos, por lo que no describen a ninguna empresa real.</p>
+```
+
+{{< include _vivos/valor-dcf.qmd >}}
+
+{{< include _vivos/valor-sensibilidad.qmd >}}
+
+{{< include _vivos/valor-multiplos.qmd >}}
+
+{{< include _vivos/valor-eva.qmd >}}
+
+{{< include _vivos/valor-desvios.qmd >}}
+
+{{< include _vivos/valor-decision.qmd >}}
 
 ```{=html}
   </section>
@@ -208,6 +236,11 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
   </section>
   <section class="grupo-graficos" data-tema="genero" aria-labelledby="g-genero">
   <h2 id="g-genero">Violencia sexual armada y embarazo en niñas</h2>
+```
+
+{{< include _vivos/violencias.qmd >}}
+
+```{=html}
   <section class="grafico" id="grupos" aria-labelledby="grupos-t">
     <div class="grafico-texto">
       <h3 id="grupos-t">¿Dónde operaron los grupos armados después del Acuerdo de Paz?</h3>
@@ -231,7 +264,7 @@ pagetitle: "Gráficos y mapas. Dorcas Caicedo"
   <section class="grafico ancho" id="brecha" aria-labelledby="brecha-t">
     <div class="grafico-texto">
       <div class="lado-a"><h3 id="brecha-t">¿Se cerró la brecha de embarazo en niñas después del Acuerdo de Paz?</h3>
-      <p>Las dos líneas comparan la tasa de nacimientos de madres de 10 a 14 años en municipios con y sin presencia de grupos armados. La fecundidad bajó en todo el país desde 2017, pero la distancia entre los dos grupos se mantuvo. Es una comparación descriptiva: motiva el análisis, no prueba una causa.</p></div><div class="lado-b">
+      <p>Las dos líneas comparan la tasa de nacimientos de madres de 10 a 14 años en municipios con y sin presencia de grupos armados. La fecundidad bajó en todo el país desde 2017 y la distancia entre los dos grupos se redujo, de cerca de 1,7 a 0,6 nacimientos por cada mil niñas entre 2017 y 2025, aunque no llegó a cerrarse. Es una comparación descriptiva: motiva el análisis, no prueba una causa.</p></div><div class="lado-b">
       <p class="grafico-obra">De: <a href="investigacion.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano. Caicedo Mosquera y Gaitán Mosquera. Manuscrito en preparación.</a></p>
       <p class="grafico-fuente">Elaboración propia con datos del DANE (Estadísticas Vitales) y UCDP.</p></div>
     </div>

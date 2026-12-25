@@ -1,0 +1,12 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-islas" aria-labelledby="vivo-islas-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-islas-t">¿Qué papel tienen las islas en las rutas de la cocaína?</h3>
+    <p>Entre los países productores y los mercados hay mucho mar, y las islas sirven como punto de paso, de almacenamiento o de abastecimiento. En Colombia el caso más claro es San Andrés, que está más cerca de Centroamérica que del resto del país.</p>
+    <p class="destacado"><strong>8 %</strong> de la cocaína incautada en el mar y los ríos de Colombia entre 2010 y 2022 se registró en San Andrés.</p>
+    <p>Las incautaciones muestran lo que las autoridades encontraron y no todo lo que circula. Además, unas cifras son totales de un año y otras son un solo decomiso, por lo que no sirven para comparar unas islas con otras.</p>
+    <p class="grafico-fuente">Elaboración propia. San Andrés: operaciones marítimas y fluviales, TerriData del DNP, 2010-2022. Las demás fuentes aparecen al elegir cada isla y en la tabla. Costas: Natural Earth.</p>
+  </div>
+  <figure class="vivo" data-valor="islas"><canvas role="img" aria-label="Mapa con nueve islas y archipiélagos en rutas de la cocaína: San Andrés, República Dominicana, Curazao y Aruba, Guadalupe y Martinica, Cabo Verde, Canarias, Azores, Galápagos y Polinesia Francesa."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

@@ -1,0 +1,11 @@
+```{=html}
+<section class="grafico grafico-vivo" id="valor-decision-g" aria-labelledby="valor-decision-t">
+  <div class="grafico-texto">
+    <h3 id="valor-decision-t">¿Qué hacer con cada unidad de negocio?</h3>
+    <p>Este tablero cruza dos preguntas. Hacia la derecha están las unidades que superan su presupuesto y hacia arriba las que rinden más de lo que cuesta su capital. El tamaño es el capital invertido y los puntos pequeños muestran de dónde viene cada una.</p>
+    <p>Cumplir el presupuesto no siempre significa crear valor. Comercio supera la meta desde el segundo trimestre, pero solo cubre su costo de capital al cierre del año.</p>
+    <p class="grafico-fuente">Ejercicio ilustrativo de elaboración propia con una empresa ficticia. Método: cifras acumuladas del año 5 y ROIC anualizado. Las recomendaciones salen de una regla según el cuadrante y son un punto de partida para la discusión.</p>
+  </div>
+  <figure class="vivo" data-valor="decision"><canvas role="img" aria-label="Tres círculos que se mueven por trimestre en un plano de cuatro cuadrantes, según la desviación frente al presupuesto y la diferencia entre ROIC y WACC."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```

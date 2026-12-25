@@ -1,0 +1,14 @@
+```{=html}
+<section class="grafico grafico-vivo" id="vivo-violencias" aria-labelledby="vivo-violencias-t">
+  <div class="grafico-texto">
+    <h3 id="vivo-violencias-t">¿Dónde es mayor el riesgo de embarazo en niñas y qué relación tiene con la guerra?</h3>
+    <p>En Colombia la ley considera delito toda relación sexual con una persona menor de 14 años, y por eso muchos embarazos en niñas pueden esconder una violencia que nadie denunció. El gráfico compara los nacimientos de madres de 10 a 14 años por departamento, en el tiempo y según la violencia sexual que dejó el conflicto armado.</p>
+    <p class="destacado"><strong>38.975</strong> nacimientos de madres de 10 a 14 años se registraron entre 2017 y 2025.</p>
+    <p>El silencio también cuenta. En los municipios que tienen vecinos con presencia de grupos armados, las denuncias de violencia sexual contra menores de edad son 28&nbsp;% menores, con un intervalo de 13&nbsp;% a 41&nbsp;%. Todos estos resultados son asociaciones y no prueban una causa.</p>
+    <p><strong>Si conoce un caso, llame gratis a la línea 141 del ICBF</strong>, que atiende las 24 horas.</p>
+    <p class="grafico-obra">De: <a href="trabajo-herencia.html">Herencia de violencia sexual y silencio. Caicedo Mosquera y Gaitán Mosquera. Documento de trabajo con DOI.</a></p>
+    <p class="grafico-fuente">Elaboración propia con datos del DANE, el CNMH, la Fiscalía, el UCDP y el censo de 2018. Mapa: DANE, en TerriData del DNP, 2017-2024, sin dato separado de Bogotá. La cifra incluye a madres que ya tenían 14 años. La serie en el tiempo no incluye las capitales.</p>
+  </div>
+  <figure class="vivo" data-valor="violencias"><canvas role="img" aria-label="Tres vistas de los nacimientos por cada mil niñas de 10 a 14 años: mapa por departamento, serie de 2010 a 2025 en municipios con y sin grupos armados, y comparación según el legado de violencia sexual del conflicto y la pobreza."></canvas><noscript>Este gráfico necesita JavaScript.</noscript></figure>
+</section>
+```
