@@ -4,6 +4,7 @@ project:
   resources:
     - img/
     - observatorio-app/
+    - libro-latex/
     - informe-meta/
     - herencia-doi/
     - casanare-doi/

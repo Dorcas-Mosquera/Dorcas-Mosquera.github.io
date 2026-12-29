@@ -1,0 +1,43 @@
+---
+title: "Estudiantes"
+description: "Guías de estudio de Dorcas Caicedo para estudiantes, con un libro interactivo para aprender LaTeX en Overleaf."
+pagetitle: "Estudiantes. Dorcas Caicedo"
+---
+
+```{=html}
+<style>
+/* Con una sola guía la tarjeta usa todo el ancho, y con dos o más se acomodan en columnas */
+.guias .biblio-item:only-child { grid-column: 1 / -1; }
+@media (min-width: 761px) {
+  .guias .biblio-item:only-child .biblio-tarjeta { grid-template-columns: 17rem minmax(0, 1fr); gap: 2.25rem; padding: 1.75rem; align-items: center; }
+  .guias .biblio-item:only-child h3 { font-size: 1.9rem; }
+}
+.guias .biblio-cuerpo > p:not([class]) { margin: 0 0 1rem; max-width: 62ch; }
+.guias .biblio-leer { min-height: 44px; padding: 0 1.2rem; font-size: 0.95rem; }
+.guias .biblio-acciones { margin-top: 0.3rem; }
+/* En celular la portada va arriba para que el texto use todo el ancho */
+@media (max-width: 520px) { .guias .biblio-tarjeta { grid-template-columns: 1fr; } .guias .biblio-portada { width: 10rem; } }
+</style>
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Estudiantes</h1>
+    <p class="columna">Esta sección reúne guías de estudio para aprender haciendo. Cada una se abre en una pestaña nueva y se usa desde el navegador, sin instalar nada.</p>
+  </div>
+  <h2 class="biblio-seccion">Guías</h2>
+  <ul class="biblio guias">
+    <!-- Para agregar otra guía se copia este bloque li completo y se cambian la portada, los enlaces y los textos -->
+    <li class="biblio-item">
+      <div class="biblio-tarjeta">
+      <a class="biblio-portada" href="libro-latex/index.html" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="img/portada-libro-latex.webp" width="520" height="693" alt=""></a>
+      <div class="biblio-cuerpo">
+        <p class="biblio-tipo">Libro interactivo. 3 capítulos y 8 ejercicios</p>
+        <h3><a href="libro-latex/index.html" target="_blank" rel="noopener">Libro interactivo de LaTeX</a></h3>
+        <p class="biblio-sub">Documentos académicos en Overleaf desde cero</p>
+        <p>Enseña a escribir ecuaciones, tablas, figuras y citas en APA 7 con código que se modifica en la misma página. Trae ejercicios de economía, un convertidor de texto a LaTeX, plantillas y una guía que responde dudas y explica errores.</p>
+        <div class="biblio-acciones"><a class="biblio-leer" href="libro-latex/index.html" target="_blank" rel="noopener">Abrir el libro (otra pestaña)</a></div>
+      </div>
+      </div>
+    </li>
+  </ul>
+</main>
+```

@@ -28,3 +28,5 @@
   .mov .con-menu .nav li + li::before { transform: scaleX(0); transition: transform 200ms ease-in; }
   .mov .con-menu.menu-abierto .nav li + li::before { transform: none; transition: transform 700ms cubic-bezier(0.22, 1, 0.36, 1) calc(100ms + var(--i, 0) * 38ms); }
 }
+/* Con Estudiantes el menu tiene once enlaces y con este espacio caben en una sola fila */
+@media screen and (min-width: 1180px) { header.plancha .nav ul { column-gap: 1.3rem; } }
