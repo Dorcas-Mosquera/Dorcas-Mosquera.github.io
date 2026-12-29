@@ -1,142 +1,299 @@
 ---
-title: "Investigación"
-description: "Líneas de investigación y trabajos de Dorcas Caicedo sobre el Estado, los recursos públicos y el desarrollo económico de los territorios colombianos."
-pagetitle: "Investigación. Dorcas Caicedo"
+title: "Investigación y publicaciones"
+description: "Publicaciones, ponencias e investigaciones en curso de Dorcas Caicedo sobre el Estado, los recursos públicos y el desarrollo económico de los territorios colombianos, con descarga en PDF."
+pagetitle: "Investigación y publicaciones. Dorcas Caicedo"
+format:
+  html:
+    include-in-header:
+      - _cabecera.html
+      - text: |
+          <style>
+          /* Solo para esta pagina: estante de portadas, fichas sin portada, investigaciones y filtro por tipo */
+          .chip-filtro { margin-bottom: 1.75rem; }
+          /* Titulo de la lista: solo para lectores de pantalla */
+          .solo-lector { position: absolute; width: 1px; height: 1px; margin: 0; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+          .pubs { list-style: none; margin: 0 0 3rem; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.75rem 1.75rem; }
+          .pubs p { margin: 0; }
+          .pubs h3 { margin: 0; text-wrap: balance; }
+          .pubs h3 a { color: var(--blanco); text-decoration: none; }
+          .pubs h3 a:hover { text-decoration: underline; }
+          .pub-tipo { font-size: 0.8rem; font-weight: 600; color: var(--aqua); }
+          .pub-datos { font-size: 0.875rem; line-height: 1.55; color: var(--tinta-2); overflow-wrap: anywhere; }
+          .pub-datos cite { color: var(--menta); }
+          /* Documento con portada */
+          .pub { display: flex; flex-direction: column; gap: 0.45rem; min-width: 0; }
+          .pub h3 { font-size: 1.2rem; line-height: 1.25; }
+          .pub-sub { font-size: 0.92rem; line-height: 1.45; color: var(--menta); }
+          .pub-portada { display: block; margin-bottom: 0.6rem; }
+          .pub-portada img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; box-shadow: 0 10px 24px -8px rgba(0, 0, 0, 0.55); transition: transform 300ms var(--ease), box-shadow 300ms var(--ease); }
+          @media (hover: hover) { .pub:hover .pub-portada img { transform: translateY(-6px); box-shadow: 0 22px 36px -12px rgba(0, 0, 0, 0.7); } }
+          .pub-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.9rem; margin-top: auto; padding-top: 0.5rem; }
+          .pubs .biblio-pdf { min-height: 44px; background: var(--turquesa); color: var(--marino); }
+          .pubs .biblio-pdf:hover { background: var(--aqua); color: var(--marino); }
+          .pub-leer { display: inline-flex; align-items: center; min-height: 44px; color: var(--aqua); font-size: 0.85rem; font-weight: 600; }
+          /* Trabajo sin portada: ocupa la fila completa */
+          .pub-fila { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 1rem 3rem; align-items: center; padding: 1.5rem 1.75rem; border-radius: var(--radio); background: var(--superficie); }
+          .pub-fila h3 { font-size: 1.4rem; line-height: 1.25; margin-top: 0.4rem; }
+          .pub-fila .pub-datos { display: grid; gap: 0.5rem; }
+          .pub-principal { padding: 2.25rem 2rem; }
+          .pub-principal h3 { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.2; }
+          @media (max-width: 980px) { .pubs { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+          @media (max-width: 760px) {
+            .pubs { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem 1rem; }
+            .pub-fila { grid-template-columns: 1fr; padding: 1.4rem 1.2rem; }
+            .pub h3 { font-size: 1.05rem; }
+            .pub-acciones { flex-direction: column; align-items: flex-start; }
+          }
+          @media (prefers-reduced-motion: reduce) { .pub-portada img { transition: none; } .pub:hover .pub-portada img { transform: none; } }
+          /* Investigaciones en curso y finalizadas */
+          .seccion { margin: 0 0 1.25rem; scroll-margin-top: 1.5rem; }
+          .seccion + p { margin: -0.75rem 0 1.5rem; color: var(--tinta-2); }
+          .pubs + .seccion { margin-top: 1rem; }
+          .trabajos + h2 { margin-top: 3rem; }
+          .trabajo { display: flex; flex-direction: column; }
+          .trabajos .trabajo:has(use[href="#s-listo"]) { grid-column: 1 / -1; }
+          .trabajo .estado { align-self: flex-start; }
+          .trabajo .inv-linea { margin: 0 0 0.35rem; font-size: 0.85rem; color: var(--tinta-2); }
+          .trabajo h3 + .autores { margin-top: 0.35rem; }
+          /* Filtro: los trabajos publicados y las investigaciones son dos grupos de la misma pagina */
+          main:has(#fp-doi:checked) .pubs > :not([data-tipo~="doi"]),
+          main:has(#fp-capitulo:checked) .pubs > :not([data-tipo~="capitulo"]),
+          main:has(#fp-ponencia:checked) .pubs > :not([data-tipo~="ponencia"]) { display: none; }
+          main:has(#fp-doi:checked, #fp-capitulo:checked, #fp-ponencia:checked) .grupo-inv,
+          main:has(#fp-inv:checked) .grupo-pub { display: none; }
+          </style>
 ---
 
 ```{=html}
+<!-- Para agregar un trabajo publicado con portada: copiar una ficha <li class="pub">; sin portada: <li class="pub-fila">.
+     En data-tipo va doi, capitulo o ponencia (se pueden combinar).
+     Una investigacion sin publicar va en la segunda lista, con su estado editorial: <li class="trabajo">.
+     Los contadores se calculan solos. El boton Descargar PDF va solo si hay un archivo que se pueda publicar.
+     La direccion antigua publicaciones.html lleva a esta pagina. -->
 <main id="contenido" class="plancha">
   <div class="cabeza-pagina">
-    <h1>Investigación</h1>
-    <p class="columna">Todos mis trabajos, agrupados por línea de investigación. Cada uno muestra su estado editorial según la evidencia disponible; al final se explica qué significa cada estado. Los documentos con DOI se pueden leer completos en la <a href="biblioteca.html">Biblioteca</a>.</p>
+    <h1>Investigación y publicaciones</h1>
+    <p class="columna">Primero están los trabajos publicados y presentados en eventos académicos, que en su mayoría se pueden descargar en PDF, y después las investigaciones en curso o finalizadas, cada una con su estado editorial.</p>
   </div>
-  <div class="chip-filtro" role="group" aria-label="Filtrar trabajos por estado">
-    <span>Filtrar</span>
-    <input type="radio" name="fe" id="fe-todos" checked><label for="fe-todos">Todos <span class="n" data-contar=".trabajo"></span></label>
-    <input type="radio" name="fe" id="fe-prep"><label for="fe-prep">En preparación <span class="n" data-contar='.trabajo:has(use[href="#s-prep"])'></span></label>
-    <input type="radio" name="fe" id="fe-avance"><label for="fe-avance">Listos y finalizados <span class="n" data-contar='.trabajo:has(use[href="#s-listo"], use[href="#s-final"])'></span></label>
-    <input type="radio" name="fe" id="fe-doi"><label for="fe-doi">Con DOI <span class="n" data-contar='.trabajo:has(use[href="#s-publicado"])'></span></label>
+  <div class="chip-filtro" role="group" aria-label="Filtrar trabajos por tipo">
+    <span>Mostrar</span>
+    <input type="radio" name="fp" id="fp-todos" checked><label for="fp-todos">Todos <span class="n" data-contar='.pubs > li, .trabajo'></span></label>
+    <input type="radio" name="fp" id="fp-doi"><label for="fp-doi">Documentos con DOI <span class="n" data-contar='[data-tipo~="doi"]'></span></label>
+    <input type="radio" name="fp" id="fp-capitulo"><label for="fp-capitulo">Capítulos de libro <span class="n" data-contar='[data-tipo~="capitulo"]'></span></label>
+    <input type="radio" name="fp" id="fp-ponencia"><label for="fp-ponencia">Ponencias <span class="n" data-contar='[data-tipo~="ponencia"]'></span></label>
+    <input type="radio" name="fp" id="fp-inv"><label for="fp-inv">Investigaciones <span class="n" data-contar='.trabajo'></span></label>
   </div>
-  <h2 class="h-ico ico-publica">Economía pública y finanzas territoriales</h2>
-  <ul class="trabajos">
+  <h2 class="seccion grupo-pub" id="publicaciones">Publicaciones y ponencias</h2>
+  <ul class="pubs grupo-pub">
+    <!-- El capitulo y la ponencia de Cartagena son el mismo trabajo: van en una sola ficha. -->
+    <li class="pub-fila pub-principal" data-tipo="capitulo ponencia">
+      <div>
+        <p class="pub-tipo">Capítulo de libro y ponencia</p>
+        <h3>Evolución de la actividad económica de explotación de hidrocarburos en el Meta. Un enfoque en política de regalías (2005-2024)</h3>
+      </div>
+      <div class="pub-datos">
+        <p>Dorcas Saray Caicedo Mosquera, Laura Melissa Zambrano Hernández y Seydyss Garay Rodríguez.</p>
+        <p>En <cite>Educación, innovación y territorio en transformación: perspectivas desde el sur global</cite> (pp. 563-578). Universu Editores, 2026. ISBN 978-628-96745-3-8.</p>
+        <p>Presentado como ponencia por Dorcas Saray Caicedo Mosquera en Cartagena, 2025.</p>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-herencia.html" tabindex="-1" aria-hidden="true"><img src="img/portada-herencia.webp" width="520" height="693" alt=""></a>
+      <p class="pub-tipo">Documento de trabajo, 28 páginas</p>
+      <h3><a href="trabajo-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a></h3>
+      <p class="pub-sub">Lo que los datos muestran una década después del Acuerdo de Paz</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/<wbr>zenodo.25137853</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25137853/files/herencia-de-violencia-sexual-y-silencio.pdf?download=1" aria-label="Descargar PDF: Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-herencia.html" aria-label="Leer en línea: Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="informe-meta.html" tabindex="-1" aria-hidden="true"><img src="img/portada-informe-meta.webp" width="520" height="693" alt=""></a>
+      <p class="pub-tipo">Informe técnico, 113 páginas</p>
+      <h3><a href="informe-meta.html">Coyuntura económica del Meta 2023-2026</a></h3>
+      <p class="pub-sub">Enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/<wbr>zenodo.25137478</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25137478/files/Coyuntura%20economica%20del%20Meta%202023-2026%20Caicedo%20v1.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica del Meta 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="informe-meta.html" aria-label="Leer en línea: Coyuntura económica del Meta 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-casanare.html" tabindex="-1" aria-hidden="true"><img src="img/portada-casanare.webp" width="520" height="693" alt=""></a>
+      <p class="pub-tipo">Informe técnico, 79 páginas</p>
+      <h3><a href="lectura-casanare.html">Coyuntura económica de Casanare 2023-2026</a></h3>
+      <p class="pub-sub">Enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25139076">10.5281/<wbr>zenodo.25139076</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25139076/files/coyuntura-economica-de-casanare.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de Casanare 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-casanare.html" aria-label="Leer en línea: Coyuntura económica de Casanare 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-arauca.html" tabindex="-1" aria-hidden="true"><img src="img/portada-arauca.webp" width="520" height="693" alt=""></a>
+      <p class="pub-tipo">Informe técnico, 78 páginas</p>
+      <h3><a href="lectura-arauca.html">Coyuntura económica de Arauca 2023-2026</a></h3>
+      <p class="pub-sub">Enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25139555">10.5281/<wbr>zenodo.25139555</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25139555/files/coyuntura-economica-de-arauca.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de Arauca 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-arauca.html" aria-label="Leer en línea: Coyuntura económica de Arauca 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-vichada.html" tabindex="-1" aria-hidden="true"><img src="img/portada-vichada.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 69 páginas</p>
+      <h3><a href="lectura-vichada.html">Coyuntura económica de Vichada 2023-2026</a></h3>
+      <p class="pub-sub">Enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25140954">10.5281/<wbr>zenodo.25140954</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25140954/files/coyuntura-economica-de-vichada.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de Vichada 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-vichada.html" aria-label="Leer en línea: Coyuntura económica de Vichada 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-regiones.html" tabindex="-1" aria-hidden="true"><img src="img/portada-regiones.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 22 páginas</p>
+      <h3><a href="lectura-regiones.html">Coyuntura económica de las regiones de Colombia 2023-2026</a></h3>
+      <p class="pub-sub">Análisis comparativo de las seis regiones naturales</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25141270">10.5281/<wbr>zenodo.25141270</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25141270/files/coyuntura-economica-regiones-de-colombia-comparativo.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de las regiones de Colombia 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-regiones.html" aria-label="Leer en línea: Coyuntura económica de las regiones de Colombia 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-orinoquia.html" tabindex="-1" aria-hidden="true"><img src="img/portada-orinoquia.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 22 páginas</p>
+      <h3><a href="lectura-orinoquia.html">Coyuntura económica de la Orinoquía 2023-2026</a></h3>
+      <p class="pub-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25141262">10.5281/<wbr>zenodo.25141262</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25141262/files/coyuntura-economica-region-orinoquia.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de la Orinoquía 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-orinoquia.html" aria-label="Leer en línea: Coyuntura económica de la Orinoquía 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-caribe.html" tabindex="-1" aria-hidden="true"><img src="img/portada-caribe.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 26 páginas</p>
+      <h3><a href="lectura-caribe.html">Coyuntura económica de la región Caribe 2023-2026</a></h3>
+      <p class="pub-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25141256">10.5281/<wbr>zenodo.25141256</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25141256/files/coyuntura-economica-region-caribe.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de la región Caribe 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-caribe.html" aria-label="Leer en línea: Coyuntura económica de la región Caribe 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-andina.html" tabindex="-1" aria-hidden="true"><img src="img/portada-andina.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 30 páginas</p>
+      <h3><a href="lectura-andina.html">Coyuntura económica de la región Andina 2023-2026</a></h3>
+      <p class="pub-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25141258">10.5281/<wbr>zenodo.25141258</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25141258/files/coyuntura-economica-region-andina.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de la región Andina 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-andina.html" aria-label="Leer en línea: Coyuntura económica de la región Andina 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-pacifica.html" tabindex="-1" aria-hidden="true"><img src="img/portada-pacifica.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 22 páginas</p>
+      <h3><a href="lectura-pacifica.html">Coyuntura económica de la región Pacífica 2023-2026</a></h3>
+      <p class="pub-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25141260">10.5281/<wbr>zenodo.25141260</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25141260/files/coyuntura-economica-region-pacifica.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de la región Pacífica 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-pacifica.html" aria-label="Leer en línea: Coyuntura económica de la región Pacífica 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-amazonia.html" tabindex="-1" aria-hidden="true"><img src="img/portada-amazonia.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 25 páginas</p>
+      <h3><a href="lectura-amazonia.html">Coyuntura económica de la Amazonía 2023-2026</a></h3>
+      <p class="pub-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25141264">10.5281/<wbr>zenodo.25141264</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25141264/files/coyuntura-economica-region-amazonia.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de la Amazonía 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-amazonia.html" aria-label="Leer en línea: Coyuntura económica de la Amazonía 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub" data-tipo="doi">
+      <a class="pub-portada" href="lectura-insular.html" tabindex="-1" aria-hidden="true"><img src="img/portada-insular.webp" width="520" height="693" alt="" loading="lazy"></a>
+      <p class="pub-tipo">Informe técnico, 22 páginas</p>
+      <h3><a href="lectura-insular.html">Coyuntura económica de la región Insular 2023-2026</a></h3>
+      <p class="pub-sub">Diagnóstico regional con enfoque de género y conflicto armado</p>
+      <p class="pub-datos">Dorcas Saray Caicedo Mosquera. Zenodo, 2026.<br>DOI <a href="https://doi.org/10.5281/zenodo.25141266">10.5281/<wbr>zenodo.25141266</a></p>
+      <div class="pub-acciones">
+        <a class="biblio-pdf" href="https://zenodo.org/records/25141266/files/coyuntura-economica-region-insular.pdf?download=1" aria-label="Descargar PDF: Coyuntura económica de la región Insular 2023-2026">Descargar PDF</a>
+        <a class="pub-leer" href="lectura-insular.html" aria-label="Leer en línea: Coyuntura económica de la región Insular 2023-2026">Leer en línea</a>
+      </div>
+    </li>
+    <li class="pub-fila" data-tipo="ponencia">
+      <div>
+        <p class="pub-tipo">Póster, 2021</p>
+        <h3>La evolución de la pobreza en el Meta</h3>
+      </div>
+      <div class="pub-datos">
+        <p>VI Congreso Nacional y V Internacional de Investigación en Ciencias Económicas, Administrativas y Contables. Memorias del ITFIP, 2021. ISSN 2665-1637.</p>
+        <p><a class="pub-leer" href="https://repositorio.itfip.edu.co/handle/itfip/160">Ver memorias en el repositorio del ITFIP</a></p>
+      </div>
+    </li>
+  </ul>
+  <h2 class="seccion grupo-inv" id="investigaciones">Investigaciones en curso y finalizadas</h2>
+  <p class="grupo-inv">Estos trabajos todavía no están publicados.</p>
+  <ul class="trabajos grupo-inv">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg>Listo para envío</p>
+      <p class="inv-linea">Economía pública y finanzas territoriales</p>
       <h3><a href="ficha.html">¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera y Andrea Danitza Alfonso</p>
     </li>
-  </ul>
-  <h2 class="h-ico ico-paz">Conflicto, construcción de paz y desarrollo territorial</h2>
-  <ul class="trabajos">
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <p class="inv-linea">Conflicto, construcción de paz y desarrollo territorial</p>
       <h3><a href="trabajo-pdet.html">Designación sin ejecución: los Programas de Desarrollo con Enfoque Territorial y la actividad económica municipal en Colombia</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <p class="inv-linea">Conflicto, construcción de paz y desarrollo territorial</p>
       <h3><a href="trabajo-aspersion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera, Adriana Patricia Gaitán Mosquera y Andrea Danitza Alfonso</p>
     </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <p class="inv-linea">Conflicto, construcción de paz y desarrollo territorial</p>
       <h3><a href="trabajo-regimen.html">Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
     <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Documento de trabajo con DOI</p>
-      <h3><a href="trabajo-herencia.html">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera y Adriana Patricia Gaitán Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137853">10.5281/zenodo.25137853</a>. <a href="lectura-herencia.html">Leer completo</a>.</p>
-    </li>
-    <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <p class="inv-linea">Conflicto, construcción de paz y desarrollo territorial</p>
       <h3><a href="trabajo-uso-suelo.html">Uso de suelo: fin del conflicto y parcelación del suelo rural en Colombia (título provisional)</a></h3>
       <p class="autores">Dorcas Saray Caicedo Mosquera</p>
     </li>
-  </ul>
-  <h2 class="h-ico ico-recursos">Recursos naturales y sustentabilidad</h2>
-  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <p class="inv-linea">Recursos naturales y sustentabilidad</p>
+      <h3><a href="trabajo-turismo.html">Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia</a></h3>
+      <p class="autores">Adriana Patricia Gaitán Mosquera y Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <p class="inv-linea">Métodos cuantitativos</p>
+      <h3><a href="trabajo-ia.html">¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
     <li class="trabajo">
       <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg>Investigación finalizada</p>
+      <p class="inv-linea">Recursos naturales y sustentabilidad</p>
       <h3><a href="trabajo-dependencia.html">Dependencia extractiva y resiliencia territorial: desafíos y heterogeneidad post-superciclo en departamentos mineros colombianos, 2005-2024</a></h3>
       <p class="autores">Dorcas Caicedo, Eddison Nieves y Diego Rosero. Trabajo académico, Universidad de los Llanos.</p>
       <p>Analiza si los departamentos con mayor dependencia minera lograron diversificar su producción tras el fin del superciclo de los commodities en 2014, con un panel de 33 unidades territoriales y un estudio de eventos con efectos fijos bidimensionales. La concentración productiva, medida con el índice de Herfindahl-Hirschman, cae de forma acumulativa, y para 2022 el efecto equivale a 0,76 desviaciones estándar.</p>
       <p class="autores">Existe además una versión como artículo, en preparación, con Adriana Patricia Gaitán Mosquera.</p>
     </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3><a href="trabajo-turismo.html">Turismo, transformación territorial y sustentabilidad en territorios rurales afectados por el conflicto armado: una revisión crítica de la literatura en Colombia</a></h3>
-      <p class="autores">Adriana Patricia Gaitán Mosquera y Dorcas Saray Caicedo Mosquera</p>
-    </li>
   </ul>
-  <h2 class="h-ico ico-metodos">Métodos cuantitativos</h2>
-  <ul class="trabajos">
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
-      <h3><a href="trabajo-ia.html">¿Mejora o empeora la IA la evaluación econométrica de políticas públicas? Revisión sistemática</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
-    </li>
-  </ul>
-
-  <h2 class="h-ico ico-informes">Informes técnicos</h2>
-  <ul class="trabajos">
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="informe-meta.html">Informe de coyuntura económica del Meta 2023-2026</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25137478">10.5281/zenodo.25137478</a>.</p>
-      <p>Reúne los indicadores económicos, sociales, de género y de conflicto armado del departamento del Meta, y además puede leerse completo en este sitio.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-casanare.html">Coyuntura económica de Casanare 2023-2026: enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25139076">10.5281/zenodo.25139076</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-arauca.html">Coyuntura económica de Arauca 2023-2026: enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25139555">10.5281/zenodo.25139555</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-vichada.html">Coyuntura económica de Vichada 2023-2026: enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25140954">10.5281/zenodo.25140954</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-orinoquia.html">Coyuntura económica de la Orinoquía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25141262">10.5281/zenodo.25141262</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-caribe.html">Coyuntura económica de la región Caribe 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25141256">10.5281/zenodo.25141256</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-andina.html">Coyuntura económica de la región Andina 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25141258">10.5281/zenodo.25141258</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-pacifica.html">Coyuntura económica de la región Pacífica 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25141260">10.5281/zenodo.25141260</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-amazonia.html">Coyuntura económica de la Amazonía 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25141264">10.5281/zenodo.25141264</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-insular.html">Coyuntura económica de la región Insular 2023-2026: diagnóstico regional con enfoque de género y conflicto armado</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25141266">10.5281/zenodo.25141266</a>.</p>
-    </li>
-    <li class="trabajo">
-      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg>Publicado en Zenodo</p>
-      <h3><a href="lectura-regiones.html">Coyuntura económica de las regiones de Colombia 2023-2026: análisis comparativo de las seis regiones naturales</a></h3>
-      <p class="autores">Dorcas Saray Caicedo Mosquera. Zenodo, 2026. DOI <a href="https://doi.org/10.5281/zenodo.25141270">10.5281/zenodo.25141270</a>.</p>
-    </li>
-  </ul>
-
   <h2>Qué significa cada estado</h2>
   <dl class="glosario">
     <div><dt>Manuscrito en preparación</dt><dd>Hay un manuscrito o borrador en elaboración.</dd></div>
