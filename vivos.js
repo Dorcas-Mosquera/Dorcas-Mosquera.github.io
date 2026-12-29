@@ -303,6 +303,13 @@
 
     function medir() { var m = U.ajustar(c); w = m[0]; h = m[1]; pintar(); }
     medir();
+    // Copia en alta resolucion de lo que se ve, para descarga.js.
+    c.ampliar = function (escala, preparar) {
+      var k = document.createElement("canvas"), q = k.getContext("2d");
+      k.width = w * escala; k.height = h * escala; q.scale(escala, escala); if (preparar) q = preparar(q); G.dibujar(q, w, h, Math.round(t));   // sin cuadros intermedios de la animacion
+      return k;
+    };
+    fig.dispatchEvent(new CustomEvent("grafico-listo", { bubbles: true }));
     if (window.ResizeObserver) new ResizeObserver(function () { if (c.clientWidth !== w || c.clientHeight !== h) medir(); }).observe(c);
     if (document.fonts) document.fonts.ready.then(pintar);
     new IntersectionObserver(function (e) {

@@ -25,6 +25,7 @@ project:
     - series.json
     - municipios.js
     - vivos.js
+    - descarga.js
     - empresa.js
     - valoracion.js
     - islas.js

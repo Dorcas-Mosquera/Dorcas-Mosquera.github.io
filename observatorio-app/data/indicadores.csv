@@ -1403,12 +1403,12 @@ terridata.070140002,Componente - Cobertura,-,Finanzas públicas,terridata_nacion
 terridata.070150001,Total proyectos medidos,Proyectos,Finanzas públicas,terridata_nacional,inversion,2020.0,2022.0,1056.0,3107.0,"depto,mpio",terridata_finanzas_publicas.csv.gz
 terridata.070150002,Recursos SGR para proyectos,-,Finanzas públicas,terridata_nacional,inversion,2020.0,2022.0,1056.0,3107.0,"depto,mpio",terridata_finanzas_publicas.csv.gz
 terridata.070150003,Valor total de proyectos medidos,-,Finanzas públicas,terridata_nacional,inversion,2020.0,2022.0,1056.0,3107.0,"depto,mpio",terridata_finanzas_publicas.csv.gz
-pobreza.brecha,Brecha de pobreza monetaria,porcentaje,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
+pobreza.brecha,Brecha de pobreza monetaria extrema,porcentaje,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
 pobreza.extrema,Incidencia de pobreza monetaria extrema,porcentaje,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
 pobreza.gini,Coeficiente de Gini,indice 0 a 1,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
 pobreza.ingreso_pc,Ingreso per capita de la unidad de gasto,pesos corrientes,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
 pobreza.monetaria,Incidencia de pobreza monetaria,porcentaje,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
-pobreza.severidad,Severidad de pobreza monetaria,porcentaje,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
+pobreza.severidad,Severidad de pobreza monetaria extrema,porcentaje,Pobreza,dane_pobreza_departamental,social,2021.0,2025.0,25.0,125.0,"depto,pais",
 fiscalia.victimas,Victimas de feminicidio (registros Fiscalia),personas,Convivencia y seguridad ciudadana,fiscalia_feminicidio,social,2015.0,2026.0,662.0,1874.0,mpio,
 men.aprobacion,Aprobación,porcentaje salvo poblacion y tamano de grupo,Educación,men_educacion_depto,social,2011.0,2024.0,33.0,462.0,depto,
 men.aprobacion_media,Aprobación media,porcentaje salvo poblacion y tamano de grupo,Educación,men_educacion_depto,social,2011.0,2024.0,33.0,462.0,depto,
