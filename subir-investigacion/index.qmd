@@ -1,0 +1,216 @@
+---
+title: "Investigo cómo el Estado, las instituciones y los recursos públicos moldean el desarrollo económico de los territorios colombianos."
+description: "Dorcas Saray Caicedo Mosquera (Dorcas Caicedo), economista e investigadora de la Universidad de los Llanos. Economía regional, políticas públicas, econometría espacial y desarrollo territorial en Colombia."
+pagetitle: "Dorcas Caicedo. Economista e investigadora"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <section class="apertura">
+    <div>
+      <p class="antetitulo">Economía aplicada y políticas públicas</p>
+      <h1 class="perfil">Investigo cómo el Estado, las instituciones y los recursos públicos moldean el desarrollo económico de los territorios colombianos.</h1>
+      <p class="bajada">Trabajo en economía aplicada, análisis de políticas públicas y métodos cuantitativos, de modo que construyo bases de datos municipales, indicadores y modelos de panel, y uso la econometría espacial y la evaluación de impacto para pasar de describir los problemas a identificar sus mecanismos.</p>
+      <p class="bajada">Además de investigar, elaboro informes técnicos, económicos y de coyuntura, análisis de datos y documentos para instituciones y organizaciones.</p>
+      <p class="enlaces"><a href="investigacion.html">Ver investigación</a><a href="graficos.html">Ver gráficos</a><a href="observatorio.html">Observatorio económico</a><a href="cv.html">CV</a><a href="https://orcid.org/0000-0001-7061-5973">ORCID</a></p>
+    </div>
+    <figure class="retrato retrato-acento"><img class="foto-ponencia" src="img/ponencia.webp" width="900" height="1200" alt="Dorcas Caicedo durante una ponencia"><figcaption><strong>Dorcas Saray Caicedo Mosquera</strong><span>Semillero de Estructura Productiva (SIEP)</span></figcaption></figure>
+  </section>
+
+  <section class="agenda">
+    <div>
+      <h2>Una agenda con hilo conductor</h2>
+      <p>Mis investigaciones no son temas sueltos, porque todas indagan la relación entre el Estado, las instituciones, los recursos públicos y el desarrollo económico territorial, y conectan la economía pública con la economía regional para explicar por qué unos territorios desarrollan capacidades productivas y otros no.</p>
+    </div>
+    <ul>
+      <li>Presencia del Estado y crecimiento económico</li>
+      <li>Regalías y transición en los municipios petroleros</li>
+      <li>Programas de Desarrollo con Enfoque Territorial y actividad económica</li>
+      <li>Vulnerabilidad fiscal y productiva de los municipios</li>
+      <li>Economía de la coca, conflicto y construcción de paz</li>
+      <li>Relaciones espaciales entre territorios</li>
+    </ul>
+  </section>
+
+  <section class="puntos" aria-labelledby="puntos-t">
+    <div class="puntos-lienzo">
+      <canvas role="img" aria-label="Mapa de Colombia en el que cada punto es un municipio. El texto de cada paso describe lo que muestra."></canvas>
+      <p class="puntos-dato" aria-hidden="true"></p>
+    </div>
+    <div class="puntos-pasos">
+      <div class="paso" data-paso="pais">
+        <h2 id="puntos-t">Cada punto es un municipio</h2>
+        <p>Mi unidad de análisis es el municipio, porque allí se ve quién recibe los recursos públicos y quién se queda sin ellos. Este es el país con el que trabajo, y cada pregunta lo ordena de una manera distinta.</p>
+      </div>
+      <div class="paso" data-paso="regalias">
+        <h3>¿Quién paga la transición energética en los municipios petroleros?</h3>
+        <p>El tamaño muestra qué parte de los ingresos de cada municipio vino de las regalías entre 2019 y 2024. En la mitad de ellos fue menos del 5&nbsp;%, mientras que en 38, en coral, fue el 30&nbsp;% o más.</p>
+        <p class="paso-fuente">Datos: DNP, ejecuciones presupuestales. <a href="ficha.html">Ver la investigación</a></p>
+      </div>
+      <div class="paso" data-paso="pdet">
+        <h3>¿Se tradujo la designación PDET en más actividad económica?</h3>
+        <p>En 2017 se designaron 170 municipios para los Programas de Desarrollo con Enfoque Territorial, que aparecen aquí en coral.</p>
+        <p class="paso-fuente">Datos: Decreto 893 de 2017.</p>
+      </div>
+      <div class="paso" data-paso="brecha">
+        <h3>La distancia que ya existía</h3>
+        <p>Al ordenarlos por valor agregado por habitante, el municipio PDET mediano produjo 13,8 millones de pesos en 2023 y el resto 19,1 millones. Esa brecha es anterior al programa, por lo que no mide su efecto, y para estimarlo comparo la evolución de los PDET con la de otros municipios afectados por el conflicto.</p>
+        <p class="paso-fuente">Datos: DANE, valor agregado municipal, pesos corrientes. <a href="trabajo-pdet.html">Ver la investigación</a></p>
+      </div>
+      <div class="paso paso-largo" data-paso="coca">
+        <div class="paso-fijo">
+        <h3>¿Cómo cambió el mapa de la coca en dos décadas?</h3>
+        <p>El área sembrada bajó hasta 2012 y después se multiplicó por cinco, mientras el número de municipios con cultivos disminuyó. Es decir, hay más coca en menos municipios.</p>
+        <p class="paso-fuente">Datos: SIMCI (UNODC), en TerriData del DNP, 2002-2023. <a href="trabajo-regimen.html">Ver la investigación</a></p>
+        </div>
+      </div>
+      <div class="paso" data-paso="fin">
+        <h3>¿Cómo se relaciona la presencia del Estado con el crecimiento territorial?</h3>
+        <p>Esta investigación está en curso.</p>
+        <p class="paso-fuente"><a href="investigacion.html">Ver todas las investigaciones</a></p>
+      </div>
+    </div>
+  </section>
+
+  <h2>Documentos para leer</h2>
+  <ul class="estante">
+    <li><a href="biblioteca.html"><img src="img/portada-herencia.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Documento de trabajo</span><span class="estante-titulo">Herencia de violencia sexual y silencio en las niñas del posconflicto colombiano</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-informe-meta.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe departamental</span><span class="estante-titulo">Coyuntura económica del Meta 2023-2026</span></span></a></li>
+    <li><a href="biblioteca.html"><img src="img/portada-regiones.webp" width="520" height="693" alt="" loading="lazy"><span class="estante-texto"><span class="estante-tipo">Informe regional</span><span class="estante-titulo">Coyuntura económica de las regiones de Colombia 2023-2026</span></span></a></li>
+  </ul>
+  <p><a class="enlace-mas" href="biblioteca.html">Ver los 12 documentos en la Biblioteca</a></p>
+
+
+  <h2>Gráficos destacados</h2>
+  <ul class="vitrina">
+    <li><a href="graficos.html#vulnerabilidad"><img src="img/g-vulnerabilidad.webp" width="1120" height="1400" alt="" loading="lazy"><span>¿Qué municipios son más vulnerables a la caída de las regalías?</span></a></li>
+    <li><a href="graficos.html#cuerdas"><img src="img/g-cuerdas.webp" width="1445" height="1600" alt="" loading="lazy"><span>¿Entre qué regiones se sincronizan los cultivos de coca?</span></a></li>
+    <li><a href="graficos.html#bivariado"><img src="img/g-bivariado.webp" width="1600" height="1269" alt="" loading="lazy"><span>¿Dónde coinciden el legado de la guerra, el embarazo en niñas y el silencio?</span></a></li>
+  </ul>
+  <p><a class="enlace-mas" href="graficos.html">Ver los 30 gráficos</a></p>
+
+  <h2>Observatorio económico</h2>
+  <div class="obs-franja">
+    <p>Plataforma de datos con 1.899 indicadores económicos y sociales del país, los departamentos y los municipios de Colombia, con mapas, comparaciones, series de tiempo, fichas territoriales y descarga de bases.</p>
+    <p class="enlaces"><a href="observatorio.html">Abrir el observatorio</a></p>
+  </div>
+
+  <h2 id="lineas">Líneas de investigación</h2>
+  <ul class="lineas">
+    <li><h3><a href="investigacion.html">Economía pública y finanzas territoriales</a></h3><p>Regalías, recaudo propio y vulnerabilidad fiscal de los municipios frente a la transición energética.</p></li>
+    <li><h3><a href="investigacion.html">Conflicto, construcción de paz y desarrollo territorial</a></h3><p>Cultivos de coca, aspersión aérea, Programas de Desarrollo con Enfoque Territorial y sus efectos en la actividad económica municipal.</p></li>
+    <li><h3><a href="investigacion.html">Recursos naturales y sustentabilidad</a></h3><p>Dependencia extractiva, diversificación productiva y turismo en territorios rurales.</p></li>
+    <li><h3><a href="investigacion.html">Métodos cuantitativos</a></h3><p>Econometría espacial, evaluación de políticas públicas e inteligencia artificial aplicada a la econometría.</p></li>
+  </ul>
+
+  <h2>Trabajos recientes</h2>
+  <div class="estado-trabajos">
+  <ul class="trabajos">
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg>Listo para envío</p>
+      <h3><a href="ficha.html">¿Quién paga la transición? Geografía de la vulnerabilidad fiscal y productiva de los municipios petroleros colombianos</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3><a href="trabajo-regimen.html">Del régimen al territorio: asimetría, sincronización y estructura emergente de los cultivos de coca en los municipios de Colombia, 2001-2023</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera</p>
+    </li>
+    <li class="trabajo">
+      <p class="estado"><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg>Manuscrito en preparación</p>
+      <h3><a href="trabajo-aspersion.html">Fin de la aspersión aérea y consolidación de núcleos cocaleros en Colombia, 2003-2023</a></h3>
+      <p class="autores">Dorcas Saray Caicedo Mosquera, Adriana Patricia Gaitán Mosquera y Andrea Danitza Alfonso</p>
+    </li>
+  </ul>
+      <aside class="leyenda" aria-labelledby="leyenda-t">
+        <p class="rotulo" id="leyenda-t">Estado de los trabajos</p>
+        <ol>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-prep"/></svg><a href="investigacion.html#investigaciones">Manuscrito en preparación</a><span class="n">6</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-final"/></svg><a href="investigacion.html#investigaciones">Investigación finalizada</a><span class="n">1</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-listo"/></svg><a href="investigacion.html#investigaciones">Listo para envío</a><span class="n">1</span></li>
+          <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-enviado"/></svg><span>Enviado</span><span class="n">0</span></li>
+          <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-evaluacion"/></svg><span>En evaluación</span><span class="n">0</span></li>
+          <li class="vacio"><svg class="simbolo" aria-hidden="true"><use href="#s-aceptado"/></svg><span>Aceptado</span><span class="n">0</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg><a href="biblioteca.html">Documento de trabajo con DOI</a><span class="n">1</span></li>
+          <li><svg class="simbolo" aria-hidden="true"><use href="#s-publicado"/></svg><a href="investigacion.html#publicaciones">Publicado</a><span class="n">12</span></li>
+        </ol>
+        <small>Cada trabajo muestra su estado según la evidencia disponible. Un manuscrito listo para envío no se presenta como enviado.</small>
+      </aside>
+  </div>
+  <p style="margin-top:1.25rem"><a class="enlace-mas" href="investigacion.html">Ver todos los trabajos</a></p>
+
+  <h2 id="contacto">Contacto</h2>
+  <section class="contacto contacto-amplio contacto-sin-foto">
+    <div class="contacto-texto">
+      <p class="contacto-titulo">Conversemos sobre investigación</p>
+      <p>Estoy abierta a colaborar en proyectos de investigación, evaluaciones de políticas públicas y análisis de datos territoriales, así como a participar en seminarios, congresos y redes académicas.</p>
+      <ul class="temas-contacto">
+        <li>Coautorías y proyectos conjuntos</li>
+        <li>Evaluación de políticas públicas</li>
+        <li>Econometría espacial y datos municipales</li>
+        <li>Ponencias y divulgación</li>
+      </ul>
+      <ul class="canales">
+        <li><span>Correo</span><a href="mailto:caicedodorcas1209@gmail.com">caicedodorcas1209@gmail.com</a></li>
+        <li><span>WhatsApp</span><a href="https://wa.me/573245706318">+57 324 570 6318</a></li>
+        <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/dorcas-caicedo/">dorcas-caicedo</a></li>
+        <li><span>ORCID</span><a href="https://orcid.org/0000-0001-7061-5973">0000-0001-7061-5973</a></li>
+        <li><span>GitHub</span><a href="https://github.com/Dorcas-Mosquera">Dorcas-Mosquera</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+```
+
+```{=html}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://dorcas-mosquera.github.io/#persona",
+  "name": "Dorcas Saray Caicedo Mosquera",
+  "givenName": "Dorcas Saray",
+  "familyName": "Caicedo Mosquera",
+  "alternateName": [
+    "Dorcas Caicedo",
+    "Saray Caicedo",
+    "D. S. Caicedo Mosquera",
+    "Caicedo Mosquera, Dorcas Saray",
+    "Dorcas Caicedo Mosquera"
+  ],
+  "url": "https://dorcas-mosquera.github.io/",
+  "image": "https://dorcas-mosquera.github.io/img/retrato.jpg",
+  "jobTitle": "Economista e investigadora",
+  "description": "Economista e investigadora con enfoque territorial. Economía regional, políticas públicas, econometría espacial y desarrollo territorial en Colombia.",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad de los Llanos"
+  },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Universidad de los Llanos"
+  },
+  "knowsAbout": [
+    "Economía regional",
+    "Economía pública",
+    "Econometría espacial",
+    "Desarrollo territorial",
+    "Evaluación de políticas públicas",
+    "Métodos cuantitativos"
+  ],
+  "email": "mailto:caicedodorcas1209@gmail.com",
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0000-0001-7061-5973",
+    "url": "https://orcid.org/0000-0001-7061-5973"
+  },
+  "sameAs": [
+    "https://orcid.org/0000-0001-7061-5973",
+    "https://www.linkedin.com/in/dorcas-caicedo/",
+    "https://github.com/Dorcas-Mosquera"
+  ]
+}
+</script>
+<link rel="canonical" href="https://dorcas-mosquera.github.io/">
+```

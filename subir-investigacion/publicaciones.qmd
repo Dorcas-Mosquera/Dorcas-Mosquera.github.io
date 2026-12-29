@@ -1,0 +1,22 @@
+---
+title: "Publicaciones"
+description: "Las publicaciones de Dorcas Caicedo ahora están en la página Investigación y publicaciones."
+pagetitle: "Publicaciones. Dorcas Caicedo"
+format:
+  html:
+    include-in-header:
+      - _cabecera.html
+      - text: |
+          <link rel="canonical" href="https://dorcas-mosquera.github.io/investigacion.html">
+          <meta http-equiv="refresh" content="0; url=investigacion.html#publicaciones">
+---
+
+```{=html}
+<!-- Esta direccion se conserva para no romper enlaces ni resultados de Google: lleva a investigacion.html. -->
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <h1>Publicaciones</h1>
+    <p class="columna">Esta sección ahora está en <a href="investigacion.html#publicaciones">Investigación y publicaciones</a>.</p>
+  </div>
+</main>
+```
