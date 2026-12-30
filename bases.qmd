@@ -1,0 +1,118 @@
+---
+title: "Bases de datos y coberturas del Observatorio"
+description: "Todas las bases de datos del Observatorio Económico Territorial de Colombia, con su entidad, periodo, cobertura territorial y forma de acceso."
+pagetitle: "Bases de datos y coberturas. Observatorio Económico Territorial de Colombia"
+---
+
+```{=html}
+<main id="contenido" class="plancha">
+  <div class="cabeza-pagina">
+    <p class="antetitulo"><a href="observatorio.html">Observatorio Económico Territorial de Colombia</a></p>
+    <h1>Bases de datos y coberturas</h1>
+    <p class="columna">Esta tabla reúne todas las bases del observatorio e indica qué entidad produce cada una, qué años abarca y para cuántos territorios tiene datos. En total son 1.827 indicadores en el catálogo y 9 bases para descargar.</p>
+  </div>
+  <p class="tb-buscar"><label for="tb-q">Buscar por base, entidad o cobertura</label><input id="tb-q" type="search" autocomplete="off"></p>
+  <p id="tb-n" class="tb-n" role="status">43 bases</p>
+  <div class="tb-marco" tabindex="0" role="region" aria-label="Tabla de bases, se puede desplazar hacia los lados">
+    <table class="tb" data-quarto-disable-processing="true" aria-label="Bases de datos del observatorio con entidad, periodo, cobertura, contenido y acceso">
+      <thead><tr><th scope="col">Base</th><th scope="col">Entidad</th><th scope="col">Periodo</th><th scope="col">Cobertura</th><th scope="col">Contenido</th><th scope="col">Acceso</th></tr></thead>
+      <tbody id="fuentes">
+        <tr class="tb-grupo"><th colspan="6" scope="rowgroup">Bases del catálogo</th></tr>
+        <tr><th scope="row">Panel municipal, características generales<span class="tb-des">Área, ruralidad y población total, rural y de cabecera</span></th><td data-t="Entidad">CEDE, Universidad de los Andes</td><td data-t="Periodo">1993 a 2023</td><td data-t="Cobertura">1.122 municipios</td><td data-t="Contenido">5 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Valor agregado municipal<span class="tb-des">Valor agregado total y por actividades primarias, secundarias y terciarias</span></th><td data-t="Entidad">DANE</td><td data-t="Periodo">2011 a 2024</td><td data-t="Cobertura">1.123 municipios</td><td data-t="Contenido">4 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">PIB departamental<span class="tb-des">PIB de los departamentos y del país, y PIB por habitante</span></th><td data-t="Entidad">DANE</td><td data-t="Periodo">2005 a 2025</td><td data-t="Cobertura">País y 32 departamentos</td><td data-t="Contenido">3 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Pobreza monetaria departamental<span class="tb-des">Pobreza monetaria y extrema, Gini e ingreso por persona</span></th><td data-t="Entidad">DANE</td><td data-t="Periodo">2021 a 2025</td><td data-t="Cobertura">País y 24 departamentos</td><td data-t="Contenido">6 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Operaciones efectivas de caja municipales<span class="tb-des">Ingresos, gastos, regalías, inversión y financiamiento de los municipios</span></th><td data-t="Entidad">DNP</td><td data-t="Periodo">2000 a 2025</td><td data-t="Cobertura">1.103 municipios</td><td data-t="Contenido">33 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Educación preescolar, básica y media<span class="tb-des">Cobertura, deserción, repitencia, aprobación y matrícula</span></th><td data-t="Entidad">Ministerio de Educación Nacional</td><td data-t="Periodo">2011 a 2024</td><td data-t="Cobertura">33 departamentos (con Bogotá)</td><td data-t="Contenido">32 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Feminicidio<span class="tb-des">Víctimas de feminicidio registradas por municipio</span></th><td data-t="Entidad">Fiscalía General de la Nación</td><td data-t="Periodo">2015 a 2026</td><td data-t="Cobertura">662 municipios</td><td data-t="Contenido">1 indicador</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Producción de crudo<span class="tb-des">Producción fiscalizada de petróleo</span></th><td data-t="Entidad">ANH</td><td data-t="Periodo">2013 a 2026</td><td data-t="Cobertura">22 departamentos y 112 municipios</td><td data-t="Contenido">2 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Producción de gas<span class="tb-des">Producción fiscalizada de gas</span></th><td data-t="Entidad">ANH</td><td data-t="Periodo">2014 a 2026</td><td data-t="Cobertura">24 departamentos y 133 municipios</td><td data-t="Contenido">1 indicador</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Indicadores propios<span class="tb-des">Indicadores calculados con las demás fuentes, con fórmula y limitaciones</span></th><td data-t="Entidad">Observatorio</td><td data-t="Periodo">2000 a 2025</td><td data-t="Cobertura">1.123 municipios</td><td data-t="Contenido">12 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+      </tbody>
+      <tbody id="terridata">
+        <tr class="tb-grupo"><th colspan="6" scope="rowgroup">TerriData, por tema (1.728 indicadores)</th></tr>
+        <tr><th scope="row">Administración pública</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2022</td><td data-t="Cobertura">32 departamentos y 1.089 municipios</td><td data-t="Contenido">27 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Ambiente</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2000 a 2026</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">82 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Censo 2005 y proyecciones DANE</th><td data-t="Entidad">DNP</td><td data-t="Periodo">1985 a 2020</td><td data-t="Cobertura">País, 32 departamentos y 1.101 municipios</td><td data-t="Contenido">136 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Ciencia, Tecnología e Innovación</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2000 a 2021</td><td data-t="Cobertura">32 departamentos</td><td data-t="Contenido">1 indicador</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Convivencia y seguridad ciudadana</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2003 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">46 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Cultura</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2022</td><td data-t="Cobertura">1.071 municipios</td><td data-t="Contenido">5 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Demografía y población</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2010 a 2070<span class="tb-des">con proyecciones</span></td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">219 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Descripción general</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2000 a 2070<span class="tb-des">con proyecciones</span></td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">4 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Economía</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2000 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">516 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Educación</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2003 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">37 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Finanzas públicas</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2000 a 2024</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">145 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Índice de Ciudades Modernas (ICM)</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2010 a 2024</td><td data-t="Cobertura">1.102 municipios</td><td data-t="Contenido">21 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Justicia y derecho</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2007 a 2025</td><td data-t="Cobertura">País, 31 departamentos y 887 municipios</td><td data-t="Contenido">65 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Medición de desempeño departamental</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2020 a 2024</td><td data-t="Cobertura">País y 32 departamentos</td><td data-t="Contenido">3 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Medición de desempeño municipal</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2016 a 2024</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">31 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Mercado laboral</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2009 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.101 municipios</td><td data-t="Contenido">30 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Ordenamiento Territorial</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2012 a 2024</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">46 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Paz y víctimas</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2002 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">19 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Pobreza</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2002 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">134 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Presupuesto general de la nación</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2010 a 2016</td><td data-t="Cobertura">País y 32 departamentos</td><td data-t="Contenido">2 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Salud</th><td data-t="Entidad">DNP</td><td data-t="Periodo">1998 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">50 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Seguridad integral marítima y fluvial</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2000 a 2022</td><td data-t="Cobertura">País, 32 departamentos y 1.071 municipios</td><td data-t="Contenido">45 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Turismo</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2015 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">8 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+        <tr><th scope="row">Vivienda y acceso a servicios públicos</th><td data-t="Entidad">DNP</td><td data-t="Periodo">2005 a 2025</td><td data-t="Cobertura">País, 32 departamentos y 1.102 municipios</td><td data-t="Contenido">56 indicadores</td><td data-t="Acceso"><a href="observatorio-app/index.html#catalogo">Catálogo</a></td></tr>
+      </tbody>
+      <tbody id="descargas">
+        <tr class="tb-grupo"><th colspan="6" scope="rowgroup">Bases para descargar en Excel o CSV</th></tr>
+        <tr><th scope="row">Registro Nacional de Turismo, Meta<span class="tb-des">Prestadores de servicios turísticos, anonimizado</span></th><td data-t="Entidad">Ministerio de Comercio, Industria y Turismo</td><td data-t="Periodo">2012 a 2026</td><td data-t="Cobertura">Meta: 29 municipios, algunos agrupados</td><td data-t="Contenido">6.632 registros</td><td data-t="Acceso"><a href="observatorio-app/data/rnt-meta-anonimizado.xlsx" download>Excel</a> <a href="observatorio-app/data/rnt-meta-anonimizado.csv" download>CSV</a><span class="tb-des">Original reservado: tiene datos personales</span></td></tr>
+        <tr><th scope="row">Alojamiento por municipio y mes, Meta<span class="tb-des">Huéspedes, noches y unidades ocupadas</span></th><td data-t="Entidad">Ministerio de Comercio, Industria y Turismo</td><td data-t="Periodo">2013 a 2025</td><td data-t="Cobertura">Meta: 22 municipios, con cifras reservadas</td><td data-t="Contenido">998 registros</td><td data-t="Acceso"><a href="observatorio-app/data/tra-meta-mensual.xlsx" download>Excel</a> <a href="observatorio-app/data/tra-meta-mensual.csv" download>CSV</a><span class="tb-des">Original reservado: tiene datos personales</span></td></tr>
+        <tr><th scope="row">Alojamiento, total anual, Meta<span class="tb-des">Huéspedes y unidades ocupadas</span></th><td data-t="Entidad">Ministerio de Comercio, Industria y Turismo</td><td data-t="Periodo">2022 a 2025</td><td data-t="Cobertura">Meta: total del departamento</td><td data-t="Contenido">12 registros</td><td data-t="Acceso"><a href="observatorio-app/data/tra-meta-anual.xlsx" download>Excel</a> <a href="observatorio-app/data/tra-meta-anual.csv" download>CSV</a><span class="tb-des">Original reservado: tiene datos personales</span></td></tr>
+        <tr><th scope="row">Motivo de viaje, Meta<span class="tb-des">Huéspedes según el motivo del viaje</span></th><td data-t="Entidad">Ministerio de Comercio, Industria y Turismo</td><td data-t="Periodo">2022 a 2025</td><td data-t="Cobertura">Meta: total del departamento</td><td data-t="Contenido">96 registros</td><td data-t="Acceso"><a href="observatorio-app/data/tra-meta-motivo-viaje.xlsx" download>Excel</a> <a href="observatorio-app/data/tra-meta-motivo-viaje.csv" download>CSV</a><span class="tb-des">Original reservado: tiene datos personales</span></td></tr>
+        <tr><th scope="row">Origen de los huéspedes, Meta<span class="tb-des">Huéspedes por municipio de procedencia y de residencia</span></th><td data-t="Entidad">Ministerio de Comercio, Industria y Turismo</td><td data-t="Periodo">2022 a 2025</td><td data-t="Cobertura">Meta: total del departamento</td><td data-t="Contenido">2.348 registros</td><td data-t="Acceso"><a href="observatorio-app/data/tra-meta-origen-huespedes.xlsx" download>Excel</a> <a href="observatorio-app/data/tra-meta-origen-huespedes.csv" download>CSV</a><span class="tb-des">Original reservado: tiene datos personales</span></td></tr>
+        <tr><th scope="row">Predios por destino económico<span class="tb-des">Predios y área según destino económico y condición</span></th><td data-t="Entidad">UPRA</td><td data-t="Periodo">2014 a 2023</td><td data-t="Cobertura">33 departamentos (con Bogotá) y 1.121 municipios</td><td data-t="Contenido">155.191 registros</td><td data-t="Acceso"><a href="observatorio-app/data/predios-destino-economico.xlsx" download>Excel</a> <a href="observatorio-app/data/predios-destino-economico-csv.zip" download>CSV</a> <a href="observatorio-app/data/original-predios-destino-economico.xlsx" download>Original sin limpiar</a></td></tr>
+        <tr><th scope="row">Predios por rango de tamaño<span class="tb-des">Predios y área según el tamaño del predio</span></th><td data-t="Entidad">UPRA</td><td data-t="Periodo">2014 a 2023</td><td data-t="Cobertura">33 departamentos (con Bogotá) y 1.121 municipios</td><td data-t="Contenido">134.045 registros</td><td data-t="Acceso"><a href="observatorio-app/data/predios-rango-tamano.xlsx" download>Excel</a> <a href="observatorio-app/data/predios-rango-tamano-csv.zip" download>CSV</a> <a href="observatorio-app/data/original-predios-rango-tamano.xlsx" download>Original sin limpiar</a></td></tr>
+        <tr><th scope="row">Concentración de la propiedad<span class="tb-des">Índices de Gini y Theil y disparidades</span></th><td data-t="Entidad">UPRA</td><td data-t="Periodo">2014 a 2024</td><td data-t="Cobertura">31 departamentos y 1.043 municipios</td><td data-t="Contenido">11.267 registros</td><td data-t="Acceso"><a href="observatorio-app/data/concentracion-propiedad-rural.xlsx" download>Excel</a> <a href="observatorio-app/data/concentracion-propiedad-rural.csv" download>CSV</a> <a href="observatorio-app/data/original-concentracion-propiedad-rural.xlsx" download>Original sin limpiar</a></td></tr>
+        <tr><th scope="row">Vigencias catastrales rurales<span class="tb-des">Año de la última vigencia catastral</span></th><td data-t="Entidad">UPRA</td><td data-t="Periodo">A 2023</td><td data-t="Cobertura">33 departamentos (con Bogotá) y 1.121 municipios</td><td data-t="Contenido">1.121 registros</td><td data-t="Acceso"><a href="observatorio-app/data/vigencias-catastrales-rurales.xlsx" download>Excel</a> <a href="observatorio-app/data/vigencias-catastrales-rurales.csv" download>CSV</a> <a href="observatorio-app/data/original-vigencias-catastrales-rurales.xlsx" download>Original sin limpiar</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <h2>Cómo leer la cobertura</h2>
+  <p class="columna">El periodo va del primer al último año con datos y la cobertura cuenta los territorios con al menos un dato, de modo que un indicador puede tener menos años o menos municipios que los de su base. El catálogo muestra el detalle de cada indicador. Los conteos se calcularon sobre los datos publicados en diciembre de 2026.</p>
+</main>
+<style>
+.tb-buscar { display: grid; gap: 0.4rem; max-width: 28rem; margin: 0 0 0.5rem; }
+.tb-buscar label { font-weight: 600; color: var(--blanco); }
+.tb-buscar input { min-height: 44px; padding: 0 0.9rem; font: inherit; color: var(--blanco); background: rgba(151, 235, 219, 0.06); border: 1px solid rgba(151, 235, 219, 0.5); border-radius: var(--radio); }
+.tb-buscar input:focus-visible { outline: 2px solid var(--aqua); outline-offset: 2px; }
+.tb-n { margin: 0 0 1rem; font-size: 0.9rem; color: var(--tinta-2); }
+.tb-marco { overflow-x: auto; }
+.tb-marco:focus-visible { outline: 2px solid var(--aqua); outline-offset: 2px; }
+.tb { width: 100%; min-width: 60rem; border-collapse: collapse; font-size: 0.94rem; line-height: 1.4; }
+.tb th, .tb td { text-align: left; vertical-align: top; padding: 0.7rem 0.9rem 0.7rem 0; border-bottom: 1px solid var(--linea); }
+.tb thead th { font-size: 0.75rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--aqua); }
+.tb tbody th { font-weight: 600; color: var(--blanco); width: 30%; }
+.tb-des { display: block; font-weight: 400; font-size: 0.88rem; color: var(--tinta-2); }
+.tb tbody tr.tb-grupo th { width: auto; padding-top: 2rem; font-size: 1.1rem; font-weight: 700; color: var(--aqua); }
+.tb td[data-t="Periodo"], .tb td[data-t="Contenido"] { white-space: nowrap; }
+.tb td a { display: inline-block; padding: 0.15rem 0.5rem 0.15rem 0; }
+.tb [hidden] { display: none; }
+</style>
+<script>
+// Filtra las filas de la tabla sin distinguir tildes ni mayusculas.
+(function () {
+  var caja = document.getElementById("tb-q"), aviso = document.getElementById("tb-n");
+  if (!caja) return;
+  function limpio(t) { return t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); }
+  var grupos = [].map.call(document.querySelectorAll(".tb tbody"), function (g) {
+    var titulo = limpio(g.querySelector(".tb-grupo").textContent);
+    return { nodo: g, filas: [].map.call(g.querySelectorAll("tr:not(.tb-grupo)"), function (f) { return { nodo: f, texto: limpio(f.textContent) + " " + titulo }; }) };
+  });
+  caja.addEventListener("input", function () {
+    var palabras = limpio(caja.value).split(/\s+/).filter(Boolean), total = 0;
+    grupos.forEach(function (g) {
+      var n = 0;
+      g.filas.forEach(function (f) {
+        var si = palabras.every(function (p) { return f.texto.indexOf(p) >= 0; });
+        f.nodo.hidden = !si; if (si) n++;
+      });
+      g.nodo.hidden = !n; total += n;
+    });
+    aviso.textContent = total === 0 ? "Ninguna base coincide con la búsqueda" : total === 1 ? "1 base" : total + " bases";
+  });
+})();
+</script>
+```
