@@ -1,0 +1,2349 @@
+﻿grupo,anio,tipo,lugar,huespedes
+1,2022,procedencia,Acacías,23
+1,2022,procedencia,Armenia,17
+1,2022,procedencia,Barrancabermeja,17
+1,2022,procedencia,Barranquilla,18
+1,2022,procedencia,"Bogotá, D.C.",11124
+1,2022,procedencia,Bucaramanga,29
+1,2022,procedencia,Cabuyaro,9
+1,2022,procedencia,Cali,72
+1,2022,procedencia,Cartagena De Indias,38
+1,2022,procedencia,Cartago,12
+1,2022,procedencia,Chía,22
+1,2022,procedencia,Cota,20
+1,2022,procedencia,Cúcuta,36
+1,2022,procedencia,Duitama,11
+1,2022,procedencia,El Calvario,6
+1,2022,procedencia,Envigado,14
+1,2022,procedencia,Floridablanca,8
+1,2022,procedencia,Fuente De Oro,6
+1,2022,procedencia,Funza,6
+1,2022,procedencia,Fusagasugá,17
+1,2022,procedencia,Fómeque,5
+1,2022,procedencia,Granada,51
+1,2022,procedencia,Guachetá,5
+1,2022,procedencia,Ibagué,28
+1,2022,procedencia,Itagüí,5
+1,2022,procedencia,Lejanías,6
+1,2022,procedencia,Madrid,7
+1,2022,procedencia,Manizales,19
+1,2022,procedencia,Mapiripán,5
+1,2022,procedencia,Medellín,171
+1,2022,procedencia,Medina,5
+1,2022,procedencia,Melgar,10
+1,2022,procedencia,Mesetas,6
+1,2022,procedencia,Moniquirá,9
+1,2022,procedencia,Mosquera,35
+1,2022,procedencia,Municipios con menos de 5 huéspedes,128
+1,2022,procedencia,Neiva,73
+1,2022,procedencia,Otro lugar o no reconocido,331
+1,2022,procedencia,Pasto,8
+1,2022,procedencia,Pereira,34
+1,2022,procedencia,Popayán,8
+1,2022,procedencia,Puerto Carreño,7
+1,2022,procedencia,Puerto Gaitán,880
+1,2022,procedencia,Puerto Lleras,5
+1,2022,procedencia,Puerto López,15
+1,2022,procedencia,San Alberto,10
+1,2022,procedencia,San José Del Guaviare,51
+1,2022,procedencia,Santa Marta,10
+1,2022,procedencia,Tunja,42
+1,2022,procedencia,Villanueva,21
+1,2022,procedencia,Villavicencio,1090
+1,2022,procedencia,Yopal,132
+1,2022,procedencia,Zipaquirá,10
+1,2022,procedencia,Ábrego,12
+1,2022,residencia,Acacías,37
+1,2022,residencia,Aguazul,5
+1,2022,residencia,Arauca,7
+1,2022,residencia,Armenia,21
+1,2022,residencia,Barrancabermeja,16
+1,2022,residencia,Barranquilla,22
+1,2022,residencia,Bello,5
+1,2022,residencia,"Bogotá, D.C.",10611
+1,2022,residencia,Bucaramanga,27
+1,2022,residencia,Cabuyaro,7
+1,2022,residencia,Cajicá,37
+1,2022,residencia,Cali,65
+1,2022,residencia,Cartagena De Indias,32
+1,2022,residencia,Cartago,6
+1,2022,residencia,Chocontá,7
+1,2022,residencia,Chía,57
+1,2022,residencia,Colombia,58
+1,2022,residencia,Cota,11
+1,2022,residencia,Cáqueza,6
+1,2022,residencia,Cúcuta,32
+1,2022,residencia,Duitama,12
+1,2022,residencia,El Calvario,6
+1,2022,residencia,Envigado,15
+1,2022,residencia,Facatativá,9
+1,2022,residencia,Florencia,5
+1,2022,residencia,Floridablanca,10
+1,2022,residencia,Fuente De Oro,6
+1,2022,residencia,Funza,7
+1,2022,residencia,Fusagasugá,40
+1,2022,residencia,Fómeque,5
+1,2022,residencia,Girardot,5
+1,2022,residencia,Granada,50
+1,2022,residencia,Guachetá,7
+1,2022,residencia,Ibagué,38
+1,2022,residencia,Inírida,7
+1,2022,residencia,Itagüí,5
+1,2022,residencia,La Calera,6
+1,2022,residencia,Lejanías,6
+1,2022,residencia,Madrid,15
+1,2022,residencia,Manizales,23
+1,2022,residencia,Medellín,143
+1,2022,residencia,Mitú,11
+1,2022,residencia,Moniquirá,5
+1,2022,residencia,Mosquera,43
+1,2022,residencia,Municipios con menos de 5 huéspedes,180
+1,2022,residencia,Neiva,96
+1,2022,residencia,Otro lugar o no reconocido,273
+1,2022,residencia,Pasto,8
+1,2022,residencia,Pereira,31
+1,2022,residencia,Popayán,8
+1,2022,residencia,Puerto Carreño,7
+1,2022,residencia,Puerto Gaitán,737
+1,2022,residencia,Puerto López,15
+1,2022,residencia,Puerto Rico,9
+1,2022,residencia,Restrepo,5
+1,2022,residencia,Rionegro,7
+1,2022,residencia,San José Del Guaviare,31
+1,2022,residencia,San Martín,8
+1,2022,residencia,Santa Marta,13
+1,2022,residencia,Sin información,59
+1,2022,residencia,Soacha,9
+1,2022,residencia,Sogamoso,6
+1,2022,residencia,Subachoque,9
+1,2022,residencia,Sutatausa,6
+1,2022,residencia,Tunja,40
+1,2022,residencia,Ubaque,7
+1,2022,residencia,Ubaté,7
+1,2022,residencia,Valledupar,5
+1,2022,residencia,Villanueva,13
+1,2022,residencia,Villavicencio,1457
+1,2022,residencia,Yopal,130
+1,2022,residencia,Zipaquirá,15
+1,2023,procedencia,Abejorral,15
+1,2023,procedencia,Acacías,571
+1,2023,procedencia,Achí,7
+1,2023,procedencia,Aguachica,5
+1,2023,procedencia,Aguazul,73
+1,2023,procedencia,Alpujarra,9
+1,2023,procedencia,Apartadó,5
+1,2023,procedencia,Arauca,137
+1,2023,procedencia,Arauquita,6
+1,2023,procedencia,Armenia,91
+1,2023,procedencia,Barbosa,17
+1,2023,procedencia,Barranca De Upía,19
+1,2023,procedencia,Barrancabermeja,112
+1,2023,procedencia,Barrancominas,5
+1,2023,procedencia,Barranquilla,305
+1,2023,procedencia,Bello,19
+1,2023,procedencia,Bochalema,11
+1,2023,procedencia,"Bogotá, D.C.",91527
+1,2023,procedencia,Bolívar,16
+1,2023,procedencia,Boyacá,82
+1,2023,procedencia,Bucaramanga,336
+1,2023,procedencia,Buenaventura,10
+1,2023,procedencia,Bugalagrande,5
+1,2023,procedencia,Cabuyaro,26
+1,2023,procedencia,Cajicá,159
+1,2023,procedencia,Caldas,9
+1,2023,procedencia,Cali,657
+1,2023,procedencia,Cartagena De Indias,346
+1,2023,procedencia,Cartago,22
+1,2023,procedencia,Castilla La Nueva,67
+1,2023,procedencia,Chiquinquirá,10
+1,2023,procedencia,Choachí,50
+1,2023,procedencia,Chía,150
+1,2023,procedencia,Colombia,28
+1,2023,procedencia,Corozal,7
+1,2023,procedencia,Cota,155
+1,2023,procedencia,Cumaral,103
+1,2023,procedencia,Cumaribo,40
+1,2023,procedencia,Cáqueza,18
+1,2023,procedencia,Cúcuta,94
+1,2023,procedencia,Dosquebradas,12
+1,2023,procedencia,Duitama,32
+1,2023,procedencia,El Calvario,9
+1,2023,procedencia,El Castillo,22
+1,2023,procedencia,El Colegio,10
+1,2023,procedencia,Envigado,87
+1,2023,procedencia,Facatativá,31
+1,2023,procedencia,Flandes,5
+1,2023,procedencia,Florencia,34
+1,2023,procedencia,Floridablanca,60
+1,2023,procedencia,Funza,84
+1,2023,procedencia,Fusagasugá,52
+1,2023,procedencia,Fómeque,23
+1,2023,procedencia,Gachancipá,7
+1,2023,procedencia,Garagoa,7
+1,2023,procedencia,Girardot,20
+1,2023,procedencia,Granada,349
+1,2023,procedencia,Guachetá,11
+1,2023,procedencia,Guamal,47
+1,2023,procedencia,Guayabetal,5
+1,2023,procedencia,Hato Corozal,8
+1,2023,procedencia,Ibagué,266
+1,2023,procedencia,Inírida,46
+1,2023,procedencia,Itagüí,10
+1,2023,procedencia,La Dorada,13
+1,2023,procedencia,La Macarena,8
+1,2023,procedencia,La Primavera,7
+1,2023,procedencia,La Unión,6
+1,2023,procedencia,Lejanías,76
+1,2023,procedencia,Leticia,12
+1,2023,procedencia,Macanal,5
+1,2023,procedencia,Madrid,82
+1,2023,procedencia,Manizales,130
+1,2023,procedencia,Maní,25
+1,2023,procedencia,Mapiripán,23
+1,2023,procedencia,Medellín,1566
+1,2023,procedencia,Medina,6
+1,2023,procedencia,Melgar,7
+1,2023,procedencia,Mesetas,34
+1,2023,procedencia,Mitú,21
+1,2023,procedencia,Mocoa,6
+1,2023,procedencia,Monterrey,29
+1,2023,procedencia,Montería,40
+1,2023,procedencia,Mosquera,112
+1,2023,procedencia,Municipios con menos de 5 huéspedes,306
+1,2023,procedencia,Nariño,27
+1,2023,procedencia,Neiva,359
+1,2023,procedencia,Otro lugar o no reconocido,3240
+1,2023,procedencia,Paipa,39
+1,2023,procedencia,Palmira,20
+1,2023,procedencia,Paratebueno,6
+1,2023,procedencia,Pasto,40
+1,2023,procedencia,Paz De Ariporo,68
+1,2023,procedencia,Pereira,187
+1,2023,procedencia,Pitalito,7
+1,2023,procedencia,Popayán,33
+1,2023,procedencia,Pore,6
+1,2023,procedencia,Puerto Alegría,6
+1,2023,procedencia,Puerto Carreño,66
+1,2023,procedencia,Puerto Concordia,10
+1,2023,procedencia,Puerto Gaitán,4505
+1,2023,procedencia,Puerto Lleras,18
+1,2023,procedencia,Puerto López,262
+1,2023,procedencia,Puerto Rico,47
+1,2023,procedencia,Páez,14
+1,2023,procedencia,Quetame,10
+1,2023,procedencia,Quibdó,24
+1,2023,procedencia,Restrepo,167
+1,2023,procedencia,Rionegro,12
+1,2023,procedencia,Sabaneta,15
+1,2023,procedencia,Samacá,5
+1,2023,procedencia,San Carlos De Guaroa,20
+1,2023,procedencia,San Gil,7
+1,2023,procedencia,San José,10
+1,2023,procedencia,San José Del Guaviare,322
+1,2023,procedencia,San Juan De Arama,14
+1,2023,procedencia,San Juan Del Cesar,6
+1,2023,procedencia,San Juanito,95
+1,2023,procedencia,San Martín,51
+1,2023,procedencia,Santa Marta,47
+1,2023,procedencia,Santa Rosa De Cabal,6
+1,2023,procedencia,Santander De Quilichao,16
+1,2023,procedencia,Saravena,7
+1,2023,procedencia,Simijaca,27
+1,2023,procedencia,Sin información,607
+1,2023,procedencia,Sincelejo,8
+1,2023,procedencia,Soacha,65
+1,2023,procedencia,Sogamoso,67
+1,2023,procedencia,Sopó,12
+1,2023,procedencia,Sutatausa,5
+1,2023,procedencia,Tabio,20
+1,2023,procedencia,Tame,23
+1,2023,procedencia,Tauramena,54
+1,2023,procedencia,Tenjo,7
+1,2023,procedencia,Tocancipá,20
+1,2023,procedencia,Trinidad,24
+1,2023,procedencia,Tuluá,17
+1,2023,procedencia,Tunja,245
+1,2023,procedencia,Turbaco,9
+1,2023,procedencia,Ubaque,10
+1,2023,procedencia,Ubaté,10
+1,2023,procedencia,Une,6
+1,2023,procedencia,Uribe,46
+1,2023,procedencia,Valledupar,63
+1,2023,procedencia,Villanueva,184
+1,2023,procedencia,Villavicencio,8019
+1,2023,procedencia,Villavieja,5
+1,2023,procedencia,Villeta,5
+1,2023,procedencia,Vistahermosa,37
+1,2023,procedencia,Vélez,9
+1,2023,procedencia,Yopal,1420
+1,2023,procedencia,Yumbo,9
+1,2023,procedencia,Zipaquirá,108
+1,2023,procedencia,Ábrego,20
+1,2023,residencia,Abejorral,8
+1,2023,residencia,Acacías,627
+1,2023,residencia,Agua De Dios,5
+1,2023,residencia,Aguachica,32
+1,2023,residencia,Aguadas,6
+1,2023,residencia,Aguazul,119
+1,2023,residencia,Aipe,7
+1,2023,residencia,Alcalá,20
+1,2023,residencia,Almeida,9
+1,2023,residencia,Alpujarra,9
+1,2023,residencia,Apartadó,8
+1,2023,residencia,Aquitania,10
+1,2023,residencia,Arauca,148
+1,2023,residencia,Arbeláez,5
+1,2023,residencia,Armenia,153
+1,2023,residencia,Ayapel,6
+1,2023,residencia,Barbosa,20
+1,2023,residencia,Barranca De Upía,10
+1,2023,residencia,Barrancabermeja,209
+1,2023,residencia,Barrancominas,7
+1,2023,residencia,Barranquilla,440
+1,2023,residencia,Bello,46
+1,2023,residencia,Bochalema,10
+1,2023,residencia,"Bogotá, D.C.",80664
+1,2023,residencia,Bojacá,5
+1,2023,residencia,Bolívar,37
+1,2023,residencia,Boyacá,197
+1,2023,residencia,Bucaramanga,681
+1,2023,residencia,Buenaventura,13
+1,2023,residencia,Buenavista,5
+1,2023,residencia,Buenos Aires,11
+1,2023,residencia,Bugalagrande,20
+1,2023,residencia,Cabuyaro,18
+1,2023,residencia,Cajicá,241
+1,2023,residencia,Caldas,15
+1,2023,residencia,Cali,769
+1,2023,residencia,Campoalegre,14
+1,2023,residencia,Carcasí,5
+1,2023,residencia,Cartagena De Indias,337
+1,2023,residencia,Cartago,36
+1,2023,residencia,Castilla La Nueva,65
+1,2023,residencia,Cerinza,5
+1,2023,residencia,Chaparral,6
+1,2023,residencia,Charalá,11
+1,2023,residencia,Chiquinquirá,47
+1,2023,residencia,Choachí,60
+1,2023,residencia,Chocontá,8
+1,2023,residencia,Chía,223
+1,2023,residencia,Cicuco,8
+1,2023,residencia,Ciénaga,12
+1,2023,residencia,Cogua,17
+1,2023,residencia,Colombia,528
+1,2023,residencia,Concepción,10
+1,2023,residencia,Cota,74
+1,2023,residencia,Cubarral,8
+1,2023,residencia,Cucaita,8
+1,2023,residencia,Cumaral,129
+1,2023,residencia,Cumaribo,25
+1,2023,residencia,Curillo,5
+1,2023,residencia,Cáqueza,30
+1,2023,residencia,Córdoba,24
+1,2023,residencia,Cúcuta,148
+1,2023,residencia,Dagua,10
+1,2023,residencia,Dolores,6
+1,2023,residencia,Dosquebradas,23
+1,2023,residencia,Duitama,140
+1,2023,residencia,El Calvario,11
+1,2023,residencia,El Castillo,22
+1,2023,residencia,El Colegio,23
+1,2023,residencia,El Dorado,10
+1,2023,residencia,El Rosal,16
+1,2023,residencia,Envigado,134
+1,2023,residencia,Espinal,12
+1,2023,residencia,Facatativá,108
+1,2023,residencia,Flandes,5
+1,2023,residencia,Florencia,74
+1,2023,residencia,Florida,13
+1,2023,residencia,Floridablanca,85
+1,2023,residencia,Fosca,27
+1,2023,residencia,Frontino,6
+1,2023,residencia,Fuente De Oro,11
+1,2023,residencia,Funza,151
+1,2023,residencia,Fusagasugá,94
+1,2023,residencia,Fómeque,20
+1,2023,residencia,Gachancipá,9
+1,2023,residencia,Gachetá,5
+1,2023,residencia,Garagoa,20
+1,2023,residencia,Girardot,45
+1,2023,residencia,Girardota,11
+1,2023,residencia,Girón,15
+1,2023,residencia,Granada,378
+1,2023,residencia,Guachetá,14
+1,2023,residencia,Guaduas,11
+1,2023,residencia,Guamal,68
+1,2023,residencia,Guasca,36
+1,2023,residencia,Guayabetal,10
+1,2023,residencia,Hato Corozal,7
+1,2023,residencia,Honda,6
+1,2023,residencia,Ibagué,502
+1,2023,residencia,Inírida,52
+1,2023,residencia,Isnos,6
+1,2023,residencia,Istmina,7
+1,2023,residencia,Itagüí,17
+1,2023,residencia,Jamundí,12
+1,2023,residencia,La Belleza,6
+1,2023,residencia,La Calera,18
+1,2023,residencia,La Dorada,14
+1,2023,residencia,La Estrella,34
+1,2023,residencia,La Macarena,14
+1,2023,residencia,La Mesa,22
+1,2023,residencia,La Plata,6
+1,2023,residencia,La Primavera,7
+1,2023,residencia,La Unión,9
+1,2023,residencia,La Vega,15
+1,2023,residencia,La Virginia,8
+1,2023,residencia,Lejanías,89
+1,2023,residencia,Leticia,13
+1,2023,residencia,Los Patios,33
+1,2023,residencia,Macanal,7
+1,2023,residencia,Madrid,121
+1,2023,residencia,Maicao,6
+1,2023,residencia,Manizales,229
+1,2023,residencia,Maní,52
+1,2023,residencia,Mapiripán,22
+1,2023,residencia,Marinilla,18
+1,2023,residencia,Marquetalia,5
+1,2023,residencia,Medellín,1591
+1,2023,residencia,Medina,10
+1,2023,residencia,Melgar,8
+1,2023,residencia,Mesetas,50
+1,2023,residencia,Milán,14
+1,2023,residencia,Miraflores,5
+1,2023,residencia,Mitú,36
+1,2023,residencia,Mocoa,6
+1,2023,residencia,Moniquirá,5
+1,2023,residencia,Monterrey,54
+1,2023,residencia,Montería,54
+1,2023,residencia,Morales,5
+1,2023,residencia,Mosquera,206
+1,2023,residencia,Municipios con menos de 5 huéspedes,501
+1,2023,residencia,Muzo,9
+1,2023,residencia,Nariño,13
+1,2023,residencia,Neiva,588
+1,2023,residencia,Nemocón,6
+1,2023,residencia,Nobsa,9
+1,2023,residencia,Nunchía,5
+1,2023,residencia,Oiba,5
+1,2023,residencia,Orito,12
+1,2023,residencia,Orocué,5
+1,2023,residencia,Otro lugar o no reconocido,5945
+1,2023,residencia,Pacho,8
+1,2023,residencia,Paipa,52
+1,2023,residencia,Pajarito,5
+1,2023,residencia,Palmira,60
+1,2023,residencia,Pamplona,9
+1,2023,residencia,Paratebueno,10
+1,2023,residencia,Pasto,40
+1,2023,residencia,Paz De Ariporo,42
+1,2023,residencia,Pereira,263
+1,2023,residencia,Piedecuesta,11
+1,2023,residencia,Pijao,5
+1,2023,residencia,Pitalito,16
+1,2023,residencia,Planadas,5
+1,2023,residencia,Planeta Rica,5
+1,2023,residencia,Popayán,66
+1,2023,residencia,Pore,12
+1,2023,residencia,Puente Nacional,5
+1,2023,residencia,Puerto Boyacá,6
+1,2023,residencia,Puerto Carreño,70
+1,2023,residencia,Puerto Colombia,5
+1,2023,residencia,Puerto Concordia,20
+1,2023,residencia,Puerto Gaitán,4230
+1,2023,residencia,Puerto Lleras,12
+1,2023,residencia,Puerto López,397
+1,2023,residencia,Puerto Rico,81
+1,2023,residencia,Puerto Santander,6
+1,2023,residencia,Puerto Wilches,30
+1,2023,residencia,Páez,14
+1,2023,residencia,Quetame,10
+1,2023,residencia,Quibdó,29
+1,2023,residencia,Restrepo,216
+1,2023,residencia,Riohacha,8
+1,2023,residencia,Rionegro,49
+1,2023,residencia,Riosucio,9
+1,2023,residencia,Risaralda,31
+1,2023,residencia,Rivera,16
+1,2023,residencia,Sabanalarga,7
+1,2023,residencia,Sabaneta,29
+1,2023,residencia,Saboyá,5
+1,2023,residencia,Salamina,12
+1,2023,residencia,Salgar,12
+1,2023,residencia,Samacá,5
+1,2023,residencia,San Carlos De Guaroa,10
+1,2023,residencia,San Cayetano,6
+1,2023,residencia,San Diego,6
+1,2023,residencia,San Francisco,15
+1,2023,residencia,San Gil,12
+1,2023,residencia,San José,40
+1,2023,residencia,San José Del Guaviare,321
+1,2023,residencia,San Juan De Arama,18
+1,2023,residencia,San Juan Del Cesar,6
+1,2023,residencia,San Luis,11
+1,2023,residencia,San Luis De Gaceno,7
+1,2023,residencia,San Luis De Palenque,13
+1,2023,residencia,San Martín,96
+1,2023,residencia,San Pelayo,15
+1,2023,residencia,San Rafael,6
+1,2023,residencia,San Vicente Del Caguán,7
+1,2023,residencia,Santa Marta,69
+1,2023,residencia,Santa María,27
+1,2023,residencia,Santa Rosa De Cabal,6
+1,2023,residencia,Santa Rosalía,11
+1,2023,residencia,Santander De Quilichao,38
+1,2023,residencia,Santuario,31
+1,2023,residencia,Saravena,15
+1,2023,residencia,Sibaté,5
+1,2023,residencia,Sibundoy,7
+1,2023,residencia,Silvania,6
+1,2023,residencia,Simijaca,26
+1,2023,residencia,Sin información,1991
+1,2023,residencia,Sincelejo,7
+1,2023,residencia,Sincé,9
+1,2023,residencia,Soacha,124
+1,2023,residencia,Soatá,10
+1,2023,residencia,Socorro,21
+1,2023,residencia,Sogamoso,261
+1,2023,residencia,Soledad,5
+1,2023,residencia,Sonsón,5
+1,2023,residencia,Sopó,24
+1,2023,residencia,Soracá,6
+1,2023,residencia,Subachoque,5
+1,2023,residencia,Sutatausa,5
+1,2023,residencia,Tabio,23
+1,2023,residencia,Tame,43
+1,2023,residencia,Tauramena,79
+1,2023,residencia,Tenjo,16
+1,2023,residencia,Teruel,7
+1,2023,residencia,Tesalia,5
+1,2023,residencia,Tibú,5
+1,2023,residencia,Tocancipá,33
+1,2023,residencia,Toribío,5
+1,2023,residencia,Trinidad,42
+1,2023,residencia,Tuluá,28
+1,2023,residencia,Tunja,406
+1,2023,residencia,Turbaco,13
+1,2023,residencia,Ubaque,14
+1,2023,residencia,Ubaté,15
+1,2023,residencia,Une,9
+1,2023,residencia,Uribe,9
+1,2023,residencia,Valledupar,107
+1,2023,residencia,Venadillo,6
+1,2023,residencia,Villahermosa,5
+1,2023,residencia,Villanueva,134
+1,2023,residencia,Villapinzón,7
+1,2023,residencia,Villavicencio,9594
+1,2023,residencia,Villeta,28
+1,2023,residencia,Vistahermosa,44
+1,2023,residencia,Vélez,5
+1,2023,residencia,Yacopí,8
+1,2023,residencia,Yaguará,14
+1,2023,residencia,Yopal,1378
+1,2023,residencia,Yumbo,8
+1,2023,residencia,Zipaquirá,154
+1,2023,residencia,Ábrego,5
+1,2024,procedencia,Abejorral,5
+1,2024,procedencia,Acacías,433
+1,2024,procedencia,Achí,10
+1,2024,procedencia,Aguazul,68
+1,2024,procedencia,Agustín Codazzi,5
+1,2024,procedencia,Arauca,125
+1,2024,procedencia,Armenia,170
+1,2024,procedencia,Baranoa,5
+1,2024,procedencia,Barbosa,7
+1,2024,procedencia,Barranca De Upía,19
+1,2024,procedencia,Barrancabermeja,41
+1,2024,procedencia,Barrancominas,5
+1,2024,procedencia,Barranquilla,284
+1,2024,procedencia,Bello,18
+1,2024,procedencia,Boavita,6
+1,2024,procedencia,"Bogotá, D.C.",88666
+1,2024,procedencia,Boyacá,34
+1,2024,procedencia,Bucaramanga,371
+1,2024,procedencia,Buenaventura,5
+1,2024,procedencia,Cabuyaro,31
+1,2024,procedencia,Cajicá,129
+1,2024,procedencia,Calamar,5
+1,2024,procedencia,Cali,544
+1,2024,procedencia,California,8
+1,2024,procedencia,Cartagena De Indias,417
+1,2024,procedencia,Cartago,15
+1,2024,procedencia,Castilla La Nueva,51
+1,2024,procedencia,Chiquinquirá,7
+1,2024,procedencia,Choachí,48
+1,2024,procedencia,Chía,228
+1,2024,procedencia,Colombia,12
+1,2024,procedencia,Cota,33
+1,2024,procedencia,Cumaral,49
+1,2024,procedencia,Cumaribo,16
+1,2024,procedencia,Cáqueza,29
+1,2024,procedencia,Cúcuta,114
+1,2024,procedencia,Dosquebradas,26
+1,2024,procedencia,Duitama,71
+1,2024,procedencia,El Castillo,5
+1,2024,procedencia,El Colegio,5
+1,2024,procedencia,El Retorno,6
+1,2024,procedencia,Envigado,31
+1,2024,procedencia,Facatativá,118
+1,2024,procedencia,Florencia,28
+1,2024,procedencia,Floridablanca,51
+1,2024,procedencia,Fosca,8
+1,2024,procedencia,Fuente De Oro,7
+1,2024,procedencia,Funza,41
+1,2024,procedencia,Fusagasugá,29
+1,2024,procedencia,Fómeque,30
+1,2024,procedencia,Gachalá,5
+1,2024,procedencia,Girardot,14
+1,2024,procedencia,Granada,386
+1,2024,procedencia,Guachucal,5
+1,2024,procedencia,Guamal,49
+1,2024,procedencia,Guasca,9
+1,2024,procedencia,Guatapé,6
+1,2024,procedencia,Guayabetal,6
+1,2024,procedencia,Ibagué,270
+1,2024,procedencia,Inírida,48
+1,2024,procedencia,Itagüí,17
+1,2024,procedencia,La Calera,20
+1,2024,procedencia,La Dorada,7
+1,2024,procedencia,La Macarena,11
+1,2024,procedencia,La Primavera,5
+1,2024,procedencia,Lejanías,39
+1,2024,procedencia,Leticia,16
+1,2024,procedencia,Madrid,90
+1,2024,procedencia,Manizales,122
+1,2024,procedencia,Maní,12
+1,2024,procedencia,Mapiripán,12
+1,2024,procedencia,Marinilla,6
+1,2024,procedencia,Medellín,1259
+1,2024,procedencia,Medina,19
+1,2024,procedencia,Melgar,13
+1,2024,procedencia,Mesetas,57
+1,2024,procedencia,Mitú,20
+1,2024,procedencia,Moniquirá,5
+1,2024,procedencia,Monterrey,53
+1,2024,procedencia,Montería,26
+1,2024,procedencia,Mosquera,86
+1,2024,procedencia,Municipios con menos de 5 huéspedes,275
+1,2024,procedencia,Neiva,344
+1,2024,procedencia,Otro lugar o no reconocido,3019
+1,2024,procedencia,Palmira,31
+1,2024,procedencia,Pasto,47
+1,2024,procedencia,Paz De Ariporo,89
+1,2024,procedencia,Pereira,281
+1,2024,procedencia,Pitalito,5
+1,2024,procedencia,Popayán,14
+1,2024,procedencia,Pore,11
+1,2024,procedencia,Puerto Alegría,8
+1,2024,procedencia,Puerto Carreño,32
+1,2024,procedencia,Puerto Gaitán,520
+1,2024,procedencia,Puerto Lleras,21
+1,2024,procedencia,Puerto López,91
+1,2024,procedencia,Puerto Rico,44
+1,2024,procedencia,Puerto Tejada,8
+1,2024,procedencia,Restrepo,77
+1,2024,procedencia,Riohacha,14
+1,2024,procedencia,Rionegro,9
+1,2024,procedencia,Sabaneta,11
+1,2024,procedencia,San Andrés,7
+1,2024,procedencia,San Carlos,10
+1,2024,procedencia,San Carlos De Guaroa,22
+1,2024,procedencia,San Francisco,6
+1,2024,procedencia,San Gil,5
+1,2024,procedencia,San José,54
+1,2024,procedencia,San José Del Guaviare,187
+1,2024,procedencia,San Juan De Arama,35
+1,2024,procedencia,San Martín,45
+1,2024,procedencia,Santa Marta,54
+1,2024,procedencia,Santa Rosa De Osos,13
+1,2024,procedencia,Santander De Quilichao,8
+1,2024,procedencia,Sin información,12107
+1,2024,procedencia,Sincelejo,100
+1,2024,procedencia,Soacha,53
+1,2024,procedencia,Sogamoso,68
+1,2024,procedencia,Sopó,22
+1,2024,procedencia,Subachoque,9
+1,2024,procedencia,Tabio,5
+1,2024,procedencia,Tame,9
+1,2024,procedencia,Tauramena,42
+1,2024,procedencia,Tenjo,21
+1,2024,procedencia,Tenza,5
+1,2024,procedencia,Tocancipá,10
+1,2024,procedencia,Trinidad,6
+1,2024,procedencia,Tuluá,10
+1,2024,procedencia,Tunja,191
+1,2024,procedencia,Ubaque,8
+1,2024,procedencia,Uribe,16
+1,2024,procedencia,Valledupar,60
+1,2024,procedencia,Villanueva,152
+1,2024,procedencia,Villapinzón,6
+1,2024,procedencia,Villavicencio,8567
+1,2024,procedencia,Viotá,6
+1,2024,procedencia,Vistahermosa,74
+1,2024,procedencia,Yopal,1440
+1,2024,procedencia,Yotoco,6
+1,2024,procedencia,Zipaquirá,48
+1,2024,procedencia,Ábrego,11
+1,2024,residencia,Abejorral,18
+1,2024,residencia,Acacías,511
+1,2024,residencia,Aguachica,11
+1,2024,residencia,Aguazul,110
+1,2024,residencia,Agustín Codazzi,12
+1,2024,residencia,Aipe,8
+1,2024,residencia,Anolaima,5
+1,2024,residencia,Anserma,7
+1,2024,residencia,Aquitania,9
+1,2024,residencia,Aracataca,10
+1,2024,residencia,Aranzazu,5
+1,2024,residencia,Arauca,132
+1,2024,residencia,Arauquita,7
+1,2024,residencia,Arbeláez,5
+1,2024,residencia,Armenia,322
+1,2024,residencia,Ataco,10
+1,2024,residencia,Ayapel,5
+1,2024,residencia,Barbosa,22
+1,2024,residencia,Barranca De Upía,30
+1,2024,residencia,Barrancabermeja,346
+1,2024,residencia,Barrancas,14
+1,2024,residencia,Barrancominas,8
+1,2024,residencia,Barranquilla,605
+1,2024,residencia,Bello,54
+1,2024,residencia,Boavita,9
+1,2024,residencia,"Bogotá, D.C.",81766
+1,2024,residencia,Bolívar,6
+1,2024,residencia,Boyacá,139
+1,2024,residencia,Bucaramanga,1005
+1,2024,residencia,Buenaventura,9
+1,2024,residencia,Buenos Aires,29
+1,2024,residencia,Buga,15
+1,2024,residencia,Bugalagrande,14
+1,2024,residencia,Cabuyaro,24
+1,2024,residencia,Cacahual,6
+1,2024,residencia,Cajicá,244
+1,2024,residencia,Calamar,16
+1,2024,residencia,Calarcá,6
+1,2024,residencia,Caldas,21
+1,2024,residencia,Cali,1199
+1,2024,residencia,California,9
+1,2024,residencia,Campoalegre,14
+1,2024,residencia,Candelaria,5
+1,2024,residencia,Cantagallo,5
+1,2024,residencia,Caparrapí,10
+1,2024,residencia,Capitanejo,9
+1,2024,residencia,Cartagena De Indias,600
+1,2024,residencia,Cartago,52
+1,2024,residencia,Castilla La Nueva,85
+1,2024,residencia,Chaparral,5
+1,2024,residencia,Charalá,16
+1,2024,residencia,Chinú,5
+1,2024,residencia,Chipaque,10
+1,2024,residencia,Chiquinquirá,18
+1,2024,residencia,Choachí,48
+1,2024,residencia,Chía,403
+1,2024,residencia,Cogua,8
+1,2024,residencia,Colombia,246
+1,2024,residencia,Concepción,5
+1,2024,residencia,Cota,122
+1,2024,residencia,Cubarral,11
+1,2024,residencia,Cucutilla,5
+1,2024,residencia,Cumaral,118
+1,2024,residencia,Cumaribo,13
+1,2024,residencia,Curillo,6
+1,2024,residencia,Cáqueza,51
+1,2024,residencia,Cúcuta,265
+1,2024,residencia,Dagua,6
+1,2024,residencia,Dosquebradas,60
+1,2024,residencia,Duitama,170
+1,2024,residencia,El Castillo,8
+1,2024,residencia,El Cerrito,11
+1,2024,residencia,El Colegio,20
+1,2024,residencia,El Retiro,8
+1,2024,residencia,El Retorno,9
+1,2024,residencia,Envigado,126
+1,2024,residencia,Espinal,33
+1,2024,residencia,Facatativá,181
+1,2024,residencia,Florencia,55
+1,2024,residencia,Florida,23
+1,2024,residencia,Floridablanca,194
+1,2024,residencia,Fosca,8
+1,2024,residencia,Frontino,8
+1,2024,residencia,Fuente De Oro,28
+1,2024,residencia,Funza,78
+1,2024,residencia,Fusagasugá,69
+1,2024,residencia,Fómeque,26
+1,2024,residencia,Gachalá,8
+1,2024,residencia,Gachantivá,7
+1,2024,residencia,Garzón,13
+1,2024,residencia,Girardot,35
+1,2024,residencia,Girardota,17
+1,2024,residencia,Girón,31
+1,2024,residencia,Granada,404
+1,2024,residencia,Guachucal,5
+1,2024,residencia,Guaduas,6
+1,2024,residencia,Guamal,91
+1,2024,residencia,Guamo,12
+1,2024,residencia,Guarne,9
+1,2024,residencia,Guasca,22
+1,2024,residencia,Guatavita,5
+1,2024,residencia,Guateque,5
+1,2024,residencia,Guayabetal,21
+1,2024,residencia,Hato Corozal,6
+1,2024,residencia,Honda,9
+1,2024,residencia,Ibagué,610
+1,2024,residencia,Inírida,60
+1,2024,residencia,Itagüí,60
+1,2024,residencia,Jamundí,9
+1,2024,residencia,Jerusalén,7
+1,2024,residencia,La Calera,42
+1,2024,residencia,La Dorada,15
+1,2024,residencia,La Macarena,18
+1,2024,residencia,La Mesa,5
+1,2024,residencia,La Pedrera,11
+1,2024,residencia,La Primavera,15
+1,2024,residencia,La Unión,7
+1,2024,residencia,Lejanías,42
+1,2024,residencia,Leticia,29
+1,2024,residencia,Los Patios,25
+1,2024,residencia,Líbano,14
+1,2024,residencia,Madrid,152
+1,2024,residencia,Magangué,12
+1,2024,residencia,Manizales,325
+1,2024,residencia,Maní,26
+1,2024,residencia,Mapiripán,9
+1,2024,residencia,Marinilla,34
+1,2024,residencia,Medellín,2259
+1,2024,residencia,Medina,13
+1,2024,residencia,Melgar,17
+1,2024,residencia,Mesetas,49
+1,2024,residencia,Miraflores,7
+1,2024,residencia,Mitú,34
+1,2024,residencia,Mocoa,6
+1,2024,residencia,Mogotes,7
+1,2024,residencia,Mompós,6
+1,2024,residencia,Moniquirá,5
+1,2024,residencia,Monterrey,81
+1,2024,residencia,Montería,91
+1,2024,residencia,Mosquera,178
+1,2024,residencia,Municipios con menos de 5 huéspedes,560
+1,2024,residencia,Nariño,9
+1,2024,residencia,Neira,20
+1,2024,residencia,Neiva,750
+1,2024,residencia,Nilo,6
+1,2024,residencia,Oiba,6
+1,2024,residencia,Orito,5
+1,2024,residencia,Ortega,5
+1,2024,residencia,Otro lugar o no reconocido,4087
+1,2024,residencia,Paipa,48
+1,2024,residencia,Palermo,9
+1,2024,residencia,Palmas Del Socorro,7
+1,2024,residencia,Palmira,89
+1,2024,residencia,Pamplona,13
+1,2024,residencia,Paratebueno,12
+1,2024,residencia,Pasto,77
+1,2024,residencia,Paz De Ariporo,43
+1,2024,residencia,Pensilvania,8
+1,2024,residencia,Pereira,469
+1,2024,residencia,Peñol,6
+1,2024,residencia,Piedecuesta,43
+1,2024,residencia,Pitalito,32
+1,2024,residencia,Popayán,69
+1,2024,residencia,Pore,12
+1,2024,residencia,Puerto Asís,8
+1,2024,residencia,Puerto Berrío,5
+1,2024,residencia,Puerto Boyacá,6
+1,2024,residencia,Puerto Carreño,25
+1,2024,residencia,Puerto Concordia,10
+1,2024,residencia,Puerto Gaitán,951
+1,2024,residencia,Puerto Lleras,20
+1,2024,residencia,Puerto López,163
+1,2024,residencia,Puerto Rico,48
+1,2024,residencia,Puerto Santander,6
+1,2024,residencia,Puerto Wilches,18
+1,2024,residencia,Quetame,5
+1,2024,residencia,Quibdó,6
+1,2024,residencia,Ramiriquí,8
+1,2024,residencia,Restrepo,237
+1,2024,residencia,Riohacha,28
+1,2024,residencia,Rionegro,36
+1,2024,residencia,Rivera,5
+1,2024,residencia,Rovira,6
+1,2024,residencia,Sabana De Torres,5
+1,2024,residencia,Sabaneta,32
+1,2024,residencia,Salamina,9
+1,2024,residencia,San Agustín,5
+1,2024,residencia,San Alberto,6
+1,2024,residencia,San Carlos,5
+1,2024,residencia,San Carlos De Guaroa,15
+1,2024,residencia,San Francisco,15
+1,2024,residencia,San Gil,9
+1,2024,residencia,San José,60
+1,2024,residencia,San José Del Guaviare,207
+1,2024,residencia,San Juan De Arama,28
+1,2024,residencia,San Luis,9
+1,2024,residencia,San Luis De Gaceno,12
+1,2024,residencia,San Luis De Palenque,10
+1,2024,residencia,San Martín,125
+1,2024,residencia,San Miguel,10
+1,2024,residencia,San Vicente Del Caguán,8
+1,2024,residencia,Santa Lucía,7
+1,2024,residencia,Santa Marta,97
+1,2024,residencia,Santa María,10
+1,2024,residencia,Santa Rosa,14
+1,2024,residencia,Santa Rosalía,6
+1,2024,residencia,Santander De Quilichao,38
+1,2024,residencia,Santo Domingo,18
+1,2024,residencia,Santuario,19
+1,2024,residencia,Saravena,13
+1,2024,residencia,Sevilla,18
+1,2024,residencia,Sibaté,7
+1,2024,residencia,Sibundoy,5
+1,2024,residencia,Simijaca,5
+1,2024,residencia,Sin información,3682
+1,2024,residencia,Sincelejo,48
+1,2024,residencia,Sincé,15
+1,2024,residencia,Soacha,99
+1,2024,residencia,Soatá,7
+1,2024,residencia,Socorro,12
+1,2024,residencia,Sogamoso,290
+1,2024,residencia,Soledad,6
+1,2024,residencia,Sonsón,8
+1,2024,residencia,Sopó,32
+1,2024,residencia,Subachoque,18
+1,2024,residencia,Sucre,8
+1,2024,residencia,Tabio,21
+1,2024,residencia,Tame,37
+1,2024,residencia,Tauramena,71
+1,2024,residencia,Tenjo,35
+1,2024,residencia,Tenza,10
+1,2024,residencia,Tibaná,8
+1,2024,residencia,Tibasosa,7
+1,2024,residencia,Tocancipá,59
+1,2024,residencia,Toledo,12
+1,2024,residencia,Trinidad,47
+1,2024,residencia,Tuluá,71
+1,2024,residencia,Tunja,380
+1,2024,residencia,Turbaco,8
+1,2024,residencia,Ubalá,8
+1,2024,residencia,Ubaque,13
+1,2024,residencia,Uribe,9
+1,2024,residencia,Uribia,5
+1,2024,residencia,Urrao,5
+1,2024,residencia,Valencia,6
+1,2024,residencia,Valledupar,117
+1,2024,residencia,Villa Rica,6
+1,2024,residencia,Villagarzón,5
+1,2024,residencia,Villanueva,177
+1,2024,residencia,Villapinzón,6
+1,2024,residencia,Villavicencio,12031
+1,2024,residencia,Villeta,17
+1,2024,residencia,Viotá,8
+1,2024,residencia,Vistahermosa,83
+1,2024,residencia,Vélez,25
+1,2024,residencia,Yaguará,9
+1,2024,residencia,Yopal,1997
+1,2024,residencia,Yotoco,6
+1,2024,residencia,Zetaquirá,6
+1,2024,residencia,Zipaquirá,245
+1,2024,residencia,Ábrego,8
+1,2025,procedencia,Abejorral,5
+1,2025,procedencia,Acacías,378
+1,2025,procedencia,Acevedo,5
+1,2025,procedencia,Achí,10
+1,2025,procedencia,Aguazul,31
+1,2025,procedencia,Arauca,135
+1,2025,procedencia,Armenia,193
+1,2025,procedencia,Ayapel,6
+1,2025,procedencia,Baranoa,9
+1,2025,procedencia,Barbosa,11
+1,2025,procedencia,Barranca De Upía,13
+1,2025,procedencia,Barrancabermeja,87
+1,2025,procedencia,Barrancominas,15
+1,2025,procedencia,Barranquilla,298
+1,2025,procedencia,Bello,18
+1,2025,procedencia,Betulia,11
+1,2025,procedencia,Boavita,7
+1,2025,procedencia,"Bogotá, D.C.",88244
+1,2025,procedencia,Bolívar,5
+1,2025,procedencia,Boyacá,16
+1,2025,procedencia,Bucaramanga,329
+1,2025,procedencia,Buenos Aires,11
+1,2025,procedencia,Bugalagrande,15
+1,2025,procedencia,Cabuyaro,38
+1,2025,procedencia,Caicedonia,7
+1,2025,procedencia,Cajamarca,11
+1,2025,procedencia,Cajicá,57
+1,2025,procedencia,Calamar,15
+1,2025,procedencia,Calarcá,20
+1,2025,procedencia,Caldas,7
+1,2025,procedencia,Cali,790
+1,2025,procedencia,California,12
+1,2025,procedencia,Caloto,9
+1,2025,procedencia,Campoalegre,9
+1,2025,procedencia,Cartagena De Indias,480
+1,2025,procedencia,Cartago,43
+1,2025,procedencia,Castilla La Nueva,31
+1,2025,procedencia,Chaparral,5
+1,2025,procedencia,Chipatá,5
+1,2025,procedencia,Chiquinquirá,5
+1,2025,procedencia,Choachí,41
+1,2025,procedencia,Chocontá,7
+1,2025,procedencia,Chía,140
+1,2025,procedencia,Circasia,8
+1,2025,procedencia,Colombia,25
+1,2025,procedencia,Corinto,5
+1,2025,procedencia,Cota,16
+1,2025,procedencia,Cubarral,21
+1,2025,procedencia,Cumaral,24
+1,2025,procedencia,Cumaribo,13
+1,2025,procedencia,Curumaní,5
+1,2025,procedencia,Cáqueza,36
+1,2025,procedencia,Cúcuta,119
+1,2025,procedencia,Dabeiba,10
+1,2025,procedencia,Dosquebradas,14
+1,2025,procedencia,Duitama,71
+1,2025,procedencia,El Castillo,21
+1,2025,procedencia,El Guamo,7
+1,2025,procedencia,El Retorno,29
+1,2025,procedencia,El Zulia,6
+1,2025,procedencia,Envigado,32
+1,2025,procedencia,Facatativá,37
+1,2025,procedencia,Florencia,36
+1,2025,procedencia,Florida,39
+1,2025,procedencia,Floridablanca,35
+1,2025,procedencia,Fosca,14
+1,2025,procedencia,Fuente De Oro,32
+1,2025,procedencia,Funza,22
+1,2025,procedencia,Fusagasugá,38
+1,2025,procedencia,Fómeque,54
+1,2025,procedencia,Garzón,14
+1,2025,procedencia,Girardot,31
+1,2025,procedencia,Granada,256
+1,2025,procedencia,Guamal,80
+1,2025,procedencia,Guasca,6
+1,2025,procedencia,Guateque,5
+1,2025,procedencia,Guayatá,11
+1,2025,procedencia,Honda,6
+1,2025,procedencia,Ibagué,411
+1,2025,procedencia,Inírida,58
+1,2025,procedencia,Itagüí,19
+1,2025,procedencia,Jamundí,16
+1,2025,procedencia,La Calera,12
+1,2025,procedencia,La Dorada,7
+1,2025,procedencia,La Macarena,37
+1,2025,procedencia,La Mesa,15
+1,2025,procedencia,La Primavera,13
+1,2025,procedencia,La Tebaida,19
+1,2025,procedencia,La Unión,10
+1,2025,procedencia,La Vega,7
+1,2025,procedencia,Lejanías,47
+1,2025,procedencia,Leticia,31
+1,2025,procedencia,Lorica,5
+1,2025,procedencia,Los Patios,5
+1,2025,procedencia,Líbano,11
+1,2025,procedencia,Madrid,62
+1,2025,procedencia,Manizales,740
+1,2025,procedencia,Maní,12
+1,2025,procedencia,Mapiripán,48
+1,2025,procedencia,Marinilla,5
+1,2025,procedencia,Medellín,1802
+1,2025,procedencia,Medina,10
+1,2025,procedencia,Melgar,8
+1,2025,procedencia,Mesetas,52
+1,2025,procedencia,Miraflores,5
+1,2025,procedencia,Mitú,34
+1,2025,procedencia,Mocoa,5
+1,2025,procedencia,Montenegro,5
+1,2025,procedencia,Monterrey,52
+1,2025,procedencia,Montería,34
+1,2025,procedencia,Mosquera,51
+1,2025,procedencia,Municipios con menos de 5 huéspedes,491
+1,2025,procedencia,Nariño,8
+1,2025,procedencia,Neiva,228
+1,2025,procedencia,Nemocón,6
+1,2025,procedencia,Ocaña,7
+1,2025,procedencia,Otro lugar o no reconocido,3653
+1,2025,procedencia,Paipa,11
+1,2025,procedencia,Palmira,36
+1,2025,procedencia,Pamplona,7
+1,2025,procedencia,Pasto,48
+1,2025,procedencia,Paz De Ariporo,27
+1,2025,procedencia,Pereira,1152
+1,2025,procedencia,Piedecuesta,9
+1,2025,procedencia,Pitalito,9
+1,2025,procedencia,Popayán,40
+1,2025,procedencia,Pore,9
+1,2025,procedencia,Puente Nacional,6
+1,2025,procedencia,Puerto Berrío,13
+1,2025,procedencia,Puerto Boyacá,5
+1,2025,procedencia,Puerto Carreño,45
+1,2025,procedencia,Puerto Concordia,13
+1,2025,procedencia,Puerto Gaitán,510
+1,2025,procedencia,Puerto Lleras,8
+1,2025,procedencia,Puerto López,92
+1,2025,procedencia,Puerto Rico,33
+1,2025,procedencia,Puerto Santander,7
+1,2025,procedencia,Puerto Tejada,29
+1,2025,procedencia,Quetame,20
+1,2025,procedencia,Quibdó,14
+1,2025,procedencia,Restrepo,44
+1,2025,procedencia,Riohacha,6
+1,2025,procedencia,Rionegro,32
+1,2025,procedencia,Risaralda,6
+1,2025,procedencia,Salento,5
+1,2025,procedencia,San Carlos De Guaroa,25
+1,2025,procedencia,San José,55
+1,2025,procedencia,San José Del Guaviare,319
+1,2025,procedencia,San Juan De Arama,26
+1,2025,procedencia,San Juan De Rioseco,5
+1,2025,procedencia,San Juanito,10
+1,2025,procedencia,San Martín,63
+1,2025,procedencia,Santa Marta,42
+1,2025,procedencia,Santa Rosa De Cabal,10
+1,2025,procedencia,Santander De Quilichao,11
+1,2025,procedencia,Santiago,6
+1,2025,procedencia,Santuario,9
+1,2025,procedencia,Saravena,6
+1,2025,procedencia,Sevilla,16
+1,2025,procedencia,Sin información,7397
+1,2025,procedencia,Soacha,52
+1,2025,procedencia,Socorro,5
+1,2025,procedencia,Sogamoso,66
+1,2025,procedencia,Soledad,6
+1,2025,procedencia,Sopó,17
+1,2025,procedencia,Subachoque,8
+1,2025,procedencia,Suesca,7
+1,2025,procedencia,Tabio,7
+1,2025,procedencia,Tame,13
+1,2025,procedencia,Tauramena,35
+1,2025,procedencia,Tenjo,16
+1,2025,procedencia,Toluviejo,5
+1,2025,procedencia,Tuluá,64
+1,2025,procedencia,Tunja,161
+1,2025,procedencia,Ubalá,6
+1,2025,procedencia,Ubaque,15
+1,2025,procedencia,Une,14
+1,2025,procedencia,Uribe,29
+1,2025,procedencia,Valencia,5
+1,2025,procedencia,Valledupar,59
+1,2025,procedencia,Vianí,5
+1,2025,procedencia,Villa De Leiva,5
+1,2025,procedencia,Villanueva,81
+1,2025,procedencia,Villapinzón,10
+1,2025,procedencia,Villavicencio,8180
+1,2025,procedencia,Viotá,7
+1,2025,procedencia,Vistahermosa,119
+1,2025,procedencia,Yopal,1084
+1,2025,procedencia,Zipaquirá,75
+1,2025,procedencia,Ábrego,5
+1,2025,residencia,Abejorral,17
+1,2025,residencia,Acacías,444
+1,2025,residencia,Aguazul,74
+1,2025,residencia,Aipe,9
+1,2025,residencia,Albania,5
+1,2025,residencia,Almaguer,6
+1,2025,residencia,Anapoima,5
+1,2025,residencia,Andalucía,5
+1,2025,residencia,Apulo,5
+1,2025,residencia,Arauca,127
+1,2025,residencia,Arauquita,13
+1,2025,residencia,Argelia,6
+1,2025,residencia,Armenia,399
+1,2025,residencia,Ayapel,6
+1,2025,residencia,Barbosa,38
+1,2025,residencia,Barranca De Upía,15
+1,2025,residencia,Barrancabermeja,205
+1,2025,residencia,Barranco De Loba,6
+1,2025,residencia,Barrancominas,19
+1,2025,residencia,Barranquilla,641
+1,2025,residencia,Bello,45
+1,2025,residencia,Belén,5
+1,2025,residencia,Betulia,11
+1,2025,residencia,Bochalema,5
+1,2025,residencia,"Bogotá, D.C.",77462
+1,2025,residencia,Bojacá,5
+1,2025,residencia,Bolívar,18
+1,2025,residencia,Boyacá,48
+1,2025,residencia,Bucaramanga,768
+1,2025,residencia,Buenaventura,10
+1,2025,residencia,Buenos Aires,47
+1,2025,residencia,Bugalagrande,16
+1,2025,residencia,Cabuyaro,51
+1,2025,residencia,Cachipay,6
+1,2025,residencia,Caicedonia,11
+1,2025,residencia,Cajamarca,13
+1,2025,residencia,Cajicá,139
+1,2025,residencia,Calamar,19
+1,2025,residencia,Calarcá,28
+1,2025,residencia,Caldas,12
+1,2025,residencia,Cali,1307
+1,2025,residencia,California,32
+1,2025,residencia,Caloto,9
+1,2025,residencia,Campoalegre,15
+1,2025,residencia,Capitanejo,12
+1,2025,residencia,Cartagena De Indias,587
+1,2025,residencia,Cartago,63
+1,2025,residencia,Casabianca,5
+1,2025,residencia,Castilla La Nueva,49
+1,2025,residencia,Chaparral,11
+1,2025,residencia,Charalá,8
+1,2025,residencia,Chipaque,11
+1,2025,residencia,Chipatá,5
+1,2025,residencia,Chiquinquirá,24
+1,2025,residencia,Choachí,38
+1,2025,residencia,Chocontá,8
+1,2025,residencia,Chía,334
+1,2025,residencia,Circasia,8
+1,2025,residencia,Cogua,6
+1,2025,residencia,Colombia,150
+1,2025,residencia,Colón,6
+1,2025,residencia,Cota,68
+1,2025,residencia,Cubarral,22
+1,2025,residencia,Cucutilla,13
+1,2025,residencia,Cumaral,58
+1,2025,residencia,Cumaribo,25
+1,2025,residencia,Curumaní,6
+1,2025,residencia,Cáqueza,72
+1,2025,residencia,Córdoba,5
+1,2025,residencia,Cúcuta,241
+1,2025,residencia,Dabeiba,10
+1,2025,residencia,Dosquebradas,13
+1,2025,residencia,Duitama,138
+1,2025,residencia,El Bagre,8
+1,2025,residencia,El Banco,6
+1,2025,residencia,El Calvario,5
+1,2025,residencia,El Castillo,26
+1,2025,residencia,El Encanto,8
+1,2025,residencia,El Guamo,7
+1,2025,residencia,El Retorno,34
+1,2025,residencia,El Zulia,10
+1,2025,residencia,Envigado,109
+1,2025,residencia,Espinal,26
+1,2025,residencia,Facatativá,69
+1,2025,residencia,Filadelfia,5
+1,2025,residencia,Filandia,5
+1,2025,residencia,Florencia,43
+1,2025,residencia,Florida,78
+1,2025,residencia,Floridablanca,110
+1,2025,residencia,Fosca,7
+1,2025,residencia,Fuente De Oro,47
+1,2025,residencia,Funza,38
+1,2025,residencia,Fusagasugá,72
+1,2025,residencia,Fómeque,37
+1,2025,residencia,Gachetá,9
+1,2025,residencia,Garagoa,15
+1,2025,residencia,Garzón,34
+1,2025,residencia,Gigante,10
+1,2025,residencia,Girardot,94
+1,2025,residencia,Girardota,5
+1,2025,residencia,Girón,14
+1,2025,residencia,Granada,276
+1,2025,residencia,Guamal,126
+1,2025,residencia,Guamo,12
+1,2025,residencia,Guasca,6
+1,2025,residencia,Guateque,10
+1,2025,residencia,Guayabetal,8
+1,2025,residencia,Guayatá,11
+1,2025,residencia,Honda,9
+1,2025,residencia,Ibagué,759
+1,2025,residencia,Inírida,69
+1,2025,residencia,Itagüí,43
+1,2025,residencia,Ituango,14
+1,2025,residencia,Jamundí,18
+1,2025,residencia,Jardín,7
+1,2025,residencia,La Calera,24
+1,2025,residencia,La Ceja,5
+1,2025,residencia,La Dorada,16
+1,2025,residencia,La Estrella,12
+1,2025,residencia,La Macarena,39
+1,2025,residencia,La Merced,5
+1,2025,residencia,La Mesa,21
+1,2025,residencia,La Pedrera,5
+1,2025,residencia,La Primavera,12
+1,2025,residencia,La Tebaida,36
+1,2025,residencia,La Unión,13
+1,2025,residencia,La Vega,8
+1,2025,residencia,La Virginia,8
+1,2025,residencia,Lejanías,47
+1,2025,residencia,Leticia,47
+1,2025,residencia,Lorica,6
+1,2025,residencia,Los Patios,30
+1,2025,residencia,Líbano,16
+1,2025,residencia,Madrid,126
+1,2025,residencia,Malambo,8
+1,2025,residencia,Manizales,1033
+1,2025,residencia,Maní,30
+1,2025,residencia,Mapiripán,47
+1,2025,residencia,Marinilla,15
+1,2025,residencia,Medellín,2808
+1,2025,residencia,Medina,19
+1,2025,residencia,Melgar,10
+1,2025,residencia,Mesetas,56
+1,2025,residencia,Milán,5
+1,2025,residencia,Miraflores,9
+1,2025,residencia,Mistrató,5
+1,2025,residencia,Mitú,44
+1,2025,residencia,Mocoa,7
+1,2025,residencia,Mogotes,18
+1,2025,residencia,Moniquirá,15
+1,2025,residencia,Montelíbano,8
+1,2025,residencia,Montenegro,5
+1,2025,residencia,Monterrey,83
+1,2025,residencia,Montería,58
+1,2025,residencia,Mosquera,122
+1,2025,residencia,Municipios con menos de 5 huéspedes,605
+1,2025,residencia,Nariño,16
+1,2025,residencia,Neira,5
+1,2025,residencia,Neiva,488
+1,2025,residencia,Nemocón,6
+1,2025,residencia,Nobsa,5
+1,2025,residencia,Ocaña,10
+1,2025,residencia,Orito,7
+1,2025,residencia,Otro lugar o no reconocido,5590
+1,2025,residencia,Paipa,31
+1,2025,residencia,Palermo,6
+1,2025,residencia,Palmira,69
+1,2025,residencia,Pamplona,11
+1,2025,residencia,Paratebueno,6
+1,2025,residencia,Pasto,95
+1,2025,residencia,Patía,5
+1,2025,residencia,Paz De Ariporo,26
+1,2025,residencia,Paz De Rio,6
+1,2025,residencia,Pensilvania,7
+1,2025,residencia,Pereira,1313
+1,2025,residencia,Peñol,8
+1,2025,residencia,Piedecuesta,42
+1,2025,residencia,Pitalito,20
+1,2025,residencia,Popayán,70
+1,2025,residencia,Pore,10
+1,2025,residencia,Puente Nacional,13
+1,2025,residencia,Puerto Asís,6
+1,2025,residencia,Puerto Berrío,17
+1,2025,residencia,Puerto Boyacá,8
+1,2025,residencia,Puerto Carreño,54
+1,2025,residencia,Puerto Colombia,5
+1,2025,residencia,Puerto Concordia,20
+1,2025,residencia,Puerto Gaitán,674
+1,2025,residencia,Puerto Lleras,15
+1,2025,residencia,Puerto López,125
+1,2025,residencia,Puerto Rico,42
+1,2025,residencia,Puerto Santander,7
+1,2025,residencia,Puerto Tejada,29
+1,2025,residencia,Puerto Wilches,14
+1,2025,residencia,Quetame,17
+1,2025,residencia,Quibdó,30
+1,2025,residencia,Quimbaya,9
+1,2025,residencia,Restrepo,121
+1,2025,residencia,Riohacha,10
+1,2025,residencia,Rionegro,53
+1,2025,residencia,Risaralda,11
+1,2025,residencia,Rovira,6
+1,2025,residencia,Ráquira,6
+1,2025,residencia,Sabana De Torres,7
+1,2025,residencia,Sabaneta,19
+1,2025,residencia,Sahagún,6
+1,2025,residencia,Salamina,16
+1,2025,residencia,Salento,5
+1,2025,residencia,San Antonio,5
+1,2025,residencia,San Carlos,9
+1,2025,residencia,San Carlos De Guaroa,23
+1,2025,residencia,San Francisco,6
+1,2025,residencia,San Gil,7
+1,2025,residencia,San José,61
+1,2025,residencia,San José Del Guaviare,355
+1,2025,residencia,San Juan De Arama,30
+1,2025,residencia,San Juan De Rioseco,6
+1,2025,residencia,San Juanito,12
+1,2025,residencia,San Marcos,6
+1,2025,residencia,San Martín,103
+1,2025,residencia,San Onofre,6
+1,2025,residencia,San Vicente,7
+1,2025,residencia,San Vicente Del Caguán,5
+1,2025,residencia,Santa Marta,84
+1,2025,residencia,Santa María,16
+1,2025,residencia,Santa Rosa,5
+1,2025,residencia,Santa Rosa De Cabal,11
+1,2025,residencia,Santa Rosalía,7
+1,2025,residencia,Santander De Quilichao,25
+1,2025,residencia,Santiago,9
+1,2025,residencia,Santo Domingo,9
+1,2025,residencia,Santo Tomás,8
+1,2025,residencia,Santuario,29
+1,2025,residencia,Saravena,10
+1,2025,residencia,Sasaima,5
+1,2025,residencia,Sevilla,16
+1,2025,residencia,Sibaté,9
+1,2025,residencia,Sibundoy,14
+1,2025,residencia,Sin información,4946
+1,2025,residencia,Sincelejo,22
+1,2025,residencia,Soacha,132
+1,2025,residencia,Socorro,9
+1,2025,residencia,Sogamoso,143
+1,2025,residencia,Soledad,16
+1,2025,residencia,Sonsón,6
+1,2025,residencia,Sopó,24
+1,2025,residencia,Subachoque,17
+1,2025,residencia,Sucre,8
+1,2025,residencia,Suesca,7
+1,2025,residencia,Tabio,10
+1,2025,residencia,Tamalameque,6
+1,2025,residencia,Tame,40
+1,2025,residencia,Tauramena,72
+1,2025,residencia,Tenjo,19
+1,2025,residencia,Tinjacá,6
+1,2025,residencia,Tocancipá,37
+1,2025,residencia,Toledo,14
+1,2025,residencia,Toluviejo,7
+1,2025,residencia,Trinidad,28
+1,2025,residencia,Tuluá,92
+1,2025,residencia,Tunja,300
+1,2025,residencia,Ubalá,6
+1,2025,residencia,Ubaque,18
+1,2025,residencia,Une,15
+1,2025,residencia,Valledupar,124
+1,2025,residencia,Versalles,13
+1,2025,residencia,Vianí,11
+1,2025,residencia,Villa De Leiva,10
+1,2025,residencia,Villahermosa,5
+1,2025,residencia,Villanueva,137
+1,2025,residencia,Villapinzón,11
+1,2025,residencia,Villavicencio,11096
+1,2025,residencia,Villeta,9
+1,2025,residencia,Viotá,7
+1,2025,residencia,Vistahermosa,133
+1,2025,residencia,Vélez,12
+1,2025,residencia,Yarumal,8
+1,2025,residencia,Yondó,8
+1,2025,residencia,Yopal,1386
+1,2025,residencia,Yumbo,5
+1,2025,residencia,Zaragoza,5
+1,2025,residencia,Zetaquirá,9
+1,2025,residencia,Zipaquirá,208
+3,2022,procedencia,"Bogotá, D.C.",2624
+3,2022,procedencia,Bucaramanga,9
+3,2022,procedencia,Duitama,5
+3,2022,procedencia,Granada,10
+3,2022,procedencia,Municipios con menos de 5 huéspedes,18
+3,2022,procedencia,Otro lugar o no reconocido,111
+3,2022,procedencia,Sin información,661
+3,2022,procedencia,Sucre,5
+3,2022,procedencia,Villavicencio,667
+3,2022,residencia,Barranquilla,5
+3,2022,residencia,"Bogotá, D.C.",2638
+3,2022,residencia,Bucaramanga,14
+3,2022,residencia,Duitama,5
+3,2022,residencia,Granada,10
+3,2022,residencia,Municipios con menos de 5 huéspedes,24
+3,2022,residencia,Otro lugar o no reconocido,57
+3,2022,residencia,San José,80
+3,2022,residencia,Sin información,554
+3,2022,residencia,Villavicencio,723
+3,2023,procedencia,Abejorral,11
+3,2023,procedencia,Abriaquí,9
+3,2023,procedencia,Acacías,584
+3,2023,procedencia,Acevedo,10
+3,2023,procedencia,Aguachica,23
+3,2023,procedencia,Aguazul,42
+3,2023,procedencia,Agustín Codazzi,8
+3,2023,procedencia,Alpujarra,5
+3,2023,procedencia,Amagá,7
+3,2023,procedencia,Anapoima,16
+3,2023,procedencia,Arauca,38
+3,2023,procedencia,Armenia,35
+3,2023,procedencia,Baraya,6
+3,2023,procedencia,Barbosa,5
+3,2023,procedencia,Barranca De Upía,6
+3,2023,procedencia,Barrancabermeja,37
+3,2023,procedencia,Barranquilla,33
+3,2023,procedencia,"Bogotá, D.C.",9326
+3,2023,procedencia,Bojacá,6
+3,2023,procedencia,Bolívar,11
+3,2023,procedencia,Boyacá,18
+3,2023,procedencia,Bucaramanga,65
+3,2023,procedencia,Cabuyaro,17
+3,2023,procedencia,Cajicá,10
+3,2023,procedencia,Cali,47
+3,2023,procedencia,Cartagena De Indias,29
+3,2023,procedencia,Cartago,7
+3,2023,procedencia,Castilla La Nueva,29
+3,2023,procedencia,Charalá,8
+3,2023,procedencia,Chivor,7
+3,2023,procedencia,Chía,39
+3,2023,procedencia,Corozal,9
+3,2023,procedencia,Cumaral,14
+3,2023,procedencia,Cumaribo,45
+3,2023,procedencia,Cáqueza,48
+3,2023,procedencia,Duitama,15
+3,2023,procedencia,El Castillo,12
+3,2023,procedencia,El Dorado,8
+3,2023,procedencia,Facatativá,11
+3,2023,procedencia,Florencia,8
+3,2023,procedencia,Fuente De Oro,17
+3,2023,procedencia,Fundación,9
+3,2023,procedencia,Funza,12
+3,2023,procedencia,Fusagasugá,36
+3,2023,procedencia,Girardot,22
+3,2023,procedencia,Granada,157
+3,2023,procedencia,Guamal,32
+3,2023,procedencia,Guamo,6
+3,2023,procedencia,Guepsa,8
+3,2023,procedencia,Honda,8
+3,2023,procedencia,Ibagué,33
+3,2023,procedencia,Icononzo,9
+3,2023,procedencia,Ipiales,7
+3,2023,procedencia,La Ceja,17
+3,2023,procedencia,Lejanías,33
+3,2023,procedencia,Madrid,8
+3,2023,procedencia,Manizales,6
+3,2023,procedencia,Maní,15
+3,2023,procedencia,Mapiripán,18
+3,2023,procedencia,Medellín,147
+3,2023,procedencia,Mesetas,13
+3,2023,procedencia,Monterrey,7
+3,2023,procedencia,Municipios con menos de 5 huéspedes,248
+3,2023,procedencia,Málaga,9
+3,2023,procedencia,Nariño,16
+3,2023,procedencia,Neiva,89
+3,2023,procedencia,Ocaña,8
+3,2023,procedencia,Otro lugar o no reconocido,567
+3,2023,procedencia,Pasto,8
+3,2023,procedencia,Pereira,79
+3,2023,procedencia,Piedecuesta,5
+3,2023,procedencia,Puerto Boyacá,14
+3,2023,procedencia,Puerto Carreño,69
+3,2023,procedencia,Puerto Gaitán,1471
+3,2023,procedencia,Puerto Lleras,7
+3,2023,procedencia,Puerto López,92
+3,2023,procedencia,Puerto Rico,9
+3,2023,procedencia,Puerto Wilches,38
+3,2023,procedencia,Quimbaya,41
+3,2023,procedencia,Restrepo,7
+3,2023,procedencia,San Gil,5
+3,2023,procedencia,San José,5
+3,2023,procedencia,San José Del Guaviare,42
+3,2023,procedencia,San Juan De Arama,109
+3,2023,procedencia,San Martín,34
+3,2023,procedencia,San Pedro,6
+3,2023,procedencia,San Vicente Del Caguán,12
+3,2023,procedencia,Santa Marta,16
+3,2023,procedencia,Santa María,10
+3,2023,procedencia,Sin información,272
+3,2023,procedencia,Soacha,5
+3,2023,procedencia,Sogamoso,16
+3,2023,procedencia,Tame,6
+3,2023,procedencia,Tauramena,18
+3,2023,procedencia,Tuluá,6
+3,2023,procedencia,Tunja,24
+3,2023,procedencia,Uribe,7
+3,2023,procedencia,Valledupar,21
+3,2023,procedencia,Villanueva,55
+3,2023,procedencia,Villavicencio,3272
+3,2023,procedencia,Villeta,5
+3,2023,procedencia,Vistahermosa,46
+3,2023,procedencia,Yopal,162
+3,2023,procedencia,Zipaquirá,33
+3,2023,residencia,Acacías,863
+3,2023,residencia,Acevedo,8
+3,2023,residencia,Agrado,9
+3,2023,residencia,Aguachica,32
+3,2023,residencia,Aguazul,38
+3,2023,residencia,Agustín Codazzi,6
+3,2023,residencia,Aipe,12
+3,2023,residencia,Albania,13
+3,2023,residencia,Alpujarra,6
+3,2023,residencia,Amagá,7
+3,2023,residencia,Anapoima,6
+3,2023,residencia,Arauca,62
+3,2023,residencia,Arauquita,6
+3,2023,residencia,Armenia,42
+3,2023,residencia,Baraya,6
+3,2023,residencia,Barbacoas,13
+3,2023,residencia,Barbosa,5
+3,2023,residencia,Barranca De Upía,7
+3,2023,residencia,Barrancabermeja,37
+3,2023,residencia,Barranquilla,41
+3,2023,residencia,Beltrán,13
+3,2023,residencia,"Bogotá, D.C.",9108
+3,2023,residencia,Bojacá,12
+3,2023,residencia,Bolívar,14
+3,2023,residencia,Bucaramanga,85
+3,2023,residencia,Buenavista,14
+3,2023,residencia,Cabuyaro,17
+3,2023,residencia,Cajamarca,14
+3,2023,residencia,Cajicá,9
+3,2023,residencia,Calarcá,6
+3,2023,residencia,Cali,39
+3,2023,residencia,Cartagena De Indias,27
+3,2023,residencia,Cartago,7
+3,2023,residencia,Castilla La Nueva,23
+3,2023,residencia,Chivor,7
+3,2023,residencia,Chía,40
+3,2023,residencia,Ciénaga,6
+3,2023,residencia,Cotorra,6
+3,2023,residencia,Cubarral,8
+3,2023,residencia,Cucunubá,8
+3,2023,residencia,Cumaral,8
+3,2023,residencia,Cumaribo,59
+3,2023,residencia,Cáqueza,64
+3,2023,residencia,Córdoba,8
+3,2023,residencia,Dibulla,6
+3,2023,residencia,Duitama,9
+3,2023,residencia,El Calvario,10
+3,2023,residencia,El Carmen,5
+3,2023,residencia,El Castillo,16
+3,2023,residencia,El Dorado,12
+3,2023,residencia,El Retén,8
+3,2023,residencia,Espinal,5
+3,2023,residencia,Facatativá,8
+3,2023,residencia,Florencia,25
+3,2023,residencia,Fortul,8
+3,2023,residencia,Fuente De Oro,13
+3,2023,residencia,Funza,11
+3,2023,residencia,Fusagasugá,21
+3,2023,residencia,Girardot,9
+3,2023,residencia,Granada,149
+3,2023,residencia,Guadalupe,18
+3,2023,residencia,Guamal,36
+3,2023,residencia,Guamo,12
+3,2023,residencia,Honda,7
+3,2023,residencia,Ibagué,21
+3,2023,residencia,Ipiales,8
+3,2023,residencia,Jamundí,9
+3,2023,residencia,La Ceja,17
+3,2023,residencia,La Macarena,8
+3,2023,residencia,La Primavera,6
+3,2023,residencia,Lejanías,35
+3,2023,residencia,Líbano,9
+3,2023,residencia,Madrid,5
+3,2023,residencia,Maní,16
+3,2023,residencia,Mapiripán,10
+3,2023,residencia,Medellín,156
+3,2023,residencia,Mesetas,17
+3,2023,residencia,Monterrey,6
+3,2023,residencia,Montería,12
+3,2023,residencia,Mosquera,5
+3,2023,residencia,Municipios con menos de 5 huéspedes,227
+3,2023,residencia,Málaga,9
+3,2023,residencia,Nariño,26
+3,2023,residencia,Necoclí,6
+3,2023,residencia,Neiva,109
+3,2023,residencia,Ocaña,8
+3,2023,residencia,Orocué,6
+3,2023,residencia,Otro lugar o no reconocido,584
+3,2023,residencia,Palmira,5
+3,2023,residencia,Paratebueno,8
+3,2023,residencia,Pasto,8
+3,2023,residencia,Paz De Ariporo,5
+3,2023,residencia,Pereira,77
+3,2023,residencia,Piedecuesta,9
+3,2023,residencia,Pitalito,9
+3,2023,residencia,Puerto Boyacá,8
+3,2023,residencia,Puerto Carreño,89
+3,2023,residencia,Puerto Gaitán,855
+3,2023,residencia,Puerto López,81
+3,2023,residencia,Puerto Rico,5
+3,2023,residencia,Páez,6
+3,2023,residencia,Quimbaya,39
+3,2023,residencia,Restrepo,24
+3,2023,residencia,San Fernando,5
+3,2023,residencia,San Gil,5
+3,2023,residencia,San José,14
+3,2023,residencia,San José Del Guaviare,30
+3,2023,residencia,San Juan De Arama,105
+3,2023,residencia,San Martín,19
+3,2023,residencia,San Vicente Del Caguán,12
+3,2023,residencia,San Zenón,6
+3,2023,residencia,Santa Marta,10
+3,2023,residencia,Santa Rosa,13
+3,2023,residencia,Santa Rosa De Viterbo,5
+3,2023,residencia,Santa Rosalía,12
+3,2023,residencia,Saravena,6
+3,2023,residencia,Sin información,591
+3,2023,residencia,Sincelejo,6
+3,2023,residencia,Sogamoso,15
+3,2023,residencia,Tame,19
+3,2023,residencia,Tauramena,6
+3,2023,residencia,Tierralta,12
+3,2023,residencia,Tota,12
+3,2023,residencia,Trinidad,6
+3,2023,residencia,Tuluá,9
+3,2023,residencia,Tunja,19
+3,2023,residencia,Uribe,6
+3,2023,residencia,Valledupar,19
+3,2023,residencia,Villanueva,61
+3,2023,residencia,Villavicencio,3214
+3,2023,residencia,Vistahermosa,42
+3,2023,residencia,Yopal,176
+3,2023,residencia,Yumbo,9
+3,2023,residencia,Zipaquirá,32
+3,2024,procedencia,Abejorral,7
+3,2024,procedencia,Acacías,1456
+3,2024,procedencia,Acandí,20
+3,2024,procedencia,Acevedo,21
+3,2024,procedencia,Achí,32
+3,2024,procedencia,Aguachica,30
+3,2024,procedencia,Aguazul,104
+3,2024,procedencia,Aipe,6
+3,2024,procedencia,Alcalá,5
+3,2024,procedencia,Almeida,12
+3,2024,procedencia,Alpujarra,5
+3,2024,procedencia,Anapoima,10
+3,2024,procedencia,Ancuya,6
+3,2024,procedencia,Andalucía,5
+3,2024,procedencia,Anserma,5
+3,2024,procedencia,Apartadó,5
+3,2024,procedencia,Apía,5
+3,2024,procedencia,Aquitania,6
+3,2024,procedencia,Arauca,63
+3,2024,procedencia,Arauquita,5
+3,2024,procedencia,Argelia,5
+3,2024,procedencia,Armenia,221
+3,2024,procedencia,Barbosa,5
+3,2024,procedencia,Barranca De Upía,115
+3,2024,procedencia,Barrancabermeja,59
+3,2024,procedencia,Barranquilla,101
+3,2024,procedencia,Bello,12
+3,2024,procedencia,"Bogotá, D.C.",13456
+3,2024,procedencia,Bolívar,5
+3,2024,procedencia,Boyacá,28
+3,2024,procedencia,Bucaramanga,376
+3,2024,procedencia,Buenaventura,48
+3,2024,procedencia,Cabuyaro,271
+3,2024,procedencia,Cajicá,21
+3,2024,procedencia,Calamar,14
+3,2024,procedencia,Caldas,7
+3,2024,procedencia,Cali,234
+3,2024,procedencia,Candelaria,13
+3,2024,procedencia,Cartagena De Indias,41
+3,2024,procedencia,Cartago,71
+3,2024,procedencia,Castilla La Nueva,212
+3,2024,procedencia,Chaparral,5
+3,2024,procedencia,Chipaque,10
+3,2024,procedencia,Chiquinquirá,26
+3,2024,procedencia,Chita,7
+3,2024,procedencia,Chivatá,12
+3,2024,procedencia,Chía,40
+3,2024,procedencia,Ciénaga,5
+3,2024,procedencia,Colombia,6
+3,2024,procedencia,Cota,40
+3,2024,procedencia,Cubarral,14
+3,2024,procedencia,Cucutilla,26
+3,2024,procedencia,Cumaral,40
+3,2024,procedencia,Cumaribo,59
+3,2024,procedencia,Cáqueza,21
+3,2024,procedencia,Duitama,91
+3,2024,procedencia,El Banco,9
+3,2024,procedencia,El Castillo,60
+3,2024,procedencia,El Dorado,13
+3,2024,procedencia,El Retorno,12
+3,2024,procedencia,Espinal,7
+3,2024,procedencia,Facatativá,19
+3,2024,procedencia,Florencia,198
+3,2024,procedencia,Floridablanca,32
+3,2024,procedencia,Fortul,18
+3,2024,procedencia,Fosca,5
+3,2024,procedencia,Fredonia,5
+3,2024,procedencia,Fuente De Oro,37
+3,2024,procedencia,Funza,30
+3,2024,procedencia,Fusagasugá,23
+3,2024,procedencia,Fómeque,18
+3,2024,procedencia,Garagoa,7
+3,2024,procedencia,Garzón,14
+3,2024,procedencia,Girardot,16
+3,2024,procedencia,Girardota,5
+3,2024,procedencia,Girón,16
+3,2024,procedencia,Granada,487
+3,2024,procedencia,Guamal,82
+3,2024,procedencia,Guasca,5
+3,2024,procedencia,Guateque,65
+3,2024,procedencia,Honda,10
+3,2024,procedencia,Ibagué,323
+3,2024,procedencia,Icononzo,18
+3,2024,procedencia,Inírida,6
+3,2024,procedencia,Ipiales,23
+3,2024,procedencia,La Calera,45
+3,2024,procedencia,La Dorada,12
+3,2024,procedencia,La Macarena,52
+3,2024,procedencia,La Mesa,23
+3,2024,procedencia,La Primavera,6
+3,2024,procedencia,Landázuri,30
+3,2024,procedencia,Lebrija,7
+3,2024,procedencia,Lejanías,70
+3,2024,procedencia,Líbano,5
+3,2024,procedencia,López,5
+3,2024,procedencia,Madrid,22
+3,2024,procedencia,Magangué,6
+3,2024,procedencia,Manizales,26
+3,2024,procedencia,Maní,43
+3,2024,procedencia,Mapiripán,48
+3,2024,procedencia,Medellín,532
+3,2024,procedencia,Melgar,19
+3,2024,procedencia,Mesetas,132
+3,2024,procedencia,Miraflores,6
+3,2024,procedencia,Moniquirá,20
+3,2024,procedencia,Monterrey,21
+3,2024,procedencia,Mosquera,54
+3,2024,procedencia,Municipios con menos de 5 huéspedes,431
+3,2024,procedencia,Nariño,5
+3,2024,procedencia,Neiva,258
+3,2024,procedencia,Nobsa,8
+3,2024,procedencia,Nuevo Colón,8
+3,2024,procedencia,Otro lugar o no reconocido,337
+3,2024,procedencia,Paipa,18
+3,2024,procedencia,Pajarito,17
+3,2024,procedencia,Palmira,14
+3,2024,procedencia,Pamplona,16
+3,2024,procedencia,Paratebueno,23
+3,2024,procedencia,Pasto,6
+3,2024,procedencia,Paz De Ariporo,40
+3,2024,procedencia,Pereira,61
+3,2024,procedencia,Piedecuesta,17
+3,2024,procedencia,Pitalito,12
+3,2024,procedencia,Popayán,25
+3,2024,procedencia,Pore,7
+3,2024,procedencia,Puerto Boyacá,6
+3,2024,procedencia,Puerto Carreño,52
+3,2024,procedencia,Puerto Concordia,34
+3,2024,procedencia,Puerto Gaitán,3587
+3,2024,procedencia,Puerto Lleras,112
+3,2024,procedencia,Puerto López,377
+3,2024,procedencia,Puerto Nariño,16
+3,2024,procedencia,Puerto Rico,143
+3,2024,procedencia,Puerto Wilches,9
+3,2024,procedencia,Quetame,6
+3,2024,procedencia,Ramiriquí,7
+3,2024,procedencia,Restrepo,84
+3,2024,procedencia,Riohacha,13
+3,2024,procedencia,Sabanalarga,8
+3,2024,procedencia,San Agustín,5
+3,2024,procedencia,San Carlos De Guaroa,32
+3,2024,procedencia,San Gil,16
+3,2024,procedencia,San José,34
+3,2024,procedencia,San José Del Guaviare,468
+3,2024,procedencia,San Juan De Arama,109
+3,2024,procedencia,San Juan De Urabá,7
+3,2024,procedencia,San Juanito,5
+3,2024,procedencia,San Luis De Gaceno,16
+3,2024,procedencia,San Martín,167
+3,2024,procedencia,San Miguel De Sema,199
+3,2024,procedencia,San Vicente De Chucurí,11
+3,2024,procedencia,San Vicente Del Caguán,24
+3,2024,procedencia,Santa Marta,153
+3,2024,procedencia,Santa María,6
+3,2024,procedencia,Santa Rosalía,16
+3,2024,procedencia,Santuario,5
+3,2024,procedencia,Saravena,7
+3,2024,procedencia,Silvania,14
+3,2024,procedencia,Sin información,88
+3,2024,procedencia,Sincelejo,5
+3,2024,procedencia,Soacha,113
+3,2024,procedencia,Sogamoso,257
+3,2024,procedencia,Soledad,8
+3,2024,procedencia,Soplaviento,8
+3,2024,procedencia,Sopó,19
+3,2024,procedencia,Supia,14
+3,2024,procedencia,Tadó,8
+3,2024,procedencia,Tame,31
+3,2024,procedencia,Tauramena,49
+3,2024,procedencia,Tocancipá,9
+3,2024,procedencia,Toledo,15
+3,2024,procedencia,Trinidad,6
+3,2024,procedencia,Tunja,82
+3,2024,procedencia,Támara,48
+3,2024,procedencia,Ubalá,15
+3,2024,procedencia,Ubaque,24
+3,2024,procedencia,Une,5
+3,2024,procedencia,Uribe,167
+3,2024,procedencia,Valledupar,11
+3,2024,procedencia,Villanueva,97
+3,2024,procedencia,Villapinzón,8
+3,2024,procedencia,Villavicencio,6265
+3,2024,procedencia,Vistahermosa,147
+3,2024,procedencia,Yopal,368
+3,2024,procedencia,Zipaquirá,32
+3,2024,residencia,Abejorral,12
+3,2024,residencia,Abriaquí,11
+3,2024,residencia,Acacías,1715
+3,2024,residencia,Acandí,17
+3,2024,residencia,Acevedo,14
+3,2024,residencia,Aguachica,10
+3,2024,residencia,Aguazul,118
+3,2024,residencia,Aipe,34
+3,2024,residencia,Alcalá,5
+3,2024,residencia,Almeida,10
+3,2024,residencia,Anapoima,11
+3,2024,residencia,Ancuya,6
+3,2024,residencia,Andalucía,5
+3,2024,residencia,Anserma,5
+3,2024,residencia,Apartadó,5
+3,2024,residencia,Apía,5
+3,2024,residencia,Aquitania,6
+3,2024,residencia,Arauca,47
+3,2024,residencia,Arauquita,6
+3,2024,residencia,Argelia,6
+3,2024,residencia,Armenia,93
+3,2024,residencia,Astrea,12
+3,2024,residencia,Barbosa,5
+3,2024,residencia,Barranca De Upía,108
+3,2024,residencia,Barrancabermeja,72
+3,2024,residencia,Barranquilla,76
+3,2024,residencia,Bello,14
+3,2024,residencia,"Bogotá, D.C.",11220
+3,2024,residencia,Boyacá,27
+3,2024,residencia,Bucaramanga,353
+3,2024,residencia,Buenaventura,25
+3,2024,residencia,Cabuyaro,180
+3,2024,residencia,Cajicá,21
+3,2024,residencia,Calarcá,13
+3,2024,residencia,Cali,233
+3,2024,residencia,Calima,8
+3,2024,residencia,Candelaria,21
+3,2024,residencia,Cartagena De Indias,26
+3,2024,residencia,Cartago,96
+3,2024,residencia,Castilla La Nueva,175
+3,2024,residencia,Chaparral,5
+3,2024,residencia,Chipaque,10
+3,2024,residencia,Chiquinquirá,20
+3,2024,residencia,Chita,7
+3,2024,residencia,Chivatá,14
+3,2024,residencia,Chía,31
+3,2024,residencia,Concordia,6
+3,2024,residencia,Cota,38
+3,2024,residencia,Cubarral,10
+3,2024,residencia,Cucaita,7
+3,2024,residencia,Cucunubá,8
+3,2024,residencia,Cucutilla,27
+3,2024,residencia,Cumaral,38
+3,2024,residencia,Cumaribo,70
+3,2024,residencia,Cáqueza,27
+3,2024,residencia,Cúcuta,16
+3,2024,residencia,Dibulla,9
+3,2024,residencia,Duitama,105
+3,2024,residencia,El Castillo,61
+3,2024,residencia,El Dorado,13
+3,2024,residencia,El Retorno,10
+3,2024,residencia,Facatativá,13
+3,2024,residencia,Florencia,243
+3,2024,residencia,Floridablanca,61
+3,2024,residencia,Fortul,18
+3,2024,residencia,Fosca,5
+3,2024,residencia,Fredonia,5
+3,2024,residencia,Fuente De Oro,34
+3,2024,residencia,Funza,29
+3,2024,residencia,Fusagasugá,40
+3,2024,residencia,Fómeque,18
+3,2024,residencia,Garagoa,6
+3,2024,residencia,Garzón,12
+3,2024,residencia,Girardot,17
+3,2024,residencia,Girardota,5
+3,2024,residencia,Girón,25
+3,2024,residencia,Granada,453
+3,2024,residencia,Guamal,106
+3,2024,residencia,Guasca,8
+3,2024,residencia,Guateque,65
+3,2024,residencia,Ibagué,99
+3,2024,residencia,Icononzo,18
+3,2024,residencia,Inírida,12
+3,2024,residencia,Ipiales,23
+3,2024,residencia,La Calera,45
+3,2024,residencia,La Dorada,35
+3,2024,residencia,La Macarena,69
+3,2024,residencia,La Mesa,23
+3,2024,residencia,La Primavera,8
+3,2024,residencia,Landázuri,30
+3,2024,residencia,Lebrija,7
+3,2024,residencia,Lejanías,68
+3,2024,residencia,Madrid,22
+3,2024,residencia,Magangué,6
+3,2024,residencia,Manizales,27
+3,2024,residencia,Maní,51
+3,2024,residencia,Mapiripán,46
+3,2024,residencia,Medellín,182
+3,2024,residencia,Melgar,20
+3,2024,residencia,Mesetas,147
+3,2024,residencia,Moniquirá,5
+3,2024,residencia,Monterrey,39
+3,2024,residencia,Montería,10
+3,2024,residencia,Mosquera,80
+3,2024,residencia,Municipios con menos de 5 huéspedes,412
+3,2024,residencia,Neiva,290
+3,2024,residencia,Nobsa,7
+3,2024,residencia,Otro lugar o no reconocido,3872
+3,2024,residencia,Paipa,17
+3,2024,residencia,Pajarito,15
+3,2024,residencia,Palmira,12
+3,2024,residencia,Pamplona,16
+3,2024,residencia,Paratebueno,21
+3,2024,residencia,Pasto,68
+3,2024,residencia,Paz De Ariporo,40
+3,2024,residencia,Pereira,61
+3,2024,residencia,Piedecuesta,19
+3,2024,residencia,Pitalito,20
+3,2024,residencia,Popayán,13
+3,2024,residencia,Pore,7
+3,2024,residencia,Puerto Asís,20
+3,2024,residencia,Puerto Carreño,40
+3,2024,residencia,Puerto Concordia,28
+3,2024,residencia,Puerto Gaitán,3113
+3,2024,residencia,Puerto Lleras,114
+3,2024,residencia,Puerto López,381
+3,2024,residencia,Puerto Rico,136
+3,2024,residencia,Puerto Triunfo,13
+3,2024,residencia,Puerto Wilches,6
+3,2024,residencia,Restrepo,88
+3,2024,residencia,Riohacha,13
+3,2024,residencia,Rioviejo,5
+3,2024,residencia,Sabanalarga,7
+3,2024,residencia,San Agustín,5
+3,2024,residencia,San Carlos De Guaroa,46
+3,2024,residencia,San Diego,7
+3,2024,residencia,San Gil,17
+3,2024,residencia,San José,31
+3,2024,residencia,San José Del Guaviare,406
+3,2024,residencia,San Juan De Arama,107
+3,2024,residencia,San Juan De Urabá,9
+3,2024,residencia,San Juanito,5
+3,2024,residencia,San Luis De Gaceno,8
+3,2024,residencia,San Martín,164
+3,2024,residencia,San Vicente De Chucurí,8
+3,2024,residencia,San Vicente Del Caguán,24
+3,2024,residencia,Santa Marta,135
+3,2024,residencia,Santuario,5
+3,2024,residencia,Saravena,7
+3,2024,residencia,Sibaté,5
+3,2024,residencia,Silvania,14
+3,2024,residencia,Sin información,86
+3,2024,residencia,Soacha,109
+3,2024,residencia,Sogamoso,220
+3,2024,residencia,Soledad,8
+3,2024,residencia,Soplaviento,8
+3,2024,residencia,Sopó,19
+3,2024,residencia,Supia,14
+3,2024,residencia,Tame,31
+3,2024,residencia,Tauramena,44
+3,2024,residencia,Tierralta,7
+3,2024,residencia,Tocancipá,9
+3,2024,residencia,Toledo,18
+3,2024,residencia,Trinidad,16
+3,2024,residencia,Tuluá,20
+3,2024,residencia,Tunja,99
+3,2024,residencia,Támara,49
+3,2024,residencia,Ubalá,13
+3,2024,residencia,Ubaque,20
+3,2024,residencia,Une,5
+3,2024,residencia,Uribe,168
+3,2024,residencia,Valledupar,16
+3,2024,residencia,Villanueva,110
+3,2024,residencia,Villapinzón,8
+3,2024,residencia,Villavicencio,6176
+3,2024,residencia,Vistahermosa,124
+3,2024,residencia,Yopal,341
+3,2024,residencia,Zipaquirá,34
+3,2025,procedencia,Acacías,1478
+3,2025,procedencia,Acevedo,6
+3,2025,procedencia,Aguachica,11
+3,2025,procedencia,Aguazul,48
+3,2025,procedencia,Alcalá,11
+3,2025,procedencia,Algarrobo,8
+3,2025,procedencia,Aracataca,8
+3,2025,procedencia,Aratoca,6
+3,2025,procedencia,Arauca,39
+3,2025,procedencia,Armenia,60
+3,2025,procedencia,Barranca De Upía,16
+3,2025,procedencia,Barrancabermeja,35
+3,2025,procedencia,Barranquilla,24
+3,2025,procedencia,Bello,15
+3,2025,procedencia,Belén,10
+3,2025,procedencia,"Bogotá, D.C.",10613
+3,2025,procedencia,Bucaramanga,206
+3,2025,procedencia,Cabuyaro,30
+3,2025,procedencia,Cajicá,35
+3,2025,procedencia,Cali,109
+3,2025,procedencia,Cartagena De Indias,13
+3,2025,procedencia,Castilla La Nueva,42
+3,2025,procedencia,Chaparral,7
+3,2025,procedencia,Chipaque,8
+3,2025,procedencia,Choachí,15
+3,2025,procedencia,Chía,90
+3,2025,procedencia,Ciénaga,5
+3,2025,procedencia,Cota,7
+3,2025,procedencia,Coveñas,11
+3,2025,procedencia,Cubarral,27
+3,2025,procedencia,Cubará,9
+3,2025,procedencia,Cucutilla,9
+3,2025,procedencia,Cumaral,37
+3,2025,procedencia,Cumaribo,28
+3,2025,procedencia,Cumbal,10
+3,2025,procedencia,Cáqueza,54
+3,2025,procedencia,Dosquebradas,10
+3,2025,procedencia,Duitama,36
+3,2025,procedencia,El Castillo,19
+3,2025,procedencia,El Copey,14
+3,2025,procedencia,El Doncello,6
+3,2025,procedencia,El Dorado,55
+3,2025,procedencia,El Retorno,12
+3,2025,procedencia,Envigado,9
+3,2025,procedencia,Espinal,8
+3,2025,procedencia,Facatativá,38
+3,2025,procedencia,Firavitoba,9
+3,2025,procedencia,Florencia,5
+3,2025,procedencia,Floridablanca,13
+3,2025,procedencia,Fuente De Oro,20
+3,2025,procedencia,Funza,8
+3,2025,procedencia,Fusagasugá,15
+3,2025,procedencia,Gachetá,9
+3,2025,procedencia,Granada,287
+3,2025,procedencia,Guaduas,7
+3,2025,procedencia,Guamal,60
+3,2025,procedencia,Guasca,21
+3,2025,procedencia,Guatapé,6
+3,2025,procedencia,Guayabal De Síquima,6
+3,2025,procedencia,Guayabetal,9
+3,2025,procedencia,Hobo,6
+3,2025,procedencia,Ibagué,43
+3,2025,procedencia,Ipiales,5
+3,2025,procedencia,La Calera,8
+3,2025,procedencia,La Gloria,7
+3,2025,procedencia,La Macarena,15
+3,2025,procedencia,La Mesa,9
+3,2025,procedencia,La Primavera,21
+3,2025,procedencia,La Vega,17
+3,2025,procedencia,Lejanías,51
+3,2025,procedencia,Leticia,8
+3,2025,procedencia,Madrid,23
+3,2025,procedencia,Maicao,7
+3,2025,procedencia,Manizales,10
+3,2025,procedencia,Maní,29
+3,2025,procedencia,Mapiripán,16
+3,2025,procedencia,Marinilla,7
+3,2025,procedencia,Maripí,9
+3,2025,procedencia,Medellín,123
+3,2025,procedencia,Medina,8
+3,2025,procedencia,Melgar,11
+3,2025,procedencia,Mesetas,43
+3,2025,procedencia,Miraflores,12
+3,2025,procedencia,Monterrey,26
+3,2025,procedencia,Montería,15
+3,2025,procedencia,Mosquera,14
+3,2025,procedencia,Municipios con menos de 5 huéspedes,333
+3,2025,procedencia,Málaga,6
+3,2025,procedencia,Neiva,146
+3,2025,procedencia,Nobsa,13
+3,2025,procedencia,Ocaña,6
+3,2025,procedencia,Orocué,17
+3,2025,procedencia,Otro lugar o no reconocido,92
+3,2025,procedencia,Pacho,8
+3,2025,procedencia,Paipa,5
+3,2025,procedencia,Pajarito,7
+3,2025,procedencia,Palmira,16
+3,2025,procedencia,Pamplona,7
+3,2025,procedencia,Paratebueno,15
+3,2025,procedencia,Pasto,6
+3,2025,procedencia,Paz De Ariporo,28
+3,2025,procedencia,Pereira,48
+3,2025,procedencia,Pitalito,6
+3,2025,procedencia,Popayán,34
+3,2025,procedencia,Pore,6
+3,2025,procedencia,Puerto Boyacá,5
+3,2025,procedencia,Puerto Carreño,11
+3,2025,procedencia,Puerto Concordia,10
+3,2025,procedencia,Puerto Gaitán,1495
+3,2025,procedencia,Puerto Lleras,30
+3,2025,procedencia,Puerto López,120
+3,2025,procedencia,Puerto Rico,33
+3,2025,procedencia,Quetame,18
+3,2025,procedencia,Regidor,7
+3,2025,procedencia,Restrepo,40
+3,2025,procedencia,Río De Oro,21
+3,2025,procedencia,Sabanalarga,25
+3,2025,procedencia,Saldaña,9
+3,2025,procedencia,San Bernardo,7
+3,2025,procedencia,San Carlos De Guaroa,70
+3,2025,procedencia,San José,14
+3,2025,procedencia,San José Del Guaviare,225
+3,2025,procedencia,San Juan De Arama,102
+3,2025,procedencia,San Juanito,6
+3,2025,procedencia,San Luis,8
+3,2025,procedencia,San Martín,57
+3,2025,procedencia,San Vicente Del Caguán,22
+3,2025,procedencia,Santa Marta,8
+3,2025,procedencia,Santa Rosalía,9
+3,2025,procedencia,Santo Domingo,8
+3,2025,procedencia,Saravena,5
+3,2025,procedencia,Sasaima,5
+3,2025,procedencia,Sin información,76
+3,2025,procedencia,Sincelejo,42
+3,2025,procedencia,Soacha,31
+3,2025,procedencia,Socorro,5
+3,2025,procedencia,Sogamoso,91
+3,2025,procedencia,Tame,32
+3,2025,procedencia,Tauramena,54
+3,2025,procedencia,Tenjo,5
+3,2025,procedencia,Tocaima,18
+3,2025,procedencia,Tocancipá,17
+3,2025,procedencia,Tunja,68
+3,2025,procedencia,Turbo,7
+3,2025,procedencia,Uribe,15
+3,2025,procedencia,Valledupar,10
+3,2025,procedencia,Venadillo,6
+3,2025,procedencia,Villanueva,43
+3,2025,procedencia,Villavicencio,3923
+3,2025,procedencia,Vistahermosa,70
+3,2025,procedencia,Yopal,209
+3,2025,procedencia,Yumbo,7
+3,2025,procedencia,Zipaquirá,25
+3,2025,procedencia,Zona Bananera,8
+3,2025,residencia,Abejorral,9
+3,2025,residencia,Acacías,1557
+3,2025,residencia,Acevedo,8
+3,2025,residencia,Agrado,8
+3,2025,residencia,Aguachica,5
+3,2025,residencia,Aguazul,57
+3,2025,residencia,Algarrobo,6
+3,2025,residencia,Aracataca,8
+3,2025,residencia,Aratoca,6
+3,2025,residencia,Arauca,44
+3,2025,residencia,Armenia,62
+3,2025,residencia,Barbosa,7
+3,2025,residencia,Barranca De Upía,16
+3,2025,residencia,Barrancabermeja,40
+3,2025,residencia,Barranquilla,21
+3,2025,residencia,Bello,15
+3,2025,residencia,Belén,10
+3,2025,residencia,"Bogotá, D.C.",10845
+3,2025,residencia,Bosconia,5
+3,2025,residencia,Bucaramanga,212
+3,2025,residencia,Cabuyaro,24
+3,2025,residencia,Cajicá,35
+3,2025,residencia,Cali,107
+3,2025,residencia,Cartagena De Indias,14
+3,2025,residencia,Castilla La Nueva,38
+3,2025,residencia,Chaparral,11
+3,2025,residencia,Chipaque,9
+3,2025,residencia,Choachí,15
+3,2025,residencia,Chocontá,7
+3,2025,residencia,Chía,94
+3,2025,residencia,Cimitarra,6
+3,2025,residencia,Corozal,5
+3,2025,residencia,Cota,8
+3,2025,residencia,Coveñas,13
+3,2025,residencia,Cubarral,26
+3,2025,residencia,Cubará,9
+3,2025,residencia,Cucutilla,9
+3,2025,residencia,Cumaral,37
+3,2025,residencia,Cumaribo,17
+3,2025,residencia,Cumbal,7
+3,2025,residencia,Cáqueza,54
+3,2025,residencia,Dosquebradas,5
+3,2025,residencia,Duitama,35
+3,2025,residencia,El Castillo,20
+3,2025,residencia,El Copey,14
+3,2025,residencia,El Doncello,6
+3,2025,residencia,El Dorado,53
+3,2025,residencia,El Retorno,12
+3,2025,residencia,Envigado,9
+3,2025,residencia,Espinal,8
+3,2025,residencia,Facatativá,38
+3,2025,residencia,Firavitoba,9
+3,2025,residencia,Florencia,16
+3,2025,residencia,Floridablanca,13
+3,2025,residencia,Fuente De Oro,20
+3,2025,residencia,Funza,9
+3,2025,residencia,Fusagasugá,20
+3,2025,residencia,Gachetá,10
+3,2025,residencia,Granada,306
+3,2025,residencia,Guaduas,7
+3,2025,residencia,Guamal,63
+3,2025,residencia,Guasca,19
+3,2025,residencia,Guatapé,6
+3,2025,residencia,Guayabal De Síquima,6
+3,2025,residencia,Guayabetal,9
+3,2025,residencia,Hobo,6
+3,2025,residencia,Ibagué,44
+3,2025,residencia,Jamundí,26
+3,2025,residencia,La Calera,8
+3,2025,residencia,La Macarena,15
+3,2025,residencia,La Mesa,9
+3,2025,residencia,La Primavera,19
+3,2025,residencia,La Vega,15
+3,2025,residencia,Lejanías,54
+3,2025,residencia,Leticia,8
+3,2025,residencia,Madrid,23
+3,2025,residencia,Maicao,7
+3,2025,residencia,Manizales,9
+3,2025,residencia,Maní,31
+3,2025,residencia,Mapiripán,16
+3,2025,residencia,Marinilla,7
+3,2025,residencia,Maripí,9
+3,2025,residencia,Medellín,143
+3,2025,residencia,Medina,8
+3,2025,residencia,Melgar,13
+3,2025,residencia,Mesetas,28
+3,2025,residencia,Miraflores,14
+3,2025,residencia,Monterrey,26
+3,2025,residencia,Montería,16
+3,2025,residencia,Mosquera,14
+3,2025,residencia,Municipios con menos de 5 huéspedes,362
+3,2025,residencia,Neiva,161
+3,2025,residencia,Nobsa,13
+3,2025,residencia,Ocaña,6
+3,2025,residencia,Orocué,18
+3,2025,residencia,Otro lugar o no reconocido,192
+3,2025,residencia,Pacho,6
+3,2025,residencia,Pajarito,7
+3,2025,residencia,Palmira,18
+3,2025,residencia,Pamplona,7
+3,2025,residencia,Paratebueno,17
+3,2025,residencia,Pasto,8
+3,2025,residencia,Paz De Ariporo,28
+3,2025,residencia,Pereira,50
+3,2025,residencia,Pitalito,6
+3,2025,residencia,Popayán,33
+3,2025,residencia,Puerto Boyacá,5
+3,2025,residencia,Puerto Carreño,16
+3,2025,residencia,Puerto Concordia,10
+3,2025,residencia,Puerto Gaitán,736
+3,2025,residencia,Puerto Lleras,32
+3,2025,residencia,Puerto López,142
+3,2025,residencia,Puerto Rico,31
+3,2025,residencia,Quetame,13
+3,2025,residencia,Regidor,7
+3,2025,residencia,Restrepo,43
+3,2025,residencia,Río De Oro,21
+3,2025,residencia,Sabanalarga,25
+3,2025,residencia,Saldaña,9
+3,2025,residencia,San Bernardo,7
+3,2025,residencia,San Carlos De Guaroa,70
+3,2025,residencia,San José,14
+3,2025,residencia,San José Del Guaviare,221
+3,2025,residencia,San Juan De Arama,102
+3,2025,residencia,San Juanito,6
+3,2025,residencia,San Luis,8
+3,2025,residencia,San Luis De Gaceno,7
+3,2025,residencia,San Martín,56
+3,2025,residencia,San Vicente Del Caguán,22
+3,2025,residencia,Santa Marta,8
+3,2025,residencia,Santo Domingo,8
+3,2025,residencia,Sasaima,5
+3,2025,residencia,Sin información,21
+3,2025,residencia,Sincelejo,44
+3,2025,residencia,Soacha,32
+3,2025,residencia,Socorro,5
+3,2025,residencia,Sogamoso,95
+3,2025,residencia,Tame,33
+3,2025,residencia,Tauramena,66
+3,2025,residencia,Tenjo,5
+3,2025,residencia,Tocaima,27
+3,2025,residencia,Tocancipá,17
+3,2025,residencia,Tunja,67
+3,2025,residencia,Turbo,6
+3,2025,residencia,Uribe,18
+3,2025,residencia,Valledupar,19
+3,2025,residencia,Venadillo,6
+3,2025,residencia,Villanueva,46
+3,2025,residencia,Villavicencio,4128
+3,2025,residencia,Villeta,14
+3,2025,residencia,Vistahermosa,74
+3,2025,residencia,Yopal,213
+3,2025,residencia,Yumbo,7
+3,2025,residencia,Zipaquirá,22
+3,2025,residencia,Zona Bananera,8

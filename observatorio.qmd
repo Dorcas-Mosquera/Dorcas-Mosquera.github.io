@@ -42,6 +42,72 @@ pagetitle: "Observatorio Económico Territorial de Colombia. Dorcas Caicedo"
     <li><h3>Descargar para investigar</h3><p>Catálogo de bases con fuente y cobertura, panel de descarga con varios indicadores a la vez y exportación en formatos abiertos.</p></li>
   </ul>
 
+  <h2 id="bases">Bases para descargar</h2>
+  <p class="columna">Estas bases se pueden descargar completas en Excel o en CSV. Cada archivo de Excel trae los datos, un diccionario de variables y las notas de procesamiento, de manera que se conozca qué se modificó frente al original. La información que podía identificar a una persona o a un negocio se eliminó o se agrupó antes de publicarla.</p>
+  <h3 class="repos-grupo">Turismo en el Meta</h3>
+  <p class="columna">Fuente: Ministerio de Comercio, Industria y Turismo.</p>
+  <ul class="repos">
+    <li class="repo">
+      <p class="repo-lenguaje">6.632 registros</p>
+      <h4 class="obs-base">Registro Nacional de Turismo</h4>
+      <p>Prestadores de servicios turísticos por municipio, categoría, estado y año de inscripción, con habitaciones, camas y empleados en rangos. No incluye nombres, direcciones ni números de registro.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/rnt-meta-anonimizado.xlsx" download>Excel (296 KB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/rnt-meta-anonimizado.csv" download>CSV (1,1 MB)</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">2013 a 2025</p>
+      <h4 class="obs-base">Alojamiento por municipio y mes</h4>
+      <p>Huéspedes, noches y unidades ocupadas según la Tarjeta de Registro de Alojamiento. Las cifras se reservan cuando en el mes reportaron menos de tres establecimientos.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/tra-meta-mensual.xlsx" download>Excel (49 KB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/tra-meta-mensual.csv" download>CSV (46 KB)</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">2022 a 2025</p>
+      <h4 class="obs-base">Alojamiento, total anual</h4>
+      <p>Total anual de huéspedes y de unidades ocupadas en el departamento, para cada uno de los tres grupos de reporte.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/tra-meta-anual.xlsx" download>Excel (8 KB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/tra-meta-anual.csv" download>CSV (1 KB)</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">2022 a 2025</p>
+      <h4 class="obs-base">Motivo de viaje</h4>
+      <p>Huéspedes por año según el motivo del viaje, con las respuestas de texto libre unificadas en categorías comunes.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/tra-meta-motivo-viaje.xlsx" download>Excel (9 KB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/tra-meta-motivo-viaje.csv" download>CSV (3 KB)</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">2022 a 2025</p>
+      <h4 class="obs-base">Origen de los huéspedes</h4>
+      <p>Huéspedes por año según el municipio de procedencia y el de residencia. Los lugares con menos de cinco huéspedes aparecen agrupados.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/tra-meta-origen-huespedes.xlsx" download>Excel (69 KB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/tra-meta-origen-huespedes.csv" download>CSV (74 KB)</a></p>
+    </li>
+  </ul>
+  <h3 class="repos-grupo">Propiedad rural en Colombia</h3>
+  <p class="columna">Fuente: Unidad de Planificación Rural Agropecuaria (UPRA).</p>
+  <ul class="repos">
+    <li class="repo">
+      <p class="repo-lenguaje">2014 a 2023</p>
+      <h4 class="obs-base">Predios por destino económico</h4>
+      <p>Cantidad de predios y área en hectáreas de cada municipio, según el destino económico y la condición del predio.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/predios-destino-economico.xlsx" download>Excel (4,9 MB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/predios-destino-economico-csv.zip" download>CSV en ZIP (821 KB)</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">2014 a 2023</p>
+      <h4 class="obs-base">Predios por rango de tamaño</h4>
+      <p>Cantidad de predios y área en hectáreas de cada municipio, desde los menores de media hectárea hasta los mayores de 10.000.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/predios-rango-tamano.xlsx" download>Excel (3,9 MB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/predios-rango-tamano-csv.zip" download>CSV en ZIP (1,0 MB)</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">2014 a 2024</p>
+      <h4 class="obs-base">Concentración de la propiedad</h4>
+      <p>Índices de Gini y de Theil e indicadores de disparidad inferior y superior para 1.043 municipios.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/concentracion-propiedad-rural.xlsx" download>Excel (739 KB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/concentracion-propiedad-rural.csv" download>CSV (1,0 MB)</a></p>
+    </li>
+    <li class="repo">
+      <p class="repo-lenguaje">A 2023</p>
+      <h4 class="obs-base">Vigencias catastrales</h4>
+      <p>Año de la última vigencia catastral rural de cada municipio, útil para saber qué tan actualizada está la información predial.</p>
+      <p class="repo-enlaces"><a href="observatorio-app/data/vigencias-catastrales-rurales.xlsx" download>Excel (37 KB)</a><span aria-hidden="true">&nbsp;&nbsp;</span><a href="observatorio-app/data/vigencias-catastrales-rurales.csv" download>CSV (34 KB)</a></p>
+    </li>
+  </ul>
+  <style>.obs-base { font-size: 1.15rem; line-height: 1.25; margin: 0 0 0.5rem; color: var(--blanco); }</style>
+
   <h2>Fuentes y uso de los datos</h2>
   <p class="columna">Los datos pertenecen a las entidades que los producen y se reproducen en esta plataforma con fines educativos y de investigación y con su fuente citada: el panel municipal del CEDE de la Universidad de los Andes, el DANE (valor agregado municipal, PIB y pobreza departamentales, IPC y Censo 2018), el DNP (TerriData, operaciones efectivas de caja con regalías e índice municipal de riesgo de desastres), la Fiscalía General de la Nación (feminicidio), el Ministerio de Agricultura (Evaluaciones Agropecuarias Municipales), el ICA (censo pecuario), la UPRA (frontera agrícola), el Ministerio de Educación Nacional (educación básica) y la ANH (producción de crudo y gas).</p>
   <p class="columna">Cada indicador del catálogo señala su fuente y su periodo, y quien utilice las bases fuera del curso debe consultar las condiciones de uso de cada entidad. La plataforma, su diseño y sus indicadores propios se encuentran protegidos por derechos de autor, y para citarla se sugiere la siguiente referencia.</p>
